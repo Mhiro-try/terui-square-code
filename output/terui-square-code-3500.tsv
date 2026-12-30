@@ -1,6 +1,6 @@
 char	ids	roots	code
 一	#	一	QJJJ
-乙	#		JJJJ
+乙	#	乙	JJJJ
 二	⿱一一	二	QJJJ
 十	⿻丨一	十	EJJJ
 丁	⿱一亅	丁	EJJJ
@@ -14,34 +14,34 @@ char	ids	roots	code
 匕	⿺乚丿	匕	BGJJ
 几	#	几	MJJJ
 九	⿻丿㇈	九	KJJJ
-刁	⿹𠃌㇀	㇀	DJJJ
-了	#		JJJJ
+刁	⿹𠃌㇀	𠃌 ㇀	JDJJ
+了	#	了	TJJJ
 刀	⿹𠃌丿	刀	BJJJ
 力	⿻丿𠃌	力	NJJJ
 乃	⿹𠄎丿	乃	NJJJ
 又	#	又	XJJJ
 三	⿱一二	三	QJJJ
 干	⿱一十	干	EJJJ
-于	⿱一𬺰	一	QJJJ
+于	⿱一𬺰	一 亅 一	QWQJ
 亏	⿱二㇉	二 ㇉	QJJJ
 工	⿱一丄	工	EJJJ
 土	⿱十一	土	EJJJ
 士	⿱十一	士	EJJJ
-才	⿹𬺰丿	丿	AJJG
+才	⿹𬺰丿	亅 一 丿	WQAG
 下	⿱一卜	一 卜	QSJJ
 寸	⿹𬺰丶	寸	UJJJ
 大	⿻人一	大	XJJJ
-丈	⿻𠂇乀	乀	SJJJ
-与	⿹⿺㇉一一	㇉ 一 一	JQJJ
+丈	⿻𠂇乀	丿 一 乀	AQSJ
+与	⿹⿺㇉一一	㇉ 一 一	JQQJ
 万	⿱一勹	一 勹	QZJJ
-上	⿱⺊一	⺊ 一	JQJJ
+上	⿱⺊一	丨 一 一	WQQJ
 小	⿰丿𰍨	小	SJGJ
 口	#	口	TFJJ
 山	⿶凵丨	山	KJJJ
 巾	⿻丨冂	巾	TJJJ
 千	⿱丿十	丿 十	AEJJ
-乞	⿱𠂉乙	乙	JJDJ
-川	⿰丿〢	丿	AJJJ
+乞	⿱𠂉乙	丿 一 乙	AQJJ
+川	⿰丿〢	丿 丨 丨	AWWJ
 亿	⿰亻乙	亻 乙	ZJJJ
 个	⿱人丨	人 丨	ZWJJ
 夕	⿴𠂊丶	夕	XJJJ
@@ -52,61 +52,61 @@ char	ids	roots	code
 丸	⿻丿⿹㇈丶	丿 ㇈ 丶	AJSJ
 及	⿻㇋人	㇋ 人	JZJJ
 广	⿱丶厂	广	MJJJ
-亡	⿱亠𠃊	亠	WJJJ
+亡	⿱亠𠃊	亠 𠃊	WJJJ
 门	⿰⿱丶丨𠃌	门	TJJJ
 丫	⿱丷丨	丷 丨	QWJJ
 义	⿱丶乂	丶 乂	SXJJ
 之	⿱丶#	丶	SJJJ
 尸	#	尸	MJJJ
-己	#		JJJJ
-已	⿹コ乚	乚	JJJJ
-巳	#		JJJJ
+己	#	己	TJJJ
+已	⿹コ乚	コ 乚	TJJJ
+巳	#	巳	TJJJ
 弓	#	弓	BJJJ
 子	⿻了一	子	ZJJJ
-卫	⿱𠃌丄	丄	JJJJ
-也	⿻⿺乚丨𠃌	乚 丨	JWJJ
+卫	⿱𠃌丄	𠃌 丨 一	JWQJ
+也	⿻⿺乚丨𠃌	乚 丨 𠃌	JWJJ
 女	⿻丿⿻𡿨一	女	XJJJ
-刃	⿹𠃌𬼀		JJGG
+刃	⿹𠃌𬼀	𠃌 丿 丶	JASG
 飞	⿺㇈⿱丿丶	㇈ 丿 丶	JASJ
-习	⿹𠃌冫	冫	SJJJ
+习	⿹𠃌冫	𠃌 冫	JSJJ
 叉	⿴又丶	又 丶	XSJJ
 马	⿹𢎘一	马	XJJJ
-乡	⿸𠃋𠂈		JJJJ
+乡	⿸𠃋𠂈	𠃋 𠄌 丿	JJAJ
 丰	⿻十二	丰	EJJJ
 王	⿱一土	王	EJJJ
-开	⿱一廾	一 廾	QRJF
-井	⿻廾一	廾 一	RQJJ
+开	⿱一廾	一 廾	QEJF
+井	⿻廾一	廾 一	EQJJ
 天	⿱一大	一 大	QXJJ
 夫	⿻人二	夫	XJJJ
 元	⿱二儿	二 儿	QZJJ
-无	⿱一尢	一 尢	QJDJ
+无	⿱一尢	一 丿 乚 一	QAQJ
 云	⿱二厶	云	SDJJ
-专	⿱⿻𠃑二丶	二 丶	QSJJ
-丐	⿱一⿺㇉⺊	一 ㇉ ⺊	QJJJ
+专	⿱⿻𠃑二丶	𠃑 二 丶	JQSJ
+丐	⿱一⿺㇉⺊	一 ㇉ 丨 一	QJQJ
 扎	⿰扌乚	扌 乚	UJDJ
 艺	⿱艹乙	艹 乙	EJJJ
 木	⿻十人	木	EJJJ
-五	⿱一𫝀	一	QJJJ
+五	⿱一𫝀	一 丨 一 𠃍	QWJJ
 支	⿱十又	十 又	EXJD
 厅	⿸厂丁	厂 丁	MEJJ
-不	⿸丆卜	丆 卜	JSJJ
+不	⿸丆卜	一 丿 卜	QASJ
 犬	⿺大丶	大 丶	XSJJ
 太	⿱大丶	大 丶	XSJJ
 区	⿷匚乂	区	MJJJ
 历	⿸厂力	厂 力	MNJJ
 歹	⿱一夕	歹	XJJJ
-友	⿸𠂇又	又	XJJJ
-尤	⿺尢丶	尢 丶	JSJJ
+友	⿸𠂇又	丿 一 又	AQXJ
+尤	⿺尢丶	丿 乚 一 丶	AJSJ
 匹	⿷匚儿	匚 儿	MZJJ
 车	⿻丨⿱⿻𠃊一一	车	NJJJ
-巨	⿷匚コ	匚	MJJJ
-牙	⿹𡕒丿	丿	AJJG
-屯	⿻七凵	七 凵	JJJJ
+巨	⿷匚コ	匚 コ	MTJJ
+牙	⿹𡕒丿	一 𠄌 丨 丿	QJAG
+屯	⿻七凵	乚 一 凵	JQTJ
 戈	⿺𭠍丶	戈	BJJJ
-比	⿰匕匕	匕 匕	BJJJ
-互	⿱一彑	一 彑	QJJJ
-切	⿰七刀	七 刀	JBJJ
-瓦	⿱一⿴⿰𠄌㇈丶	一 ㇈ 丶	QJSJ
+比	⿰匕匕	匕 匕	BBJJ
+互	⿱一彑	一 𠃊 𠃍 一	QJQJ
+切	⿰七刀	乚 一 刀	JQBJ
+瓦	⿱一⿴⿰𠄌㇈丶	一 𠄌 ㇈ 丶	QJSJ
 止	⿺丄⺊	止	OJJJ
 少	⿱小丿	少	SJFJ
 曰	⿴囗一	曰	CFJD
@@ -115,45 +115,45 @@ char	ids	roots	code
 贝	⿱冂人	贝	VJJJ
 冈	⿵冂乂	冂 乂	TXJJ
 内	⿻人冂	人 冂	ZTJJ
-水	⿰㇇𰛅	㇇	JJJJ
+水	⿰㇇𰛅	㇇ 亅 丶 丿	JWAJ
 见	⿱冂⿸丿乚	见	VJJJ
-午	⿱𠂉十	十	EJJJ
+午	⿱𠂉十	丿 一 十	AQEJ
 牛	⿻丨⿱𠂉一	牛	NJJJ
 手	⿻𠂌一	手	UJJJ
-气	⿳𠂉一㇈	一 ㇈	QJJJ
-毛	⿻乇一	乇 一	JQJJ
+气	⿳𠂉一㇈	丿 一 一 ㇈	AQJJ
+毛	⿻乇一	丿 乚 一 一	AJQJ
 壬	⿱丿士	丿 士	AEJJ
-升	⿻⿰𰀪丨一	丨 一	WQJJ
+升	⿻⿰𰀪丨一	丿 丿 丨 一	AAQJ
 夭	⿱丿大	夭	XJJJ
-长	⿻𰀠一	一	QJJJ
+长	⿻𰀠一	卜 丿 一	SAQJ
 仁	⿰亻二	亻 二	ZQJJ
 什	⿰亻十	亻 十	ZEJJ
-片	⿰丿⿱丄𠃍	丿 丄	AJJJ
+片	⿰丿⿱丄𠃍	丿 丨 一 𠃍	AWJJ
 仆	⿰亻卜	亻 卜	ZSJJ
-化	⿰亻𠤎	亻	ZJJJ
+化	⿰亻𠤎	亻 乚 丿	ZJAJ
 仇	⿰亻九	亻 九	ZKJJ
 币	⿱丿巾	丿 巾	ATJJ
 仍	⿰亻乃	亻 乃	ZNJJ
 仅	⿰亻又	亻 又	ZXJJ
 斤	⿸𠂆丅	斤	BJJJ
-爪	⿸𠂆卜	卜	SJJJ
-反	⿸𠂆又	又	XJJJ
+爪	⿸𠂆卜	𠂆 卜	MSJJ
+反	⿸𠂆又	𠂆 又	MXJJ
 介	⿱人⿰丿丨	人 丿 丨	ZAWJ
 父	⿱八乂	八 乂	ZXJJ
-从	⿰人人	人 人	ZJJJ
+从	⿰人人	人 人	ZZJJ
 仑	⿱人匕	人 匕	ZBJJ
-今	⿱亽𠃍	亽	JJJJ
-凶	⿶凵乂	凵 乂	JXJJ
+今	⿱亽𠃍	人 丶 𠃍	ZSJJ
+凶	⿶凵乂	凵 乂	TXJJ
 分	⿱八刀	分	XJJJ
-乏	⿱丿之	丿 之	AJJJ
+乏	⿱丿之	丿 丶	ASJJ
 公	⿱八厶	八 厶	ZOJJ
-仓	⿱人㔾	人 㔾	ZJJJ
+仓	⿱人㔾	人 㔾	ZTJJ
 月	⿵⺆二	月	IJJJ
-氏	⿸#𫠠		DJJJ
-勿	⿹勹⿰丿丿	勹 丿 丿	ZAJJ
+氏	⿸#𫠠	㇂ 一	JQDJ
+勿	⿹勹⿰丿丿	勹 丿 丿	ZAAJ
 欠	⿱⺈人	欠	OJJJ
 风	⿵几乂	几 乂	MXJJ
-丹	⿴⿻⺆一丶	⺆ 一 丶	JQSJ
+丹	⿴⿻⺆一丶	⺆ 一 丶	TQSJ
 匀	⿹勹冫	勹 冫	ZSJJ
 乌	⿱丿⿹#一	丿 一	AQJJ
 勾	⿹勹厶	勹 厶	ZOJJ
@@ -163,7 +163,7 @@ char	ids	roots	code
 亢	⿱亠几	亠 几	WMJJ
 方	⿱亠勹	方	MJJJ
 火	⿻人丷	火	OJJJ
-为	⿵⿽力丶丶	力 丶 丶	NSJJ
+为	⿵⿽力丶丶	力 丶 丶	NSSJ
 斗	⿽十⺀	十 ⺀	EWJJ
 忆	⿰忄乙	忄 乙	IJFJ
 计	⿰讠十	讠 十	YEJJ
@@ -175,64 +175,64 @@ char	ids	roots	code
 心	⿲丶⿺乚丶丶	心	IFJJ
 尺	⿸尸乀	尸 乀	MSJJ
 引	⿰弓丨	弓 丨	BWJJ
-丑	⿼ユ十	十	EJJJ
-巴	⿴巳丨	巳 丨	JWJJ
+丑	⿼ユ十	𠃍 一 十	JQEJ
+巴	⿴巳丨	巳 丨	TWJJ
 孔	⿰子乚	子 乚	ZJJJ
 队	⿰阝人	阝 人	OZJJ
-办	⿰⿹力丶丶	力 丶 丶	NSJJ
-以	⿲𠄌丶人	丶 人	SZJJ
+办	⿰⿹力丶丶	力 丶 丶	NSSJ
+以	⿲𠄌丶人	𠄌 丶 人	JSZJ
 允	⿱厶儿	厶 儿	OZJJ
-予	⿱龴𠄐	龴	JJJJ
+予	⿱龴𠄐	乛 丶 乛 亅	JSWJ
 邓	⿰又阝	又 阝	XOJJ
 劝	⿰又力	又 力	XNJJ
-双	⿰又又	又 又	XJJJ
-书	⿺⿻丨⿱𠃍𠃌丶	丨 丶	WSJJ
-幻	⿰幺𠃌	幺	PJJJ
-玉	⿱一圡	一 圡	QJJJ
+双	⿰又又	又 又	XXJJ
+书	⿺⿻丨⿱𠃍𠃌丶	丨 𠃍 𠃌 丶	WJSJ
+幻	⿰幺𠃌	幺 𠃌	PJJJ
+玉	⿱一圡	一 土 丶	QESJ
 刊	⿰干刂	干 刂	EBJJ
-未	⿻𰀁人	人	ZJJJ
-末	⿻𰀁人	人	ZJJJ
+未	⿻𰀁人	丨 二 人	WQZJ
+末	⿻𰀁人	丨 二 人	WQZJ
 示	⿱二小	示	YJJJ
-击	⿱𰀁凵	凵	JJJF
+击	⿱𰀁凵	丨 二 凵	WQTF
 打	⿰扌丁	扌 丁	UEJJ
-巧	⿰工丂	工 丂	EJJJ
+巧	⿰工丂	工 一 ㇉	EQJJ
 正	⿱一止	正	EJJJ
 扑	⿰扌卜	扌 卜	USJJ
-卉	⿱十廾	十 廾	ERJJ
+卉	⿱十廾	十 廾	EEJJ
 扒	⿰扌八	扌 八	UZJJ
 功	⿰工力	工 力	ENJJ
 扔	⿰扌乃	扌 乃	UNJJ
 去	⿱土厶	土 厶	EOJJ
-甘	⿴廿一	廿 一	RQJJ
-世	⿻⿺𠃊凵一	凵 一	JQJJ
+甘	⿴廿一	廿 一	EQJJ
+世	⿻⿺𠃊凵一	𠃊 凵 一	JTQJ
 艾	⿱艹乂	艹 乂	EXJJ
 古	⿱十口	古	EJFJ
-节	⿱艹𰆊	艹	EJFJ
-本	⿻十亼	十 亼	EJJJ
+节	⿱艹𰆊	艹 𠃌 丨	EJWJ
+本	⿻十亼	十 人 一	EZQJ
 术	⿺木丶	木 丶	ESJJ
 可	⿹丁口	可	TJFJ
-丙	⿱一内	一 内	QJDJ
-左	⿸𠂇工	工	EJJJ
-厉	⿸厂万	厂 万	MJJJ
+丙	⿱一内	一 人 冂	QZTJ
+左	⿸𠂇工	丿 一 工	AQEJ
+厉	⿸厂万	厂 一 勹	MQZJ
 石	⿸丆口	石	LJJJ
-右	⿸𠂇口	口	TJJJ
-布	⿸𠂇巾	巾	TJJJ
+右	⿸𠂇口	丿 一 口	AQTJ
+布	⿸𠂇巾	丿 一 巾	AQTJ
 夯	⿱大力	大 力	XNJJ
 戊	⿺⿻㇂⿸厂丿丶	㇂ 厂 丿 丶	JMSJ
-龙	⿺𡯃丶	丶	SJJJ
-平	⿻丅䒑	丅 䒑	JQJJ
+龙	⿺𡯃丶	丿 一 乚 丿 丶	AQSJ
+平	⿻丅䒑	一 丨 䒑	QWQJ
 灭	⿱一火	一 火	QOJJ
 轧	⿰车乚	车 乚	NJJJ
-东	⿻亅⿱⿻𠃊一八	亅 一 八	WQZJ
-卡	⿱上卜	上 卜	JSJJ
+东	⿻亅⿱⿻𠃊一八	亅 𠃊 一 八	WJZJ
+卡	⿱上卜	丨 一 一 卜	WQSJ
 北	⿲二丨匕	二 丨 匕	QWBJ
 占	⿱⺊口	占	SJDJ
-凸	#		FJFJ
-卢	⿱⺊尸	⺊ 尸	JMJJ
-业	⿱⿻〢丷一	丷 一	QQJJ
+凸	#	凸	TFJJ
+卢	⿱⺊尸	丨 一 尸	WQMJ
+业	⿱⿻〢丷一	丨 丨 丷 一	WWQJ
 旧	⿰丨日	丨 日	WCFD
-帅	⿰リ巾	巾	TFJJ
-归	⿰リ𫜹		JJJJ
+帅	⿰リ巾	丨 丿 巾	WATJ
+归	⿰リ𫜹	丨 丿 コ 一	WAQJ
 旦	⿱日一	日 一	CQFJ
 目	⿴囗二	目	VJJJ
 且	⿱⺝一	且	VFJJ
@@ -241,56 +241,56 @@ char	ids	roots	code
 申	⿻丨日	丨 日	WCFJ
 叮	⿰口丁	口 丁	TEFJ
 电	⿻乚日	乚 日	JCFJ
-号	⿱口丂	口 丂	TJFJ
+号	⿱口丂	口 一 ㇉	TQJJ
 田	⿴囗十	田	TFJD
 由	⿻丨日	由	TFJJ
 只	⿱口八	口 八	TZFJ
 叭	⿰口八	口 八	TZFJ
 史	⿻丿⿱口乀	丿 口 乀	ATSJ
-央	⿻人𠀃	人	ZFJJ
+央	⿻人𠀃	人 冂 一	ZTQJ
 兄	⿱口儿	口 儿	TZFJ
 叽	⿰口几	口 几	TMFJ
-叼	⿰口刁	口 刁	TJFH
-叫	⿰口丩	口 丩	TJFJ
-叩	⿰口卩	口 卩	TJFJ
+叼	⿰口刁	口 𠃌 ㇀	TJDH
+叫	⿰口丩	口 𠄌 丨	TJWJ
+叩	⿰口卩	口 卩	TTFJ
 叨	⿰口刀	口 刀	TBFJ
 另	⿱口力	口 力	TNFJ
 叹	⿰口又	口 又	TXFJ
 冉	⿻丨⿴⿻冂一一	丨 冂 一 一	WTQJ
 皿	⿱𦉫一	皿	TFJJ
-凹	#		FJJJ
+凹	#	凹	TFJJ
 囚	⿴囗人	囗 人	TZJJ
 四	⿴囗儿	囗 儿	TZFJ
 生	⿱牛一	生	RJJJ
 矢	⿱𠂉大	矢	XJJJ
-失	⿻人⿱𠂉一	人 一	ZQJJ
-乍	⿱𠂉⿰丨二	丨 二	WQJJ
+失	⿻人⿱𠂉一	人 丿 一 一	ZAQJ
+乍	⿱𠂉⿰丨二	丿 一 丨 二	AQQJ
 禾	⿱丿木	禾	RJJJ
 丘	⿱斤一	斤 一	BQJJ
 付	⿰亻寸	亻 寸	ZUJJ
-仗	⿰亻丈	亻 丈	ZJJJ
-代	⿰亻弋	亻 弋	ZJJJ
+仗	⿰亻丈	亻 丿 一 乀	ZASJ
+代	⿰亻弋	亻 ㇂ 一 丶	ZJSJ
 仙	⿰亻山	亻 山	ZKJJ
 们	⿰亻门	亻 门	ZTJJ
-仪	⿰亻义	亻 义	ZJJJ
+仪	⿰亻义	亻 丶 乂	ZSXJ
 白	⿱丿日	白	CJFJ
 仔	⿰亻子	亻 子	ZZJJ
-他	⿰亻也	亻 也	ZJJJ
-斥	⿸𠂆⿻丅丶	丅 丶	JSJJ
-瓜	⿸𠂆⿰厶乀	厶 乀	OSJJ
+他	⿰亻也	亻 乚 丨 𠃌	ZJJJ
+斥	⿸𠂆⿻丅丶	𠂆 一 丨 丶	MQSJ
+瓜	⿸𠂆⿰厶乀	𠂆 厶 乀	MOSJ
 乎	⿱丿⿻亅䒑	丿 亅 䒑	AWQJ
-丛	⿱从一	从 一	JQJJ
+丛	⿱从一	人 人 一	ZZQJ
 令	⿱亽龴	令	ZJJJ
-用	⿵⺆𰀁	⺆	JJJJ
+用	⿵⺆𰀁	⺆ 丨 二	TWQJ
 甩	⿻乚月	乚 月	JIJJ
-印	⿰𠀉卩	卩	JJJJ
+印	⿰𠀉卩	𠂆 一 一 卩	MQTJ
 尔	⿱⺈小	⺈ 小	BSJJ
 乐	⿻亅⿱#八	亅 八	WZJJ
 句	⿹勹口	勹 口	ZTJJ
 匆	⿹勹⿻⿰丿丿丶	勹 丿 丿 丶	ZASJ
-册	⿻⿰⺆⺆一	⺆ ⺆ 一	JQJJ
-卯	⿰𠂎卩	卩	JJJF
-犯	⿰犭㔾	犭 㔾	ZJJJ
+册	⿻⿰⺆⺆一	⺆ ⺆ 一	TTQJ
+卯	⿰𠂎卩	丿 卩	ATJF
+犯	⿰犭㔾	犭 㔾	ZTJJ
 外	⿰夕卜	夕 卜	XSJJ
 处	⿺夂卜	夂 卜	OSJJ
 冬	⿱夂⺀	夂 ⺀	OWJJ
@@ -305,7 +305,7 @@ char	ids	roots	code
 玄	⿱亠幺	亠 幺	WPJJ
 闪	⿵门人	门 人	TZJJ
 兰	⿱丷三	丷 三	QQJJ
-半	⿻⺌二	⺌ 二	JQJJ
+半	⿻⺌二	丶 丨 丿 二	SWQJ
 汁	⿰氵十	氵 十	IEJJ
 汇	⿰氵匚	氵 匚	IMJJ
 头	⿽大⺀	大 ⺀	XWJJ
@@ -314,22 +314,22 @@ char	ids	roots	code
 穴	⿱宀八	穴	MJJJ
 它	⿱宀匕	宀 匕	MBJJ
 讨	⿰讠寸	讠 寸	YUJJ
-写	⿱冖与	冖 与	MJJJ
-让	⿰讠上	讠 上	YJJJ
+写	⿱冖与	冖 ㇉ 一 一	MJQJ
+让	⿰讠上	讠 丨 一 一	YWQJ
 礼	⿰示乚	示 乚	YJJJ
-训	⿰讠川	讠 川	YJJJ
-议	⿰讠义	讠 义	YJJJ
-必	⿲丶⿱丶𠤎丶	丶 丶 丶	SFJJ
-讯	⿰讠卂	讠 卂	YJJF
-记	⿰讠己	讠 己	YJJJ
-永	⿱丶⿰⿹𠃌㇇⿱丿乀	丶 ㇇ 丿 乀	SJSJ
-司	⿹𠃌𠮛		JJFJ
+训	⿰讠川	讠 丿 丨 丨	YAWJ
+议	⿰讠义	讠 丶 乂	YSXJ
+必	⿲丶⿱丶𠤎丶	丶 丶 乚 丿 丶	SSSJ
+讯	⿰讠卂	讠 ㇈ 十	YJEF
+记	⿰讠己	讠 己	YTJJ
+永	⿱丶⿰⿹𠃌㇇⿱丿乀	丶 𠃌 ㇇ 丿 乀	SJSJ
+司	⿹𠃌𠮛	𠃌 一 口	JQTJ
 尼	⿸尸匕	尸 匕	MBJJ
-民	⿸巳𫠠	巳	JJJJ
+民	⿸巳𫠠	巳 ㇂ 一	TJQJ
 弗	⿻⿰丿丨弓	丿 丨 弓	AWBJ
 弘	⿰弓厶	弓 厶	BOJJ
 出	⿱屮凵	出	KJJF
-辽	⿺辶了	辶 了	OJJJ
+辽	⿺辶了	辶 了	OTJJ
 奶	⿰女乃	女 乃	XNJJ
 奴	⿰女又	女 又	XXJJ
 召	⿱刀口	刀 口	BTJJ
@@ -337,181 +337,181 @@ char	ids	roots	code
 皮	⿸⿻丨#又	皮	MJJJ
 边	⿺辶力	辶 力	ONJJ
 孕	⿱乃子	乃 子	NZJJ
-发	⿸⿺⿻丿𠃊丶又	丿 丶 又	ASXJ
+发	⿸⿺⿻丿𠃊丶又	丿 𠃊 丶 又	AJXJ
 圣	⿱又土	又 土	XEJJ
 对	⿰又寸	又 寸	XUJJ
 台	⿱厶口	台	OJJJ
-矛	⿹予丿	予 丿	JAJG
-纠	⿰纟丩	纟 丩	PJJJ
+矛	⿹予丿	乛 丶 乛 亅 丿	JSAG
+纠	⿰纟丩	纟 𠄌 丨	PJWJ
 母	⿻⿴#⺀一	⺀ 一	WQJJ
 幼	⿰幺力	幺 力	PNJJ
-丝	⿱⿰⿸𠃋𠃋⿸𠃋𠃋一	一	QJJJ
+丝	⿱⿰⿸𠃋𠃋⿸𠃋𠃋一	𠃋 𠃋 𠃋 𠃋 一	JJQJ
 邦	⿰丰阝	丰 阝	EOJJ
-式	⿹弋工	弋 工	JEJJ
-迂	⿺辶于	辶 于	OJJJ
-刑	⿰开刂	开 刂	JBJJ
-戎	⿹戈𠂇	戈	BJJJ
+式	⿹弋工	㇂ 一 丶 工	JQEJ
+迂	⿺辶于	辶 一 亅 一	OQQJ
+刑	⿰开刂	一 廾 刂	QEBJ
+戎	⿹戈𠂇	戈 丿 一	BAQJ
 动	⿰云力	云 力	SNJJ
 扛	⿰扌工	扌 工	UEDJ
 寺	⿱土寸	土 寸	EUJJ
 吉	⿱士口	士 口	ETJJ
 扣	⿰扌口	扌 口	UTJJ
-考	⿱耂丂	耂 丂	JJJJ
-托	⿰扌乇	扌 乇	UJJJ
-老	⿱耂匕	耂 匕	JBJJ
-巩	⿰工凡	工 凡	EJJJ
-圾	⿰土及	土 及	EJJJ
-执	⿰扌丸	扌 丸	UJJJ
+考	⿱耂丂	丿 一 十 一 ㇉	AQJJ
+托	⿰扌乇	扌 丿 乚 一	UAQJ
+老	⿱耂匕	丿 一 十 匕	AQBJ
+巩	⿰工凡	工 几 丶	EMSJ
+圾	⿰土及	土 ㇋ 人	EJZJ
+执	⿰扌丸	扌 丿 ㇈ 丶	UASJ
 扩	⿰扌广	扌 广	UMJJ
-扫	⿰扌𫜹	扌	UJJJ
-地	⿰土也	土 也	EJDJ
-场	⿰土𠃓	土	EDJJ
-扬	⿰扌𠃓	扌	UDJJ
+扫	⿰扌𫜹	扌 コ 一	UTQJ
+地	⿰土也	土 乚 丨 𠃌	EJJJ
+场	⿰土𠃓	土 𠄎 丿 丿	EJAJ
+扬	⿰扌𠃓	扌 𠄎 丿 丿	UJAJ
 耳	⿼干⿰丨二	耳	LJJJ
-芋	⿱艹于	艹 于	EJJJ
-共	⿱艹𬺢	艹	EJJJ
-芒	⿱艹亡	艹 亡	EJJJ
-亚	⿱一业	一 业	QJJJ
-芝	⿱艹之	艹 之	EJJJ
-朽	⿰木丂	木 丂	EJJJ
+芋	⿱艹于	艹 一 亅 一	EQQJ
+共	⿱艹𬺢	艹 一 八	EQZJ
+芒	⿱艹亡	艹 亠 𠃊	EWJJ
+亚	⿱一业	一 丨 丨 丷 一	QWQJ
+芝	⿱艹之	艹 丶	ESJJ
+朽	⿰木丂	木 一 ㇉	EQJJ
 朴	⿰木卜	木 卜	ESJJ
 机	⿰木几	木 几	EMJJ
 权	⿰木又	木 又	EXJJ
 过	⿺辶寸	辶 寸	OUJJ
 臣	⿷匚⿳丨コ丨	臣	LJJJ
-吏	⿻𠂇⿱口乀	口 乀	TSJJ
-再	⿱一冉	一 冉	QJJJ
-协	⿰十办	十 办	EJJJ
-西	⿱一𠁤	一	QJFJ
-压	⿸厂圡	厂 圡	MJJJ
-厌	⿸厂犬	厂 犬	MJJJ
-戌	⿵戊一	戊 一	JQJJ
-在	⿸𠂇⿰丨土	丨 土	WEJJ
-百	⿱丆日	丆 日	JCJJ
-有	⿸𠂇⺝	⺝	VJJJ
-存	⿸𠂇⿰丨子	丨 子	WZJJ
-而	⿱丆𦉫	丆	JJJJ
+吏	⿻𠂇⿱口乀	丿 一 口 乀	AQSJ
+再	⿱一冉	一 丨 冂 一 一	QWQJ
+协	⿰十办	十 力 丶 丶	ENSJ
+西	⿱一𠁤	一 儿 口	QZTJ
+压	⿸厂圡	厂 土 丶	MESJ
+厌	⿸厂犬	厂 大 丶	MXSJ
+戌	⿵戊一	㇂ 厂 丿 丶 一	JMQJ
+在	⿸𠂇⿰丨土	丿 一 丨 土	AQEJ
+百	⿱丆日	一 丿 日	QACJ
+有	⿸𠂇⺝	丿 一 ⺝	AQVJ
+存	⿸𠂇⿰丨子	丿 一 丨 子	AQZJ
+而	⿱丆𦉫	一 丿 冂 丨 丨	QAWJ
 页	⿱丆贝	页	CJJJ
 匠	⿷匚斤	匚 斤	MBJJ
-夸	⿱大亏	大 亏	XJJJ
+夸	⿱大亏	大 二 ㇉	XQJJ
 夺	⿱大寸	大 寸	XUJJ
-灰	⿸𠂇火	火	OJJJ
+灰	⿸𠂇火	丿 一 火	AQOJ
 达	⿺辶大	辶 大	OXJJ
 列	⿰歹刂	歹 刂	XBJJ
 死	⿸歹匕	歹 匕	XBJJ
-成	⿵戊𠃌	戊	JJJJ
+成	⿵戊𠃌	㇂ 厂 丿 丶 𠃌	JMJJ
 夹	⿻大䒑	大 䒑	XQJJ
 夷	⿻大弓	大 弓	XBJJ
 轨	⿰车九	车 九	NKJJ
-邪	⿰牙阝	牙 阝	JOJF
+邪	⿰牙阝	一 𠄌 丨 丿 阝	QJOF
 尧	⿱𭠍兀	尧	XJJJ
 划	⿰戈刂	戈 刂	BBJJ
-迈	⿺辶万	辶 万	OJJJ
-毕	⿱比十	比 十	JEDJ
-至	⿱𠫔土	土	EJJJ
+迈	⿺辶万	辶 一 勹	OQZJ
+毕	⿱比十	匕 匕 十	BBEJ
+至	⿱𠫔土	一 厶 土	QOEJ
 此	⿰止匕	止 匕	OBJJ
-贞	⿱⺊贝	⺊ 贝	JVJJ
-师	⿰リ帀	帀	JJJJ
+贞	⿱⺊贝	丨 一 贝	WQVJ
+师	⿰リ帀	丨 丿 一 巾	WATJ
 尘	⿱小土	小 土	SEJJ
 尖	⿱小大	小 大	SXJJ
 劣	⿱少力	少 力	SNJG
-光	⿱⺌兀	⺌ 兀	JJJJ
-当	⿱⺌𫜹	⺌	JJJD
+光	⿱⺌兀	丶 丨 丿 一 儿	SWZJ
+当	⿱⺌𫜹	丶 丨 丿 コ 一	SWQD
 早	⿱日十	日 十	CEFJ
-吁	⿰口于	口 于	TJFJ
+吁	⿰口于	口 一 亅 一	TQQJ
 吐	⿰口土	口 土	TEFJ
-吓	⿰口下	口 下	TJFJ
+吓	⿰口下	口 一 卜	TQSJ
 虫	⿱中⿰一丶	虫	TFJJ
-曲	⿻〢日	日	CFJJ
-团	⿴囗才	囗 才	TJJJ
-吕	⿱口口	口 口	TFJJ
-同	⿵冂𠮛	冂	TJJD
+曲	⿻〢日	丨 丨 日	WWCJ
+团	⿴囗才	囗 亅 一 丿	TWAJ
+吕	⿱口口	口 口	TTFJ
+同	⿵冂𠮛	冂 一 口	TQTD
 吊	⿱口巾	口 巾	TTFJ
-吃	⿰口乞	口 乞	TJFJ
+吃	⿰口乞	口 丿 一 乙	TAJJ
 因	⿴囗大	囗 大	TXJJ
-吸	⿰口及	口 及	TJFJ
+吸	⿰口及	口 ㇋ 人	TJZJ
 吗	⿰口马	口 马	TXFJ
 吆	⿰口幺	口 幺	TPFF
-屿	⿰山与	山 与	KJJJ
-屹	⿰山乞	山 乞	KJJJ
+屿	⿰山与	山 ㇉ 一 一	KJQJ
+屹	⿰山乞	山 丿 一 乙	KAJJ
 岁	⿱山夕	山 夕	KXJJ
-帆	⿰巾凡	巾 凡	TJJJ
+帆	⿰巾凡	巾 几 丶	TMSJ
 回	⿴囗口	回	TFJD
-岂	⿱山己	山 己	KJJJ
+岂	⿱山己	山 己	KTJJ
 则	⿰贝刂	贝 刂	VBJJ
-刚	⿰冈刂	冈 刂	JBJJ
-网	⿵冂⿰乂乂	冂 乂 乂	TXJJ
+刚	⿰冈刂	冂 乂 刂	TXBJ
+网	⿵冂⿰乂乂	冂 乂 乂	TXXJ
 肉	⿵内人	肉	IJJJ
-年	⿱𠂉㐄	㐄	JJJJ
+年	⿱𠂉㐄	丿 一 十 𠃊	AQJJ
 朱	⿻牛人	牛 人	NZJJ
-先	⿱𠂒儿	儿	ZJJJ
-丢	⿱𡈼厶	厶	OJJJ
-廷	⿺廴𡈼	廴	JJJD
+先	⿱𠂒儿	丨 一 丿 一 儿	WQZJ
+丢	⿱𡈼厶	丿 土 厶	AEOJ
+廷	⿺廴𡈼	㇋ 乀 丿 土	JSED
 舌	⿱千口	舌	YJJJ
-竹	⿰⿱𠂉丨亇	丨 亇	WJJJ
-迁	⿺辶千	辶 千	OJJJ
-乔	⿱丿夰	丿 夰	AJJJ
-迄	⿺辶乞	辶 乞	OJJJ
-伟	⿰亻韦	亻 韦	ZJJJ
-传	⿰亻专	亻 专	ZJJJ
-乒	⿱斤丆	斤 丆	BJJJ
-乓	⿱丘丶	丘 丶	JSJJ
+竹	⿰⿱𠂉丨亇	丿 一 丨 ⺈ 亅	AQWJ
+迁	⿺辶千	辶 丿 十	OAEJ
+乔	⿱丿夰	丿 大 丿 丨	AXWJ
+迄	⿺辶乞	辶 丿 一 乙	OAJJ
+伟	⿰亻韦	亻 丨 二 𠃌	ZWJJ
+传	⿰亻专	亻 𠃑 二 丶	ZJSJ
+乒	⿱斤丆	斤 一 丿	BQAJ
+乓	⿱丘丶	斤 一 丶	BQSJ
 休	⿰亻木	亻 木	ZEJJ
-伍	⿰亻五	亻 五	ZJJJ
-伏	⿰亻犬	亻 犬	ZJJJ
-优	⿰亻尤	亻 尤	ZJJJ
-臼	⿴#⿰一一	一 一	QJFJ
+伍	⿰亻五	亻 一 丨 一 𠃍	ZQJJ
+伏	⿰亻犬	亻 大 丶	ZXSJ
+优	⿰亻尤	亻 丿 乚 一 丶	ZASJ
+臼	⿴#⿰一一	一 一	QQJJ
 伐	⿰亻戈	亻 戈	ZBJJ
-延	⿺廴𠂛	廴	JDJJ
+延	⿺廴𠂛	㇋ 乀 丿 止	JSOJ
 仲	⿰亻中	亻 中	ZTJJ
 件	⿰亻牛	亻 牛	ZNJJ
-任	⿰亻壬	亻 壬	ZJJJ
-伤	⿰亻𱐩	亻	ZJJJ
-价	⿰亻介	亻 介	ZJJJ
-伦	⿰亻仑	亻 仑	ZJJJ
+任	⿰亻壬	亻 丿 士	ZAEJ
+伤	⿰亻𱐩	亻 丿 一 力	ZANJ
+价	⿰亻介	亻 人 丿 丨	ZZWJ
+伦	⿰亻仑	亻 人 匕	ZZBJ
 份	⿰亻分	亻 分	ZXJJ
-华	⿱化十	化 十	JEJJ
-仰	⿰亻卬	亻 卬	ZJJJ
+华	⿱化十	亻 乚 丿 十	ZJEJ
+仰	⿰亻卬	亻 卩	ZTJJ
 仿	⿰亻方	亻 方	ZMJG
 伙	⿰亻火	亻 火	ZOJJ
-伪	⿰亻为	亻 为	ZJJJ
+伪	⿰亻为	亻 力 丶 丶	ZNSJ
 自	⿱丿目	丿 目	AVJJ
-伊	⿰亻尹	亻 尹	ZJJJ
+伊	⿰亻尹	亻 丿 コ 一	ZAQJ
 血	⿱丿皿	丿 皿	ATJJ
-向	⿱丿冋	丿 冋	AFJD
-似	⿰亻以	亻 以	ZJJJ
-后	⿸𠂆𠮛		JFJJ
-行	⿰彳亍	彳 亍	AJJJ
+向	⿱丿冋	丿 冂 口	ATTD
+似	⿰亻以	亻 𠄌 丶 人	ZJZJ
+后	⿸𠂆𠮛	𠂆 一 口	MQTJ
+行	⿰彳亍	彳 一 丁	AQEJ
 舟	⿱丿𮯱	舟	IJFJ
 全	⿱人王	人 王	ZEJJ
 会	⿱人云	人 云	ZSJJ
-杀	⿱乂朩	乂 朩	XJJJ
+杀	⿱乂朩	乂 亅 一 八	XWZJ
 合	⿱亼口	合	TJJJ
 兆	⿰冫⿺儿⿱丿丶	冫 儿 丿 丶	SZSJ
 企	⿱人止	人 止	ZOJJ
-众	⿱人从	人 从	ZJJJ
-爷	⿱父𰆊	父	JJJJ
-伞	⿻个䒑	个 䒑	JQJJ
-创	⿰仓刂	仓 刂	JBJJ
+众	⿱人从	人 人 人	ZZZJ
+爷	⿱父𰆊	八 乂 𠃌 丨	ZXWJ
+伞	⿻个䒑	人 丨 䒑	ZWQJ
+创	⿰仓刂	人 㔾 刂	ZTBJ
 肌	⿰月几	月 几	IMFJ
 肋	⿰月力	月 力	INJJ
 朵	⿱几木	几 木	MEJJ
-杂	⿱九朩	九 朩	KJJJ
-危	⿱⺈厄	⺈ 厄	BJJJ
+杂	⿱九朩	九 亅 一 八	KWZJ
+危	⿱⺈厄	⺈ 厂 㔾	BMTJ
 旬	⿹勹日	勹 日	ZCJJ
 旨	⿱匕日	匕 日	BCGJ
 旭	⿺九日	九 日	KCJD
 负	⿱⺈贝	⺈ 贝	BVJJ
-匈	⿹勹凶	勹 凶	ZJJJ
+匈	⿹勹凶	勹 凵 乂	ZTXJ
 名	⿱夕口	夕 口	XTJJ
 各	⿱夂口	各	TJJJ
-多	⿱夕夕	夕 夕	XJJJ
-争	⿻亇⺕	亇 ⺕	JJJJ
-色	⿱⺈巴	⺈ 巴	BJJJ
+多	⿱夕夕	夕 夕	XXJJ
+争	⿻亇⺕	⺈ 亅 コ 一	BWQJ
+色	⿱⺈巴	⺈ 巳 丨	BTWJ
 壮	⿰丬士	丬 士	MEJJ
 冲	⿰冫中	冫 中	STJJ
 妆	⿰丬女	丬 女	MXJJ
-冰	⿰冫水	冫 水	SJJJ
+冰	⿰冫水	冫 ㇇ 亅 丶 丿	SJAJ
 庄	⿸广土	广 土	MEJJ
 庆	⿸广大	广 大	MXJJ
 亦	⿱亠⿰丿小	亠 丿 小	WASJ
@@ -521,726 +521,726 @@ char	ids	roots	code
 衣	⿱亠𧘇	衣	IJJJ
 次	⿰冫欠	冫 欠	SOJJ
 产	⿳亠丷厂	亠 丷 厂	WQMJ
-决	⿰冫夬	冫 夬	SJJJ
-亥	⿱丶𠀔	丶	SJJJ
-充	⿱𠫓儿	儿	ZJJJ
-妄	⿱亡女	亡 女	JXJJ
-闭	⿵门才	门 才	TJJG
+决	⿰冫夬	冫 人 𠃍 一	SZQJ
+亥	⿱丶𠀔	丶 一 𠃋 丿 人	SQZJ
+充	⿱𠫓儿	厶 一 儿	OQZJ
+妄	⿱亡女	亠 𠃊 女	WJXJ
+闭	⿵门才	门 亅 一 丿	TWAG
 问	⿵门口	门 口	TTJJ
 闯	⿵门马	门 马	TXJJ
 羊	⿱䒑𰀁	羊	XJJF
-并	⿱䒑廾	䒑 廾	QRJJ
+并	⿱䒑廾	䒑 廾	QEJJ
 关	⿱䒑大	䒑 大	QXJJ
 米	⿻⺌𠆣	米	SJJJ
 灯	⿰火丁	火 丁	OEJJ
-州	⿲𬼀忄丨	忄 丨	IWFJ
+州	⿲𬼀忄丨	丿 丶 忄 丨	ASWJ
 汗	⿰氵干	氵 干	IEJJ
-污	⿰氵亏	氵 亏	IJJJ
+污	⿰氵亏	氵 二 ㇉	IQJJ
 江	⿰氵工	氵 工	IEJJ
-汛	⿰氵卂	氵 卂	IJJJ
-池	⿰氵也	氵 也	IJJJ
+汛	⿰氵卂	氵 ㇈ 十	IJEJ
+池	⿰氵也	氵 乚 丨 𠃌	IJJJ
 汝	⿰氵女	氵 女	IXJJ
-汤	⿰氵𠃓	氵	IJJJ
-忙	⿰忄亡	忄 亡	IJFJ
-兴	⿱𭕄𬺢		JJJJ
-宇	⿱宀于	宀 于	MJJJ
+汤	⿰氵𠃓	氵 𠄎 丿 丿	IJAJ
+忙	⿰忄亡	忄 亠 𠃊	IWJJ
+兴	⿱𭕄𬺢	丶 丷 一 八	SQZJ
+宇	⿱宀于	宀 一 亅 一	MQQJ
 守	⿱宀寸	宀 寸	MUJJ
-宅	⿱宀乇	宀 乇	MJJJ
+宅	⿱宀乇	宀 丿 乚 一	MAQJ
 字	⿱宀子	宀 子	MZJJ
 安	⿱宀女	宀 女	MXJJ
-讲	⿰讠井	讠 井	YJJJ
-讳	⿰讠韦	讠 韦	YJJJ
+讲	⿰讠井	讠 廾 一	YEQJ
+讳	⿰讠韦	讠 丨 二 𠃌	YWJJ
 军	⿱冖车	冖 车	MNJJ
-讶	⿰讠牙	讠 牙	YJJG
-许	⿰讠午	讠 午	YJJJ
-讹	⿰讠化	讠 化	YJJJ
-论	⿰讠仑	讠 仑	YJJJ
-讼	⿰讠公	讠 公	YJJJ
-农	⿸⿻丿冖𰀠	丿 冖	AMJJ
-讽	⿰讠风	讠 风	YJJJ
+讶	⿰讠牙	讠 一 𠄌 丨 丿	YQAG
+许	⿰讠午	讠 丿 一 十	YAEJ
+讹	⿰讠化	讠 亻 乚 丿	YZAJ
+论	⿰讠仑	讠 人 匕	YZBJ
+讼	⿰讠公	讠 八 厶	YZOJ
+农	⿸⿻丿冖𰀠	丿 冖 卜 丿	AMAJ
+讽	⿰讠风	讠 几 乂	YMXJ
 设	⿰讠殳	讠 殳	YOJJ
 访	⿰讠方	讠 方	YMJJ
-诀	⿰讠夬	讠 夬	YJJJ
-寻	⿱𫜹寸	寸	UJJJ
-那	⿰𭃂阝	阝	OJJJ
-迅	⿺辶卂	辶 卂	OJJJ
-尽	⿱尺⺀	尺 ⺀	JWJJ
-导	⿱巳寸	巳 寸	JUJJ
-异	⿱巳廾	巳 廾	JRJF
-弛	⿰弓也	弓 也	BJJJ
+诀	⿰讠夬	讠 人 𠃍 一	YZQJ
+寻	⿱𫜹寸	コ 一 寸	TQUJ
+那	⿰𭃂阝	𠃌 丨 二 阝	JWOJ
+迅	⿺辶卂	辶 ㇈ 十	OJEJ
+尽	⿱尺⺀	尸 乀 ⺀	MSWJ
+导	⿱巳寸	巳 寸	TUJJ
+异	⿱巳廾	巳 廾	TEJF
+弛	⿰弓也	弓 乚 丨 𠃌	BJJJ
 孙	⿰子小	子 小	ZSJJ
 阵	⿰阝车	阝 车	ONJJ
 阳	⿰阝日	阝 日	OCJD
-收	⿰丩攵	丩 攵	JOJJ
-阶	⿰阝介	阝 介	OJJF
+收	⿰丩攵	𠄌 丨 攵	JWOJ
+阶	⿰阝介	阝 人 丿 丨	OZWF
 阴	⿰阝月	阝 月	OIJJ
 防	⿰阝方	阝 方	OMJJ
 奸	⿰女干	女 干	XEJJ
 如	⿰女口	女 口	XTJJ
-妇	⿰女𫜹	女	XJJJ
-妃	⿰女己	女 己	XJJJ
+妇	⿰女𫜹	女 コ 一	XTQJ
+妃	⿰女己	女 己	XTJJ
 好	⿰女子	女 子	XZJJ
-她	⿰女也	女 也	XJJJ
+她	⿰女也	女 乚 丨 𠃌	XJJJ
 妈	⿰女马	女 马	XXJJ
 戏	⿰又戈	又 戈	XBJJ
 羽	⿰习习	羽	PJJH
 观	⿰又见	又 见	XVJJ
 欢	⿰又欠	又 欠	XOJJ
-买	⿱乛头	乛 头	JJJJ
+买	⿱乛头	乛 大 ⺀	JXWJ
 红	⿰纟工	纟 工	PEJJ
 驮	⿰马大	马 大	XXJJ
-纤	⿰纟千	纟 千	PJJJ
-驯	⿰马川	马 川	XJJJ
-约	⿰纟勺	纟 勺	PJJJ
-级	⿰纟及	纟 及	PJJJ
-纪	⿰纟己	纟 己	PJJJ
-驰	⿰马也	马 也	XJJJ
-纫	⿰纟刃	纟 刃	PJJF
-巡	⿺辶巛	辶 巛	OJJJ
+纤	⿰纟千	纟 丿 十	PAEJ
+驯	⿰马川	马 丿 丨 丨	XAWJ
+约	⿰纟勺	纟 勹 丶	PZSJ
+级	⿰纟及	纟 ㇋ 人	PJZJ
+纪	⿰纟己	纟 己	PTJJ
+驰	⿰马也	马 乚 丨 𠃌	XJJJ
+纫	⿰纟刃	纟 𠃌 丿 丶	PJSF
+巡	⿺辶巛	辶 𡿨 𡿨 𡿨	OJJJ
 寿	⿱丰寸	丰 寸	EUJJ
-弄	⿱王廾	王 廾	ERJJ
-麦	⿱龶夂	龶 夂	JOJJ
+弄	⿱王廾	王 廾	EEJJ
+麦	⿱龶夂	丨 二 一 夂	WQOJ
 玖	⿰王久	王 久	EXJJ
 玛	⿰王马	王 马	EXJJ
-形	⿰开彡	开 彡	JAJJ
-进	⿺辶井	辶 井	OJJJ
-戒	⿹戈廾	戈 廾	BRJJ
-吞	⿱天口	天 口	JTJJ
-远	⿺辶元	辶 元	OJJJ
-违	⿺辶韦	辶 韦	OJJJ
-韧	⿰韦刃	韦 刃	JJJF
+形	⿰开彡	一 廾 彡	QEAJ
+进	⿺辶井	辶 廾 一	OEQJ
+戒	⿹戈廾	戈 廾	BEJJ
+吞	⿱天口	一 大 口	QXTJ
+远	⿺辶元	辶 二 儿	OQZJ
+违	⿺辶韦	辶 丨 二 𠃌	OWJJ
+韧	⿰韦刃	丨 二 𠃌 𠃌 丿 丶	WQSF
 运	⿺辶云	辶 云	OSJJ
 扶	⿰扌夫	扌 夫	UXJJ
-抚	⿰扌无	扌 无	UDJJ
+抚	⿰扌无	扌 一 丿 乚 一	UQQJ
 坛	⿰土云	土 云	ESJJ
-技	⿰扌支	扌 支	UJJJ
-坏	⿰土不	土 不	EJJJ
+技	⿰扌支	扌 十 又	UEXJ
+坏	⿰土不	土 一 丿 卜	EQSJ
 抠	⿰扌区	扌 区	UMDJ
-扰	⿰扌尤	扌 尤	UJJJ
-扼	⿰扌厄	扌 厄	UJJJ
-拒	⿰扌巨	扌 巨	UJJJ
+扰	⿰扌尤	扌 丿 乚 一 丶	UASJ
+扼	⿰扌厄	扌 厂 㔾	UMTJ
+拒	⿰扌巨	扌 匚 コ	UMTJ
 找	⿰扌戈	扌 戈	UBDJ
-批	⿰扌比	扌 比	UJJJ
+批	⿰扌比	扌 匕 匕	UBBJ
 址	⿰土止	土 止	EODJ
 扯	⿰扌止	扌 止	UOJJ
 走	⿱土龰	走	OJJJ
 抄	⿰扌少	扌 少	USJJ
 贡	⿱工贝	工 贝	EVJJ
-汞	⿱工水	工 水	EJJJ
+汞	⿱工水	工 ㇇ 亅 丶 丿	EJAJ
 坝	⿰土贝	土 贝	EVJJ
 攻	⿰工攵	工 攵	EOJJ
 赤	⿱土⿰丿小	土 丿 小	EASJ
 折	⿰扌斤	扌 斤	UBDJ
-抓	⿰扌爪	扌 爪	UJDJ
-扳	⿰扌反	扌 反	UJJJ
-抡	⿰扌仑	扌 仑	UJJJ
+抓	⿰扌爪	扌 𠂆 卜	UMSJ
+扳	⿰扌反	扌 𠂆 又	UMXJ
+抡	⿰扌仑	扌 人 匕	UZBJ
 扮	⿰扌分	扌 分	UXJJ
-抢	⿰扌仓	扌 仓	UJDJ
-孝	⿱耂子	耂 子	JZJJ
+抢	⿰扌仓	扌 人 㔾	UZTJ
+孝	⿱耂子	丿 一 十 子	AQZJ
 坎	⿰土欠	土 欠	EOJJ
-均	⿰土匀	土 匀	EJJJ
-抑	⿰扌卬	扌 卬	UJJJ
-抛	⿰扌𠠵	扌	UDJJ
+均	⿰土匀	土 勹 冫	EZSJ
+抑	⿰扌卬	扌 卩	UTJJ
+抛	⿰扌𠠵	扌 九 力	UKNJ
 投	⿰扌殳	扌 殳	UOJJ
 坟	⿰土文	土 文	EYDJ
-坑	⿰土亢	土 亢	EJDJ
-抗	⿰扌亢	扌 亢	UJJJ
+坑	⿰土亢	土 亠 几	EWMJ
+抗	⿰扌亢	扌 亠 几	UWMJ
 坊	⿰土方	土 方	EMJJ
-抖	⿰扌斗	扌 斗	UJJJ
+抖	⿰扌斗	扌 十 ⺀	UEWJ
 护	⿰扌户	扌 户	UMJJ
-壳	⿱士冗	士 冗	EJJJ
+壳	⿱士冗	士 冖 几	EMMJ
 志	⿱士心	士 心	EIJJ
-块	⿰土夬	土 夬	EJJJ
-扭	⿰扌丑	扌 丑	UJJJ
-声	⿱士𠃜	士	EJJJ
-把	⿰扌巴	扌 巴	UJJJ
-报	⿰扌𠬝	扌	UJJJ
-拟	⿰扌以	扌 以	UJDJ
-却	⿰去卩	去 卩	JJJJ
-抒	⿰扌予	扌 予	UJJJ
-劫	⿰去力	去 力	JNJF
+块	⿰土夬	土 人 𠃍 一	EZQJ
+扭	⿰扌丑	扌 𠃍 一 十	UJEJ
+声	⿱士𠃜	士 尸 丨	EMWJ
+把	⿰扌巴	扌 巳 丨	UTWJ
+报	⿰扌𠬝	扌 卩 又	UTXJ
+拟	⿰扌以	扌 𠄌 丶 人	UJZJ
+却	⿰去卩	土 厶 卩	EOTJ
+抒	⿰扌予	扌 乛 丶 乛 亅	UJWJ
+劫	⿰去力	土 厶 力	EONF
 芙	⿱艹夫	艹 夫	EXJJ
-芜	⿱艹无	艹 无	EDJJ
-苇	⿱艹韦	艹 韦	EJJJ
-芽	⿱艹牙	艹 牙	EJJG
-花	⿱艹化	艹 化	EJJJ
+芜	⿱艹无	艹 一 丿 乚 一	EQQJ
+苇	⿱艹韦	艹 丨 二 𠃌	EWJJ
+芽	⿱艹牙	艹 一 𠄌 丨 丿	EQAG
+花	⿱艹化	艹 亻 乚 丿	EZAJ
 芹	⿱艹斤	艹 斤	EBJJ
-芥	⿱艹介	艹 介	EJJJ
+芥	⿱艹介	艹 人 丿 丨	EZWJ
 芬	⿱艹分	艹 分	EXJJ
-苍	⿱艹仓	艹 仓	EJJJ
+苍	⿱艹仓	艹 人 㔾	EZTJ
 芳	⿱艹方	艹 方	EMJJ
-严	⿳一⿻〢丷厂	一 丷 厂	QQMJ
+严	⿳一⿻〢丷厂	一 丨 丨 丷 厂	QWMJ
 芦	⿱艹户	艹 户	EMJJ
 芯	⿱艹心	艹 心	EIJJ
-劳	⿱𫇦力	力	NJFJ
+劳	⿱𫇦力	艹 冖 力	EMNJ
 克	⿱古儿	古 儿	EZJJ
-芭	⿱艹巴	艹 巴	EJJJ
-苏	⿱艹办	艹 办	EJJJ
+芭	⿱艹巴	艹 巳 丨	ETWJ
+苏	⿱艹办	艹 力 丶 丶	ENSJ
 杆	⿰木干	木 干	EEJJ
 杠	⿰木工	木 工	EEJJ
 杜	⿰木土	木 土	EEJJ
-材	⿰木才	木 才	EJJG
+材	⿰木才	木 亅 一 丿	EWAG
 村	⿰木寸	木 寸	EUJJ
-杖	⿰木丈	木 丈	EJJJ
+杖	⿰木丈	木 丿 一 乀	EASJ
 杏	⿱木口	木 口	ETJJ
 杉	⿰木彡	木 彡	EAJJ
-巫	⿻工从	工 从	EJJJ
-极	⿰木及	木 及	EJJJ
+巫	⿻工从	工 人 人	EZZJ
+极	⿰木及	木 ㇋ 人	EJZJ
 李	⿱木子	木 子	EZJJ
-杨	⿰木𠃓	木	EJJJ
-求	⿺⿻𬺰⿰冫⿱丿丶丶	冫 丿 丶 丶	SASJ
+杨	⿰木𠃓	木 𠄎 丿 丿	EJAJ
+求	⿺⿻𬺰⿰冫⿱丿丶丶	亅 一 冫 丿 丶 丶	WQSJ
 甫	⿺⿻十⺝丶	十 ⺝ 丶	EVSJ
-匣	⿷匚甲	匚 甲	MFJJ
-更	⿻丆⿱日乀	丆 日 乀	JCSJ
-束	⿻𰀉人	人	ZJFJ
-吾	⿱五口	五 口	JTJJ
-豆	⿱𠮛䒑	䒑	QJFJ
-两	⿱一⿻从冂	一 从 冂	QJTJ
+匣	⿷匚甲	匚 丨 日	MWCJ
+更	⿻丆⿱日乀	一 丿 日 乀	QASJ
+束	⿻𰀉人	十 口 人	ETZJ
+吾	⿱五口	一 丨 一 𠃍 口	QWTJ
+豆	⿱𠮛䒑	一 口 䒑	QTQJ
+两	⿱一⿻从冂	一 人 人 冂	QZTJ
 酉	⿴西一	酉	TJJD
 丽	⿱一⿰⿵冂丶⿵冂丶	一 冂 丶 冂 丶	QTSJ
 医	⿷匚矢	匚 矢	MXJJ
-辰	⿸厂⿱二𰀠	厂 二	MQJJ
-励	⿰厉力	厉 力	JNJJ
-否	⿱不口	不 口	JTJJ
-还	⿺辶不	辶 不	OJJJ
-尬	⿺尢介	尢 介	JJJJ
-歼	⿰歹千	歹 千	XJJJ
+辰	⿸厂⿱二𰀠	厂 二 卜 丿	MQAJ
+励	⿰厉力	厂 一 勹 力	MQNJ
+否	⿱不口	一 丿 卜 口	QATJ
+还	⿺辶不	辶 一 丿 卜	OQSJ
+尬	⿺尢介	丿 乚 一 人 丿 丨	AJWJ
+歼	⿰歹千	歹 丿 十	XAEJ
 来	⿻十⿱䒑人	十 䒑 人	EQZJ
 连	⿺辶车	辶 车	ONJJ
 轩	⿰车干	车 干	NEJJ
-步	⿱止𣥂	止	OJDJ
-卤	⿱⺊龱	⺊ 龱	JJJJ
-坚	⿱𰀡土	土	EFFJ
+步	⿱止𣥂	止 丿 丨 丿	OAAJ
+卤	⿱⺊龱	丨 一 囗 乂	WQXJ
+坚	⿱𰀡土	丨 丨 又 土	WWEJ
 肖	⿱⺌⺝	肖	IJJJ
 旱	⿱日干	日 干	CEFF
 盯	⿰目丁	目 丁	VEJJ
 呈	⿱口王	口 王	TEFJ
 时	⿰日寸	日 寸	CUJJ
-吴	⿱口天	口 天	TJFJ
+吴	⿱口天	口 一 大	TQXJ
 助	⿰且力	且 力	VNJJ
 县	⿱且厶	且 厶	VOFJ
 里	⿱⿻甲一一	里	LFJJ
 呆	⿱口木	口 木	TEFJ
-吱	⿰口支	口 支	TJFJ
-吠	⿰口犬	口 犬	TJFJ
+吱	⿰口支	口 十 又	TEXJ
+吠	⿰口犬	口 大 丶	TXSJ
 呕	⿰口区	口 区	TMFJ
-园	⿴囗元	囗 元	TJJJ
+园	⿴囗元	囗 二 儿	TQZJ
 旷	⿰日广	日 广	CMJJ
-围	⿴囗韦	囗 韦	TJJJ
-呀	⿰口牙	口 牙	TJFG
-吨	⿰口屯	口 屯	TJFJ
-足	⿱口龰	口 龰	TJFJ
+围	⿴囗韦	囗 丨 二 𠃌	TWJJ
+呀	⿰口牙	口 一 𠄌 丨 丿	TQAG
+吨	⿰口屯	口 乚 一 凵	TJTJ
+足	⿱口龰	口 人 丨 一	TZQJ
 邮	⿰由阝	由 阝	TOFJ
 男	⿱田力	田 力	TNFJ
 困	⿴囗木	囗 木	TEJJ
 吵	⿰口少	口 少	TSFJ
 串	⿻中口	中 口	TTFJ
 员	⿱口贝	口 贝	TVFJ
-呐	⿰口内	口 内	TJFJ
+呐	⿰口内	口 人 冂	TZTJ
 听	⿰口斤	口 斤	TBFJ
-吟	⿰口今	口 今	TJFJ
+吟	⿰口今	口 人 丶 𠃍	TZJJ
 吩	⿰口分	口 分	TXFJ
-呛	⿰口仓	口 仓	TJFJ
-吻	⿰口勿	口 勿	TJFJ
+呛	⿰口仓	口 人 㔾	TZTJ
+吻	⿰口勿	口 勹 丿 丿	TZAJ
 吹	⿰口欠	口 欠	TOFJ
-呜	⿰口乌	口 乌	TJFJ
-吭	⿰口亢	口 亢	TJFJ
-吧	⿰口巴	口 巴	TJFJ
-邑	⿱口巴	口 巴	TJFJ
-吼	⿰口孔	口 孔	TJFJ
-囤	⿴囗屯	囗 屯	TJJD
-别	⿰另刂	另 刂	FBFJ
-吮	⿰口允	口 允	TJFJ
+呜	⿰口乌	口 丿 一	TAQJ
+吭	⿰口亢	口 亠 几	TWMJ
+吧	⿰口巴	口 巳 丨	TTWJ
+邑	⿱口巴	口 巳 丨	TTWJ
+吼	⿰口孔	口 子 乚	TZJJ
+囤	⿴囗屯	囗 乚 一 凵	TJTD
+别	⿰另刂	口 力 刂	TNBJ
+吮	⿰口允	口 厶 儿	TOZJ
 岖	⿰山区	山 区	KMJJ
-岗	⿱山冈	山 冈	KJJJ
-帐	⿰巾长	巾 长	TJJJ
-财	⿰贝才	贝 才	VJJG
+岗	⿱山冈	山 冂 乂	KTXJ
+帐	⿰巾长	巾 卜 丿 一	TSQJ
+财	⿰贝才	贝 亅 一 丿	VWAG
 针	⿰钅十	钅 十	EEJJ
 钉	⿰钅丁	钅 丁	EEJJ
 牡	⿰牛土	牛 土	NEJJ
-告	⿱𠂒口	口	TJDJ
-我	⿱丿⿻亅𭟮	丿 亅	AWJJ
+告	⿱𠂒口	丨 一 丿 一 口	WQTJ
+我	⿱丿⿻亅𭟮	丿 亅 戈 一	AWQJ
 乱	⿰舌乚	舌 乚	YJJJ
 利	⿰禾刂	禾 刂	RBJJ
 秃	⿱禾几	禾 几	RMJJ
 秀	⿱禾乃	禾 乃	RNJJ
 私	⿰禾厶	禾 厶	ROJJ
-每	⿱𠂉母	母	JJJJ
-兵	⿱丘八	丘 八	JZJJ
+每	⿱𠂉母	丿 一 ⺀ 一	AQQJ
+兵	⿱丘八	斤 一 八	BQZJ
 估	⿰亻古	亻 古	ZEJJ
-体	⿰亻本	亻 本	ZJJJ
+体	⿰亻本	亻 十 人 一	ZEQJ
 何	⿰亻可	亻 可	ZTJJ
-佐	⿰亻左	亻 左	ZJJJ
-佑	⿰亻右	亻 右	ZJJJ
-但	⿰亻旦	亻 旦	ZFJJ
-伸	⿰亻申	亻 申	ZFJJ
+佐	⿰亻左	亻 丿 一 工	ZAEJ
+佑	⿰亻右	亻 丿 一 口	ZATJ
+但	⿰亻旦	亻 日 一	ZCQJ
+伸	⿰亻申	亻 丨 日	ZWCJ
 佃	⿰亻田	亻 田	ZTJD
-作	⿰亻乍	亻 乍	ZJJJ
+作	⿰亻乍	亻 丿 一 丨 二	ZAQJ
 伯	⿰亻白	亻 白	ZCJD
 伶	⿰亻令	亻 令	ZZJJ
-佣	⿰亻用	亻 用	ZJJJ
-低	⿰亻氐	亻 氐	ZJJJ
-你	⿰亻尔	亻 尔	ZJJJ
-住	⿰亻主	亻 主	ZJJJ
+佣	⿰亻用	亻 ⺆ 丨 二	ZTQJ
+低	⿰亻氐	亻 ㇂ 一 丶	ZJSJ
+你	⿰亻尔	亻 ⺈ 小	ZBSJ
+住	⿰亻主	亻 亠 土	ZWEJ
 位	⿰亻立	亻 立	ZLJJ
-伴	⿰亻半	亻 半	ZJJJ
+伴	⿰亻半	亻 丶 丨 丿 二	ZSQJ
 身	⿱丿⿹⿴⿻冂丿二一	丿 冂 丿 二 一	ATQJ
-皂	⿱白七	白 七	CJJJ
-伺	⿰亻司	亻 司	ZJJJ
-佛	⿰亻弗	亻 弗	ZJJJ
+皂	⿱白七	白 乚 一	CJQJ
+伺	⿰亻司	亻 𠃌 一 口	ZJTJ
+佛	⿰亻弗	亻 丿 丨 弓	ZABJ
 囱	⿱丿⿴囗夂	丿 囗 夂	ATOJ
 近	⿺辶斤	辶 斤	OBJJ
-彻	⿰彳切	彳 切	AJJJ
+彻	⿰彳切	彳 乚 一 刀	AJBJ
 役	⿰彳殳	彳 殳	AOJJ
-返	⿺辶反	辶 反	OJJJ
-余	⿱亼朩	亼 朩	JJJJ
-希	⿱乂布	乂 布	XJJJ
-坐	⿱𠦏一	一	QJJJ
+返	⿺辶反	辶 𠂆 又	OMXJ
+余	⿱亼朩	人 一 亅 一 八	ZQZJ
+希	⿱乂布	乂 丿 一 巾	XATJ
+坐	⿱𠦏一	丨 人 人 一 一	WZQJ
 谷	⿳八人口	八 人 口	ZZTJ
-妥	⿱爫女	爫 女	JXJJ
-含	⿱今口	今 口	JTJJ
+妥	⿱爫女	丿 丶 丷 女	ASXJ
+含	⿱今口	人 丶 𠃍 口	ZSTJ
 邻	⿰令阝	令 阝	ZOJJ
 岔	⿱分山	分 山	XKGF
 肝	⿰月干	月 干	IEFJ
 肛	⿰月工	月 工	IEJJ
 肚	⿰月土	月 土	IEFJ
 肘	⿰月寸	月 寸	IUJJ
-肠	⿰月𠃓	月	IJJJ
+肠	⿰月𠃓	月 𠄎 丿 丿	IJAJ
 龟	⿱⺈⿻乚日	⺈ 乚 日	BJCJ
 甸	⿹勹田	勹 田	ZTJD
 免	⿱⺈⿻⿸丿乚口	⺈ 丿 乚 口	BATJ
 狂	⿰犭王	犭 王	ZEJJ
-犹	⿰犭尤	犭 尤	ZJJJ
+犹	⿰犭尤	犭 丿 乚 一 丶	ZASJ
 狈	⿰犭贝	犭 贝	ZVJJ
-角	⿱⺈用	⺈ 用	BJJJ
-删	⿰册刂	册 刂	JBJJ
-条	⿱夂朩	夂 朩	OJJJ
-彤	⿰丹彡	丹 彡	JAJJ
-卵	⿰𠂑卪	卪	JJJJ
+角	⿱⺈用	⺈ ⺆ 丨 二	BTQJ
+删	⿰册刂	⺆ ⺆ 一 刂	TTBJ
+条	⿱夂朩	夂 亅 一 八	OWZJ
+彤	⿰丹彡	⺆ 一 丶 彡	TQAJ
+卵	⿰𠂑卪	丿 丶 卩 丶	ASSJ
 灸	⿱久火	久 火	XOJJ
 岛	⿱丿⿹⿴#丶山	丿 丶 山	ASKJ
 刨	⿰包刂	包 刂	MBJJ
-迎	⿺辶卬	辶 卬	OJJJ
-饭	⿰饣反	饣 反	ZJJJ
+迎	⿺辶卬	辶 卩	OTJJ
+饭	⿰饣反	饣 𠂆 又	ZMXJ
 饮	⿰饣欠	饣 欠	ZOJJ
 系	⿱丿糸	丿 糸	APJJ
 言	⿳亠二口	言	YJJJ
-冻	⿰冫东	冫 东	SJJJ
-状	⿰丬犬	丬 犬	MJJJ
+冻	⿰冫东	冫 亅 𠃊 一 八	SWZJ
+状	⿰丬犬	丬 大 丶	MXSJ
 亩	⿱亠田	亠 田	WTJJ
-况	⿰冫兄	冫 兄	SFJJ
+况	⿰冫兄	冫 口 儿	STZJ
 床	⿸广木	广 木	MEJJ
 库	⿸广车	广 车	MNJJ
-庇	⿸广比	广 比	MJJJ
-疗	⿸疒了	疒 了	MJJJ
+庇	⿸广比	广 匕 匕	MBBJ
+疗	⿸疒了	疒 了	MTJJ
 吝	⿱文口	文 口	YTJD
-应	⿸广⿱𭕄一	广 一	MQJJ
+应	⿸广⿱𭕄一	广 丶 丷 一	MSQJ
 这	⿺辶文	辶 文	OYJJ
 冷	⿰冫令	冫 令	SZJJ
 庐	⿸广户	广 户	MMJJ
-序	⿸广予	广 予	MJJJ
+序	⿸广予	广 乛 丶 乛 亅	MJWJ
 辛	⿱立十	立 十	LEJJ
-弃	⿱𠫓廾	廾	RJJJ
+弃	⿱𠫓廾	厶 一 廾	OQEJ
 冶	⿰冫台	冫 台	SOJJ
-忘	⿱亡心	亡 心	JIJJ
+忘	⿱亡心	亠 𠃊 心	WJIJ
 闰	⿵门王	门 王	TEJJ
 闲	⿵门木	门 木	TEJJ
 间	⿵门日	门 日	TCJJ
 闷	⿵门心	门 心	TIJJ
-判	⿰半刂	半 刂	JBJJ
-兑	⿱丷兄	丷 兄	QFJJ
+判	⿰半刂	丶 丨 丿 二 刂	SWBJ
+兑	⿱丷兄	丷 口 儿	QTZJ
 灶	⿰火土	火 土	OEJJ
 灿	⿰火山	火 山	OKJJ
-灼	⿰火勺	火 勺	OJJJ
-弟	⿱丷𢎨	丷	QJJG
+灼	⿰火勺	火 勹 丶	OZSJ
+弟	⿱丷𢎨	丷 丨 弓 丿	QWAG
 汪	⿰氵王	氵 王	IEJJ
 沐	⿰氵木	氵 木	IEJJ
-沛	⿰氵巿	氵 巿	IJJJ
-汰	⿰氵太	氵 太	IJJJ
-沥	⿰氵历	氵 历	IJJJ
+沛	⿰氵巿	氵 十 冂	IETJ
+汰	⿰氵太	氵 大 丶	IXSJ
+沥	⿰氵历	氵 厂 力	IMNJ
 沙	⿰氵少	氵 少	ISJJ
-汽	⿰氵气	氵 气	IJJJ
+汽	⿰氵气	氵 丿 一 一 ㇈	IAJJ
 沃	⿰氵夭	氵 夭	IXJJ
-沦	⿰氵仑	氵 仑	IJJJ
-汹	⿰氵凶	氵 凶	IJJJ
-泛	⿰氵乏	氵 乏	IJJJ
-沧	⿰氵仓	氵 仓	IJJJ
+沦	⿰氵仑	氵 人 匕	IZBJ
+汹	⿰氵凶	氵 凵 乂	ITXJ
+泛	⿰氵乏	氵 丿 丶	IASJ
+沧	⿰氵仓	氵 人 㔾	IZTJ
 没	⿰氵殳	氵 殳	IOJJ
-沟	⿰氵勾	氵 勾	IJJJ
+沟	⿰氵勾	氵 勹 厶	IZOJ
 沪	⿰氵户	氵 户	IMJJ
-沈	⿰氵冘	氵 冘	IJJJ
-沉	⿰氵冗	氵 冗	IJJJ
+沈	⿰氵冘	氵 丿 乚 冖	IAMJ
+沉	⿰氵冗	氵 冖 几	IMMJ
 沁	⿰氵心	氵 心	IIJJ
-怀	⿰忄不	忄 不	IJFJ
-忧	⿰忄尤	忄 尤	IJFJ
-忱	⿰忄冘	忄 冘	IJFJ
-快	⿰忄夬	忄 夬	IJFJ
-完	⿱宀元	宀 元	MJJJ
+怀	⿰忄不	忄 一 丿 卜	IQSJ
+忧	⿰忄尤	忄 丿 乚 一 丶	IASJ
+忱	⿰忄冘	忄 丿 乚 冖	IAMJ
+快	⿰忄夬	忄 人 𠃍 一	IZQJ
+完	⿱宀元	宀 二 儿	MQZJ
 宋	⿱宀木	宀 木	MEJJ
-宏	⿱宀厷	宀 厷	MJJJ
+宏	⿱宀厷	宀 丿 一 厶	MAOJ
 牢	⿱宀牛	宀 牛	MNJJ
 究	⿱穴九	穴 九	MKJJ
 穷	⿱穴力	穴 力	MNJJ
 灾	⿱宀火	宀 火	MOJJ
-良	⿱丶艮	丶 艮	SOJJ
+良	⿱丶艮	丶 艮	SRJJ
 证	⿰讠正	讠 正	YEJJ
 启	⿸户口	户 口	MTJJ
-评	⿰讠平	讠 平	YJJJ
+评	⿰讠平	讠 一 丨 䒑	YQQJ
 补	⿰衤卜	衤 卜	USJJ
 初	⿰衤刀	衤 刀	UBJJ
 社	⿰示土	示 土	YEJJ
-祀	⿰示巳	示 巳	YJJJ
-识	⿰讠只	讠 只	YFJJ
-诈	⿰讠乍	讠 乍	YJJJ
-诉	⿰讠斥	讠 斥	YJJD
-罕	⿱㓁干	㓁 干	JEJJ
-诊	⿰讠㐱	讠 㐱	YJJJ
-词	⿰讠司	讠 司	YJJJ
-译	⿰讠𠬤	讠	YJJJ
-君	⿱尹口	尹 口	JTJJ
-灵	⿱𫜹火	火	OJJJ
-即	⿰⿸𢀳丶卩	丶 卩	SJJJ
+祀	⿰示巳	示 巳	YTJJ
+识	⿰讠只	讠 口 八	YTZJ
+诈	⿰讠乍	讠 丿 一 丨 二	YAQJ
+诉	⿰讠斥	讠 𠂆 一 丨 丶	YMSD
+罕	⿱㓁干	冖 儿 干	MZEJ
+诊	⿰讠㐱	讠 人 彡	YZAJ
+词	⿰讠司	讠 𠃌 一 口	YJTJ
+译	⿰讠𠬤	讠 又 丨 二	YXQJ
+君	⿱尹口	丿 コ 一 口	ATTJ
+灵	⿱𫜹火	コ 一 火	TQOJ
+即	⿰⿸𢀳丶卩	巳 一 丶 卩	TQTJ
 层	⿸尸云	尸 云	MSJJ
-屁	⿸尸比	尸 比	MJJJ
-尿	⿸尸水	尸 水	MJJJ
-尾	⿸尸毛	尸 毛	MJJJ
-迟	⿺辶尺	辶 尺	OJJJ
-局	⿸尸⿹𠃌口	尸 口	MTJJ
-改	⿰己攵	己 攵	JOJJ
-张	⿰弓长	弓 长	BJJJ
-忌	⿱己心	己 心	JIJJ
+屁	⿸尸比	尸 匕 匕	MBBJ
+尿	⿸尸水	尸 ㇇ 亅 丶 丿	MJAJ
+尾	⿸尸毛	尸 丿 乚 一 一	MAQJ
+迟	⿺辶尺	辶 尸 乀	OMSJ
+局	⿸尸⿹𠃌口	尸 𠃌 口	MJTJ
+改	⿰己攵	己 攵	TOJJ
+张	⿰弓长	弓 卜 丿 一	BSQJ
+忌	⿱己心	己 心	TIJJ
 际	⿰阝示	阝 示	OYJJ
-陆	⿰阝击	阝 击	OJJF
+陆	⿰阝击	阝 丨 二 凵	OWTF
 阿	⿰阝可	阝 可	OTJJ
-陈	⿰阝东	阝 东	OJJJ
+陈	⿰阝东	阝 亅 𠃊 一 八	OWZJ
 阻	⿰阝且	阝 且	OVJJ
-附	⿰阝付	阝 付	OJJJ
-坠	⿱队土	队 土	JEJJ
-妓	⿰女支	女 支	XJJJ
+附	⿰阝付	阝 亻 寸	OZUJ
+坠	⿱队土	阝 人 土	OZEJ
+妓	⿰女支	女 十 又	XEXJ
 妙	⿰女少	女 少	XSJJ
 妖	⿰女夭	女 夭	XXJJ
-姊	⿰女𠂔	女	XJJG
+姊	⿰女𠂔	女 丨 丿	XWAG
 妨	⿰女方	女 方	XMJJ
 妒	⿰女户	女 户	XMJJ
-努	⿱奴力	奴 力	JNJJ
-忍	⿱刃心	刃 心	JIJJ
-劲	⿰𢀖力	力	NJJJ
+努	⿱奴力	女 又 力	XXNJ
+忍	⿱刃心	𠃌 丿 丶 心	JAIJ
+劲	⿰𢀖力	㇇ 丶 工 力	JSNJ
 矣	⿱厶矢	厶 矢	OXJJ
 鸡	⿰又鸟	又 鸟	XTJJ
-纬	⿰纟韦	纟 韦	PJJJ
+纬	⿰纟韦	纟 丨 二 𠃌	PWJJ
 驱	⿰马区	马 区	XMJJ
-纯	⿰纟屯	纟 屯	PJJJ
+纯	⿰纟屯	纟 乚 一 凵	PJTJ
 纱	⿰纟少	纟 少	PSJJ
-纲	⿰纟冈	纟 冈	PJJJ
-纳	⿰纟内	纟 内	PJJJ
-驳	⿰马爻	马 爻	XJJJ
-纵	⿰纟从	纟 从	PJJJ
+纲	⿰纟冈	纟 冂 乂	PTXJ
+纳	⿰纟内	纟 人 冂	PZTJ
+驳	⿰马爻	马 乂 乂	XXXJ
+纵	⿰纟从	纟 人 人	PZZJ
 纷	⿰纟分	纟 分	PXJJ
-纸	⿰纟氏	纟 氏	PDJJ
+纸	⿰纟氏	纟 ㇂ 一	PJQJ
 纹	⿰纟文	纟 文	PYJJ
 纺	⿰纟方	纟 方	PMJJ
 驴	⿰马户	马 户	XMJJ
-纽	⿰纟丑	纟 丑	PJJJ
-奉	⿱𡗗𰀁		JJJJ
-玩	⿰王元	王 元	EJJJ
-环	⿰王不	王 不	EJJJ
-武	⿹⿽弋一止	弋 一 止	JQOJ
+纽	⿰纟丑	纟 𠃍 一 十	PJEJ
+奉	⿱𡗗𰀁	人 三 丨 二	ZQQJ
+玩	⿰王元	王 二 儿	EQZJ
+环	⿰王不	王 一 丿 卜	EQSJ
+武	⿹⿽弋一止	㇂ 一 丶 一 止	JQOJ
 青	⿱龶⺝	青	VJJJ
-责	⿱龶贝	龶 贝	JVJJ
+责	⿱龶贝	丨 二 一 贝	WQVJ
 现	⿰王见	王 见	EVJJ
 玫	⿰王攵	王 攵	EOJJ
-表	⿱龶𧘇	龶	JJJJ
+表	⿱龶𧘇	丨 二 一 乀 丿	WQAJ
 规	⿰夫见	夫 见	XVDJ
-抹	⿰扌末	扌 末	UJJJ
+抹	⿰扌末	扌 丨 二 人	UWZJ
 卦	⿰圭卜	圭 卜	ESJJ
 坷	⿰土可	土 可	ETJJ
-坯	⿰土丕	土 丕	EJDJ
+坯	⿰土丕	土 一 丿 卜 一	EQQJ
 拓	⿰扌石	扌 石	ULDJ
-拢	⿰扌龙	扌 龙	UJJJ
-拔	⿰扌犮	扌 犮	UJJJ
-坪	⿰土平	土 平	EJJJ
-拣	⿰扌𫠣	扌	UJJJ
-坦	⿰土旦	土 旦	EFJJ
-担	⿰扌旦	扌 旦	UFJJ
-坤	⿰土申	土 申	EFDJ
-押	⿰扌甲	扌 甲	UFDJ
+拢	⿰扌龙	扌 丿 一 乚 丿 丶	UASJ
+拔	⿰扌犮	扌 丿 一 又 丶	UASJ
+坪	⿰土平	土 一 丨 䒑	EQQJ
+拣	⿰扌𫠣	扌 𠃌 𠃊 一 八	UJZJ
+坦	⿰土旦	土 日 一	ECQJ
+担	⿰扌旦	扌 日 一	UCQJ
+坤	⿰土申	土 丨 日	EWCJ
+押	⿰扌甲	扌 丨 日	UWCJ
 抽	⿰扌由	扌 由	UTDD
-拐	⿰扌另	扌 另	UFJJ
-拖	⿰扌㐌	扌 㐌	UJDJ
+拐	⿰扌另	扌 口 力	UTNJ
+拖	⿰扌㐌	扌 丿 一 乚 丨 𠃌	UAJJ
 者	⿱耂日	者	YJJJ
 拍	⿰扌白	扌 白	UCJJ
 顶	⿰丁页	丁 页	ECJJ
-拆	⿰扌斥	扌 斥	UJDD
+拆	⿰扌斥	扌 𠂆 一 丨 丶	UMSD
 拎	⿰扌令	扌 令	UZJJ
-拥	⿰扌用	扌 用	UJDJ
-抵	⿰扌氐	扌 氐	UJJJ
-拘	⿰扌句	扌 句	UJJJ
-势	⿱执力	执 力	JNJJ
+拥	⿰扌用	扌 ⺆ 丨 二	UTQJ
+抵	⿰扌氐	扌 ㇂ 一 丶	UJSJ
+拘	⿰扌句	扌 勹 口	UZTJ
+势	⿱执力	扌 丿 ㇈ 丶 力	UANJ
 抱	⿰扌包	扌 包	UMDJ
-拄	⿰扌主	扌 主	UJJJ
+拄	⿰扌主	扌 亠 土	UWEJ
 垃	⿰土立	土 立	ELJJ
 拉	⿰扌立	扌 立	ULJJ
-拦	⿰扌兰	扌 兰	UJJJ
-幸	⿱土𢆉	土	EJJF
-拌	⿰扌半	扌 半	UJJJ
-拧	⿰扌宁	扌 宁	UJJJ
-拂	⿰扌弗	扌 弗	UJJJ
+拦	⿰扌兰	扌 丷 三	UQQJ
+幸	⿱土𢆉	土 丷 干	EQEF
+拌	⿰扌半	扌 丶 丨 丿 二	USQJ
+拧	⿰扌宁	扌 宀 丁	UMEJ
+拂	⿰扌弗	扌 丿 丨 弓	UABJ
 拙	⿰扌出	扌 出	UKJF
-招	⿰扌召	扌 召	UJDJ
+招	⿰扌召	扌 刀 口	UBTJ
 坡	⿰土皮	土 皮	EMDJ
 披	⿰扌皮	扌 皮	UMDJ
-拨	⿰扌发	扌 发	UJJJ
-择	⿰扌𠬤	扌	UJJJ
+拨	⿰扌发	扌 丿 𠃊 丶 又	UAXJ
+择	⿰扌𠬤	扌 又 丨 二	UXQJ
 抬	⿰扌台	扌 台	UOJJ
-拇	⿰扌母	扌 母	UJJJ
-拗	⿰扌幼	扌 幼	UJJJ
-其	⿱⿴龷二八	龷 二 八	JQZJ
+拇	⿰扌母	扌 ⺀ 一	UWQJ
+拗	⿰扌幼	扌 幺 力	UPNJ
+其	⿱⿴龷二八	艹 一 二 八	EQZJ
 取	⿰耳又	耳 又	LXJJ
-茉	⿱艹末	艹 末	EJJJ
+茉	⿱艹末	艹 丨 二 人	EWZJ
 苦	⿱艹古	艹 古	EEJJ
 昔	⿱艹𣄼	昔	CJJJ
 苛	⿱艹可	艹 可	ETJJ
-若	⿱艹右	艹 右	EJJJ
-茂	⿱艹戊	艹 戊	EJJJ
-苹	⿱艹平	艹 平	EJJJ
+若	⿱艹右	艹 丿 一 口	EATJ
+茂	⿱艹戊	艹 ㇂ 厂 丿 丶	EJSJ
+苹	⿱艹平	艹 一 丨 䒑	EQQJ
 苗	⿱艹田	艹 田	ETJD
-英	⿱艹央	艹 央	EFJJ
-苟	⿱艹句	艹 句	EJJJ
-苑	⿱艹夗	艹 夗	EJJJ
+英	⿱艹央	艹 人 冂 一	EZQJ
+苟	⿱艹句	艹 勹 口	EZTJ
+苑	⿱艹夗	艹 夕 㔾	EXTJ
 苞	⿱艹包	艹 包	EMJJ
-范	⿱艹氾	艹 氾	EJJJ
-直	⿱十⿴𠀃三	十 三	EQJJ
+范	⿱艹氾	艹 氵 㔾	EITJ
+直	⿱十⿴𠀃三	十 冂 一 三	ETQJ
 茁	⿱艹出	艹 出	EKJF
-茄	⿱艹加	艹 加	EJJJ
-茎	⿱艹𢀖	艹	EJFJ
+茄	⿱艹加	艹 力 口	ENTJ
+茎	⿱艹𢀖	艹 ㇇ 丶 工	EJEJ
 苔	⿱艹台	艹 台	EOJD
-茅	⿱艹矛	艹 矛	EJJG
+茅	⿱艹矛	艹 乛 丶 乛 亅 丿	EJAG
 枉	⿰木王	木 王	EEJJ
 林	⿰木木	林	EJJJ
-枝	⿰木支	木 支	EJJJ
-杯	⿰木不	木 不	EJJJ
+枝	⿰木支	木 十 又	EEXJ
+杯	⿰木不	木 一 丿 卜	EQSJ
 枢	⿰木区	木 区	EMJJ
-柜	⿰木巨	木 巨	EJJJ
+柜	⿰木巨	木 匚 コ	EMTJ
 枚	⿰木攵	木 攵	EOJJ
 析	⿰木斤	木 斤	EBJJ
-板	⿰木反	木 反	EJJJ
-松	⿰木公	木 公	EJJJ
-枪	⿰木仓	木 仓	EJJJ
-枫	⿰木风	木 风	EJJJ
-构	⿰木勾	木 勾	EJJJ
-杭	⿰木亢	木 亢	EJJJ
+板	⿰木反	木 𠂆 又	EMXJ
+松	⿰木公	木 八 厶	EZOJ
+枪	⿰木仓	木 人 㔾	EZTJ
+枫	⿰木风	木 几 乂	EMXJ
+构	⿰木勾	木 勹 厶	EZOJ
+杭	⿰木亢	木 亠 几	EWMJ
 杰	⿱木灬	木 灬	EOJJ
-述	⿺辶术	辶 术	OJJJ
-枕	⿰木冘	木 冘	EJJJ
-丧	⿱⿻土丷𰀠	土 丷	EQJJ
-或	⿹戈𬺣	戈	BJFJ
-画	⿱一𰢵	一	QJFJ
+述	⿺辶术	辶 木 丶	OESJ
+枕	⿰木冘	木 丿 乚 冖	EAMJ
+丧	⿱⿻土丷𰀠	土 丷 卜 丿	EQAJ
+或	⿹戈𬺣	戈 口 一	BTQJ
+画	⿱一𰢵	一 凵 田	QTTJ
 卧	⿰臣卜	臣 卜	LSJJ
-事	⿻𬺰⿱口⺕	口 ⺕	TJJJ
-刺	⿰朿刂	朿 刂	JBJJ
-枣	⿱朿⺀	朿 ⺀	JWJJ
+事	⿻𬺰⿱口⺕	亅 一 口 コ 一	WQQJ
+刺	⿰朿刂	十 贝 刂	EVBJ
+枣	⿱朿⺀	十 贝 ⺀	EVWJ
 雨	⿱一𠕒	雨	MJFJ
-卖	⿱十买	十 买	EJJJ
-郁	⿰有阝	有 阝	JOJF
-矾	⿰石凡	石 凡	LJJJ
+卖	⿱十买	十 乛 大 ⺀	EJWJ
+郁	⿰有阝	丿 一 ⺝ 阝	AQOF
+矾	⿰石凡	石 几 丶	LMSJ
 矿	⿰石广	石 广	LMJJ
 码	⿰石马	石 马	LXJJ
-厕	⿸厂则	厂 则	MJJJ
+厕	⿸厂则	厂 贝 刂	MVBJ
 奈	⿱大示	大 示	XYJJ
-奔	⿱大卉	大 卉	XJJJ
+奔	⿱大卉	大 十 廾	XEEJ
 奇	⿱大可	大 可	XTJJ
 奋	⿱大田	大 田	XTJJ
-态	⿱太心	太 心	JIJJ
+态	⿱太心	大 丶 心	XSIJ
 欧	⿰区欠	区 欠	MOJJ
 殴	⿰区殳	区 殳	MOJJ
-垄	⿱龙土	龙 土	JEJJ
-妻	⿱⿻十⺕女	十 ⺕ 女	EJXJ
-轰	⿱车双	车 双	NJJJ
+垄	⿱龙土	丿 一 乚 丿 丶 土	AQEJ
+妻	⿱⿻十⺕女	十 コ 一 女	ETXJ
+轰	⿱车双	车 又 又	NXXJ
 顷	⿰匕页	匕 页	BCDJ
-转	⿰车专	车 专	NJJJ
+转	⿰车专	车 𠃑 二 丶	NJSJ
 斩	⿰车斤	车 斤	NBJJ
-轮	⿰车仑	车 仑	NJJJ
+轮	⿰车仑	车 人 匕	NZBJ
 软	⿰车欠	车 欠	NOJJ
-到	⿰至刂	至 刂	JBJJ
+到	⿰至刂	一 厶 土 刂	QOBJ
 非	⿲三〢三	非	VJJD
-叔	⿰尗又	尗 又	FXJJ
-歧	⿰止支	止 支	OJJJ
+叔	⿰尗又	丨 一 一 小 又	WQXJ
+歧	⿰止支	止 十 又	OEXJ
 肯	⿱止⺝	止 ⺝	OVJJ
-齿	⿱止⿶凵人	止 凵 人	OJZJ
-些	⿱此二	此 二	JQJJ
-卓	⿱⺊早	⺊ 早	JFJJ
-虎	⿸虍几	虍 几	JMJJ
-虏	⿸虍力	虍 力	JNJJ
-肾	⿱𰀡⺝	⺝	VJJJ
-贤	⿱𰀡贝	贝	VFFJ
-尚	⿱⺌冋	⺌ 冋	JFJJ
+齿	⿱止⿶凵人	止 凵 人	OTZJ
+些	⿱此二	止 匕 二	OBQJ
+卓	⿱⺊早	丨 一 日 十	WQEJ
+虎	⿸虍几	丨 一 乚 一 几	WQMJ
+虏	⿸虍力	丨 一 乚 一 力	WQNJ
+肾	⿱𰀡⺝	丨 丨 又 ⺝	WWVJ
+贤	⿱𰀡贝	丨 丨 又 贝	WWVJ
+尚	⿱⺌冋	丶 丨 丿 冂 口	SWTJ
 旺	⿰日王	日 王	CEJJ
-具	⿱⿵冂三𬺢	冂 三	TQJJ
-味	⿰口未	口 未	TJFJ
-果	⿻甲𠆣	甲	FFJJ
-昆	⿱日比	日 比	CJFJ
-国	⿴囗玉	囗 玉	TJJJ
-哎	⿰口艾	口 艾	TJFJ
+具	⿱⿵冂三𬺢	冂 三 一 八	TQZJ
+味	⿰口未	口 丨 二 人	TWZJ
+果	⿻甲𠆣	丨 日 一 人	WCZJ
+昆	⿱日比	日 匕 匕	CBBJ
+国	⿴囗玉	囗 一 土 丶	TQSJ
+哎	⿰口艾	口 艹 乂	TEXJ
 咕	⿰口古	口 古	TEFJ
-昌	⿱日日	日 日	CFJJ
+昌	⿱日日	日 日	CCFJ
 呵	⿰口可	口 可	TTFJ
-畅	⿰申𠃓	申	FFJJ
+畅	⿰申𠃓	丨 日 𠄎 丿 丿	WCAJ
 明	⿰日月	日 月	CIJJ
-易	⿱日勿	日 勿	CJFJ
-咙	⿰口龙	口 龙	TJFJ
-昂	⿱日卬	日 卬	CJFJ
+易	⿱日勿	日 勹 丿 丿	CZAJ
+咙	⿰口龙	口 丿 一 乚 丿 丶	TASJ
+昂	⿱日卬	日 卩	CTFJ
 迪	⿺辶由	辶 由	OTFJ
-典	⿱⿻〢𠔼𬺢		FJJJ
+典	⿱⿻〢𠔼𬺢	丨 丨 冂 一 一 八	WWZJ
 固	⿴囗古	囗 古	TEJJ
 忠	⿱中心	中 心	TIFJ
-呻	⿰口申	口 申	TFFJ
-咒	⿱吅几	吅 几	JMFJ
-咋	⿰口乍	口 乍	TJFJ
-咐	⿰口付	口 付	TJFJ
-呼	⿰口乎	口 乎	TJFJ
+呻	⿰口申	口 丨 日	TWCJ
+咒	⿱吅几	口 口 几	TTMJ
+咋	⿰口乍	口 丿 一 丨 二	TAQJ
+咐	⿰口付	口 亻 寸	TZUJ
+呼	⿰口乎	口 丿 亅 䒑	TAQJ
 鸣	⿰口鸟	口 鸟	TTFJ
-咏	⿰口永	口 永	TJFJ
-呢	⿰口尼	口 尼	TJFJ
+咏	⿰口永	口 丶 𠃌 ㇇ 丿 乀	TSSJ
+呢	⿰口尼	口 尸 匕	TMBJ
 咄	⿰口出	口 出	TKFF
-咖	⿰口加	口 加	TJFJ
-岸	⿱山厈	山 厈	KJJF
+咖	⿰口加	口 力 口	TNTJ
+岸	⿱山厈	山 厂 干	KMEF
 岩	⿱山石	山 石	KLJJ
 帖	⿰巾占	巾 占	TSJJ
 罗	⿱罒夕	罒 夕	VXFJ
-帜	⿰巾只	巾 只	TFJJ
+帜	⿰巾只	巾 口 八	TTZJ
 帕	⿰巾白	巾 白	TCJJ
 岭	⿰山令	山 令	KZJJ
-凯	⿰岂几	岂 几	JMJJ
+凯	⿰岂几	山 己 几	KTMJ
 败	⿰贝攵	贝 攵	VOJJ
-账	⿰贝长	贝 长	VJJJ
-贩	⿰贝反	贝 反	VJJJ
-贬	⿰贝乏	贝 乏	VJJJ
-购	⿰贝勾	贝 勾	VJJJ
-贮	⿰贝㝉	贝 㝉	VJJJ
-图	⿴囗冬	囗 冬	TJJJ
-钓	⿰钅勺	钅 勺	EJJJ
+账	⿰贝长	贝 卜 丿 一	VSQJ
+贩	⿰贝反	贝 𠂆 又	VMXJ
+贬	⿰贝乏	贝 丿 丶	VASJ
+购	⿰贝勾	贝 勹 厶	VZOJ
+贮	⿰贝㝉	贝 宀 一	VMQJ
+图	⿴囗冬	囗 夂 ⺀	TOWJ
+钓	⿰钅勺	钅 勹 丶	EZSJ
 制	⿰⿻牛冂刂	牛 冂 刂	NTBJ
 知	⿰矢口	矢 口	XTJJ
-迭	⿺辶失	辶 失	OJJJ
-氛	⿹气分	气 分	JXJJ
-垂	⿻𡈼龷	龷	JJJJ
+迭	⿺辶失	辶 人 丿 一 一	OZQJ
+氛	⿹气分	丿 一 一 ㇈ 分	AQXJ
+垂	⿻𡈼龷	丿 土 艹 一	AEQJ
 牧	⿰牛攵	牛 攵	NOJJ
-物	⿰牛勿	牛 勿	NJJJ
-乖	⿻千北	千 北	JJJJ
+物	⿰牛勿	牛 勹 丿 丿	NZAJ
+乖	⿻千北	丿 十 二 丨 匕	AEBJ
 刮	⿰舌刂	舌 刂	YBJJ
 秆	⿰禾干	禾 干	REJF
 和	⿰禾口	禾 口	RTJJ
 季	⿱禾子	禾 子	RZJJ
 委	⿱禾女	禾 女	RXJJ
-秉	⿱丿𣏃	丿	AJJJ
+秉	⿱丿𣏃	丿 十 コ 一 人	AEZJ
 佳	⿰亻圭	亻 圭	ZEJJ
-侍	⿰亻寺	亻 寺	ZJJJ
-岳	⿱丘山	丘 山	JKJF
-供	⿰亻共	亻 共	ZJJJ
-使	⿰亻吏	亻 吏	ZJJJ
-例	⿰亻列	亻 列	ZJJJ
-侠	⿰亻夹	亻 夹	ZJJJ
+侍	⿰亻寺	亻 土 寸	ZEUJ
+岳	⿱丘山	斤 一 山	BQKF
+供	⿰亻共	亻 艹 一 八	ZEZJ
+使	⿰亻吏	亻 丿 一 口 乀	ZASJ
+例	⿰亻列	亻 歹 刂	ZXBJ
+侠	⿰亻夹	亻 大 䒑	ZXQJ
 侥	⿰亻尧	亻 尧	ZXJJ
-版	⿰片反	片 反	JJJJ
-侄	⿰亻至	亻 至	ZJJJ
-侦	⿰亻贞	亻 贞	ZJJJ
-侣	⿰亻吕	亻 吕	ZFJD
-侧	⿰亻则	亻 则	ZJJJ
-凭	⿱任几	任 几	JMJJ
-侨	⿰亻乔	亻 乔	ZJJJ
-佩	⿰亻𫥞	亻	ZJJJ
-货	⿱化贝	化 贝	JVJJ
-侈	⿰亻多	亻 多	ZJJJ
+版	⿰片反	丿 丨 一 𠃍 𠂆 又	AWXJ
+侄	⿰亻至	亻 一 厶 土	ZQEJ
+侦	⿰亻贞	亻 丨 一 贝	ZWVJ
+侣	⿰亻吕	亻 口 口	ZTTD
+侧	⿰亻则	亻 贝 刂	ZVBJ
+凭	⿱任几	亻 丿 士 几	ZAMJ
+侨	⿰亻乔	亻 丿 大 丿 丨	ZAWJ
+佩	⿰亻𫥞	亻 几 一 巾	ZMTJ
+货	⿱化贝	亻 乚 丿 贝	ZJVJ
+侈	⿰亻多	亻 夕 夕	ZXXJ
 依	⿰亻衣	亻 衣	ZIJJ
-卑	⿱丿𤰞	丿	AJFJ
-的	⿰白勺	白 勺	CJJJ
+卑	⿱丿𤰞	丿 田 十 丨	ATWJ
+的	⿰白勺	白 勹 丶	CZSJ
 迫	⿺辶白	辶 白	OCJJ
-质	⿸𣂑贝	贝	VJJJ
+质	⿸𣂑贝	𠂆 十 贝	MEVJ
 欣	⿰斤欠	斤 欠	BOJJ
 征	⿰彳正	彳 正	AEJJ
-往	⿰彳主	彳 主	AJJJ
-爬	⿺爪巴	爪 巴	JJJJ
+往	⿰彳主	彳 亠 土	AWEJ
+爬	⿺爪巴	𠂆 卜 巳 丨	MSWJ
 彼	⿰彳皮	彳 皮	AMJJ
-径	⿰彳𢀖	彳	AJJJ
+径	⿰彳𢀖	彳 ㇇ 丶 工	AJEJ
 所	⿰户斤	户 斤	MBJJ
 舍	⿱人舌	人 舌	ZYJJ
-金	⿻全丷	全 丷	JQJJ
-刹	⿰杀刂	杀 刂	JBJJ
-命	⿱亼叩	亼 叩	JFJJ
-肴	⿱乂有	乂 有	XJJJ
-斧	⿱父斤	父 斤	JBJJ
-爸	⿱父巴	父 巴	JJJJ
-采	⿱爫木	爫 木	JEJJ
-觅	⿱爫见	爫 见	JVJJ
-受	⿳爫冖又	爫 冖 又	JMXD
-乳	⿰孚乚	孚 乚	JJJJ
-贪	⿱今贝	今 贝	JVJJ
-念	⿱今心	今 心	JIGJ
+金	⿻全丷	人 王 丷	ZEQJ
+刹	⿰杀刂	乂 亅 一 八 刂	XWBJ
+命	⿱亼叩	人 一 口 卩	ZQTJ
+肴	⿱乂有	乂 丿 一 ⺝	XAVJ
+斧	⿱父斤	八 乂 斤	ZXBJ
+爸	⿱父巴	八 乂 巳 丨	ZXWJ
+采	⿱爫木	丿 丶 丷 木	ASEJ
+觅	⿱爫见	丿 丶 丷 见	ASVJ
+受	⿳爫冖又	丿 丶 丷 冖 又	ASXD
+乳	⿰孚乚	丿 丶 丷 子 乚	ASJJ
+贪	⿱今贝	人 丶 𠃍 贝	ZSVJ
+念	⿱今心	人 丶 𠃍 心	ZSIJ
 贫	⿱分贝	分 贝	XVJJ
 忿	⿱分心	分 心	XIJJ
 肤	⿰月夫	月 夫	IXJJ
-肺	⿰月巿	月 巿	IJJJ
-肢	⿰月支	月 支	IJJJ
+肺	⿰月巿	月 十 冂	IETJ
+肢	⿰月支	月 十 又	IEXJ
 肿	⿰月中	月 中	ITJJ
-胀	⿰月长	月 长	IJJJ
-朋	⿰月月	月 月	IJJJ
+胀	⿰月长	月 卜 丿 一	ISQJ
+朋	⿰月月	月 月	IIJJ
 股	⿰月殳	月 殳	IOJJ
-肮	⿰月亢	月 亢	IJJJ
+肮	⿰月亢	月 亠 几	IWMJ
 肪	⿰月方	月 方	IMJJ
-肥	⿰月巴	月 巴	IJJJ
-服	⿰月𠬝	月	IJJJ
-胁	⿰月办	月 办	IJFJ
-周	⿵𱖆口	口	TJJJ
-昏	⿱氏日	氏 日	DCJD
+肥	⿰月巴	月 巳 丨	ITWJ
+服	⿰月𠬝	月 卩 又	ITXJ
+胁	⿰月办	月 力 丶 丶	INSJ
+周	⿵𱖆口	⺆ 土 口	TETJ
+昏	⿱氏日	㇂ 一 日	JQCD
 鱼	⿱⺈𲰶	鱼	PJJJ
-兔	⿷免丶	免 丶	JSJJ
-狐	⿰犭瓜	犭 瓜	ZJJJ
-忽	⿱勿心	勿 心	JIJJ
-狗	⿰犭句	犭 句	ZJJJ
-狞	⿰犭宁	犭 宁	ZJJJ
+兔	⿷免丶	⺈ 丿 乚 口 丶	BASJ
+狐	⿰犭瓜	犭 𠂆 厶 乀	ZMSJ
+忽	⿱勿心	勹 丿 丿 心	ZAIJ
+狗	⿰犭句	犭 勹 口	ZZTJ
+狞	⿰犭宁	犭 宀 丁	ZMEJ
 备	⿱夂田	夂 田	OTJD
-饰	⿰饣⿱𠂉巾	饣 巾	ZTJJ
+饰	⿰饣⿱𠂉巾	饣 丿 一 巾	ZATJ
 饱	⿰饣包	饣 包	ZMJJ
-饲	⿰饣司	饣 司	ZJJJ
-变	⿱𰁜又	又	XJJD
+饲	⿰饣司	饣 𠃌 一 口	ZJTJ
+变	⿱𰁜又	亠 丿 丨 丨 丶 又	WAXD
 京	⿱亠𱒃	京	MJJJ
-享	⿱亠𠯂	亠	WJJJ
-庞	⿸广龙	广 龙	MJJJ
+享	⿱亠𠯂	亠 口 子	WTZJ
+庞	⿸广龙	广 丿 一 乚 丿 丶	MASJ
 店	⿸广占	广 占	MSJJ
 夜	⿱亠⿰亻⿴夂丶	亠 亻 夂 丶	WZSJ
 庙	⿸广由	广 由	MTJD
-府	⿸广付	广 付	MJJJ
-底	⿸广氐	广 氐	MJJJ
-疟	⿸疒𰀂	疒	MJJJ
-疙	⿸疒乞	疒 乞	MJJJ
+府	⿸广付	广 亻 寸	MZUJ
+底	⿸广氐	广 ㇂ 一 丶	MJSJ
+疟	⿸疒𰀂	疒 匚 一	MMQJ
+疙	⿸疒乞	疒 丿 一 乙	MAJJ
 疚	⿸疒久	疒 久	MXJJ
-剂	⿰齐刂	齐 刂	JBJJ
-卒	⿱𠅃十	十	EJJJ
+剂	⿰齐刂	文 丿 丨 刂	YABJ
+卒	⿱𠅃十	亠 人 人 十	WZEJ
 郊	⿰交阝	交 阝	XOJJ
-庚	⿸广⿻人⺕	广 人 ⺕	MZJJ
-废	⿸广发	广 发	MJJJ
-净	⿰冫争	冫 争	SJJJ
-盲	⿱亡目	亡 目	JVJJ
+庚	⿸广⿻人⺕	广 人 コ 一	MZQJ
+废	⿸广发	广 丿 𠃊 丶 又	MAXJ
+净	⿰冫争	冫 ⺈ 亅 コ 一	SBQJ
+盲	⿱亡目	亠 𠃊 目	WJVJ
 放	⿰方攵	方 攵	MOJJ
-刻	⿰亥刂	亥 刂	JBJJ
-育	⿱亠䏍	亠 䏍	WJJD
-氓	⿰亡民	亡 民	JJJJ
-闸	⿵门甲	门 甲	TFJJ
-闹	⿵门市	门 市	TJJJ
-郑	⿰关阝	关 阝	JOJJ
-券	⿱龹刀	龹 刀	JBJJ
-卷	⿱龹㔾	龹 㔾	JJJJ
-单	⿱丷⿻甲一	丷 甲 一	QFQJ
-炬	⿰火巨	火 巨	OJJJ
+刻	⿰亥刂	丶 一 𠃋 丿 人 刂	SQBJ
+育	⿱亠䏍	亠 厶 ⺝	WOVD
+氓	⿰亡民	亠 𠃊 巳 ㇂ 一	WJQJ
+闸	⿵门甲	门 丨 日	TWCJ
+闹	⿵门市	门 亠 巾	TWTJ
+郑	⿰关阝	䒑 大 阝	QXOJ
+券	⿱龹刀	火 二 刀	OQBJ
+卷	⿱龹㔾	火 二 㔾	OQTJ
+单	⿱丷⿻甲一	丷 丨 日 一	QWQJ
+炬	⿰火巨	火 匚 コ	OMTJ
 炒	⿰火少	火 少	OSJJ
 炊	⿰火欠	火 欠	OOJJ
-炕	⿰火亢	火 亢	OJJJ
-炎	⿱火火	火 火	OJJJ
+炕	⿰火亢	火 亠 几	OWMJ
+炎	⿱火火	火 火	OOJJ
 炉	⿰火户	火 户	OMFJ
-沫	⿰氵末	氵 末	IJJJ
-浅	⿰氵戋	氵 戋	IJJJ
-法	⿰氵去	氵 去	IJJJ
-泄	⿰氵世	氵 世	IJJJ
+沫	⿰氵末	氵 丨 二 人	IWZJ
+浅	⿰氵戋	氵 ㇂ 一 一 丿 丶	IJSJ
+法	⿰氵去	氵 土 厶	IEOJ
+泄	⿰氵世	氵 𠃊 凵 一	IJQJ
 沽	⿰氵古	氵 古	IEJJ
 河	⿰氵可	氵 可	ITJJ
 沾	⿰氵占	氵 占	ISJD
@@ -1248,2254 +1248,2254 @@ char	ids	roots	code
 沮	⿰氵且	氵 且	IVJJ
 油	⿰氵由	氵 由	ITJJ
 泊	⿰氵白	氵 白	ICJJ
-沿	⿰氵㕣	氵 㕣	IJJJ
+沿	⿰氵㕣	氵 八 口	IZTJ
 泡	⿰氵包	氵 包	IMJJ
-注	⿰氵主	氵 主	IJJJ
+注	⿰氵主	氵 亠 土	IWEJ
 泣	⿰氵立	氵 立	ILJJ
-泞	⿰氵宁	氵 宁	IJJJ
-泻	⿰氵写	氵 写	IJJJ
-泌	⿰氵必	氵 必	IFJJ
-泳	⿰氵永	氵 永	IJJJ
-泥	⿰氵尼	氵 尼	IJJJ
-沸	⿰氵弗	氵 弗	IJJJ
-沼	⿰氵召	氵 召	IJJJ
+泞	⿰氵宁	氵 宀 丁	IMEJ
+泻	⿰氵写	氵 冖 ㇉ 一 一	IMQJ
+泌	⿰氵必	氵 丶 丶 乚 丿 丶	ISSJ
+泳	⿰氵永	氵 丶 𠃌 ㇇ 丿 乀	ISSJ
+泥	⿰氵尼	氵 尸 匕	IMBJ
+沸	⿰氵弗	氵 丿 丨 弓	IABJ
+沼	⿰氵召	氵 刀 口	IBTJ
 波	⿰氵皮	氵 皮	IMJJ
-泼	⿰氵发	氵 发	IJJJ
-泽	⿰氵𠬤	氵	IJJJ
+泼	⿰氵发	氵 丿 𠃊 丶 又	IAXJ
+泽	⿰氵𠬤	氵 又 丨 二	IXQJ
 治	⿰氵台	氵 台	IOJJ
 怔	⿰忄正	忄 正	IEJJ
-怯	⿰忄去	忄 去	IJFJ
-怖	⿰忄布	忄 布	IJFJ
+怯	⿰忄去	忄 土 厶	IEOJ
+怖	⿰忄布	忄 丿 一 巾	IATJ
 性	⿰忄生	忄 生	IRFJ
 怕	⿰忄白	忄 白	ICFJ
 怜	⿰忄令	忄 令	IZFJ
-怪	⿰忄圣	忄 圣	IJFJ
+怪	⿰忄圣	忄 又 土	IXEJ
 怡	⿰忄台	忄 台	IOFJ
-学	⿱𰃮子	子	ZJJJ
-宝	⿱宀玉	宀 玉	MJJJ
+学	⿱𰃮子	丶 丷 冖 子	SQZJ
+宝	⿱宀玉	宀 一 土 丶	MQSJ
 宗	⿱宀示	宀 示	MYJJ
-定	⿱宀𤴓	宀	MJJJ
-宠	⿱宀龙	宀 龙	MJJJ
+定	⿱宀𤴓	宀 一 人 丨 一	MQQJ
+宠	⿱宀龙	宀 丿 一 乚 丿 丶	MASJ
 宜	⿱宀且	宀 且	MVJJ
-审	⿱宀申	宀 申	MFJJ
+审	⿱宀申	宀 丨 日	MWCJ
 宙	⿱宀由	宀 由	MTJD
-官	⿱宀㠯	宀 㠯	MJJJ
+官	⿱宀㠯	宀 㠯	MTJJ
 空	⿱穴工	穴 工	MEJJ
 帘	⿱穴巾	穴 巾	MTJJ
-宛	⿱宀夗	宀 夗	MJJJ
-实	⿱宀头	宀 头	MJJJ
-试	⿰讠式	讠 式	YJJJ
-郎	⿰⿱丶⿸𢀳丶阝	丶 丶 阝	SOJJ
-诗	⿰讠寺	讠 寺	YJJJ
+宛	⿱宀夗	宀 夕 㔾	MXTJ
+实	⿱宀头	宀 大 ⺀	MXWJ
+试	⿰讠式	讠 ㇂ 一 丶 工	YJEJ
+郎	⿰⿱丶⿸𢀳丶阝	丶 巳 一 丶 阝	STOJ
+诗	⿰讠寺	讠 土 寸	YEUJ
 肩	⿸户⺝	户 ⺝	MVJJ
 房	⿸户方	户 方	MMJJ
-诚	⿰讠成	讠 成	YJJJ
+诚	⿰讠成	讠 ㇂ 厂 丿 丶 𠃌	YJJJ
 衬	⿰衤寸	衤 寸	UUJJ
 衫	⿰衤彡	衤 彡	UAJJ
 视	⿰示见	示 见	YVJJ
 祈	⿰示斤	示 斤	YBJJ
 话	⿰讠舌	讠 舌	YYJD
-诞	⿰讠延	讠 延	YDJJ
-诡	⿰讠危	讠 危	YJJJ
-询	⿰讠旬	讠 旬	YJJD
-该	⿰讠亥	讠 亥	YJJJ
+诞	⿰讠延	讠 ㇋ 乀 丿 止	YJOJ
+诡	⿰讠危	讠 ⺈ 厂 㔾	YBTJ
+询	⿰讠旬	讠 勹 日	YZCD
+该	⿰讠亥	讠 丶 一 𠃋 丿 人	YSZJ
 详	⿰讠羊	讠 羊	YXJJ
-建	⿺廴聿	廴 聿	JJJJ
-肃	⿻肀⿲丿八丨	肀 丿 八 丨	JAWJ
-录	⿱彐氺	彐 氺	JJJJ
-隶	⿻肀⿰冫⿱丿丶	肀 冫 丿 丶	JSSJ
-帚	⿳𫜹冖巾	冖 巾	MTJJ
-屉	⿸尸世	尸 世	MJJJ
+建	⿺廴聿	㇋ 乀 丨 コ 一 二	JSQJ
+肃	⿻肀⿲丿八丨	丨 コ 一 丿 八 丨	WTWJ
+录	⿱彐氺	𠃍 一 一 冫 亅 丶 丿	JQAJ
+隶	⿻肀⿰冫⿱丿丶	丨 コ 一 冫 丿 丶	WTSJ
+帚	⿳𫜹冖巾	コ 一 冖 巾	TQTJ
+屉	⿸尸世	尸 𠃊 凵 一	MJQJ
 居	⿸尸古	尸 古	MEJJ
 届	⿸尸由	尸 由	MTJJ
-刷	⿰𡰯刂	刂	BJJJ
+刷	⿰𡰯刂	尸 巾 刂	MTBJ
 屈	⿸尸出	尸 出	MKJF
-弧	⿰弓瓜	弓 瓜	BJJJ
-弥	⿰弓尔	弓 尔	BJJJ
-弦	⿰弓玄	弓 玄	BJJJ
-承	⿻了⿲㇇三⿱丿乀	了 ㇇ 三 丿 乀	JJSJ
+弧	⿰弓瓜	弓 𠂆 厶 乀	BMSJ
+弥	⿰弓尔	弓 ⺈ 小	BBSJ
+弦	⿰弓玄	弓 亠 幺	BWPJ
+承	⿻了⿲㇇三⿱丿乀	了 ㇇ 三 丿 乀	TJSJ
 孟	⿱子皿	子 皿	ZTJJ
-陋	⿰阝𫠥	阝	OJJJ
-陌	⿰阝百	阝 百	OJJD
-孤	⿰子瓜	子 瓜	ZJJJ
-陕	⿰阝夹	阝 夹	OJJJ
-降	⿰阝夅	阝 夅	OJJJ
-函	⿻了⿶凵⿰冫⿱丿丶	了 凵 冫 丿 丶	JJSJ
-限	⿰阝艮	阝 艮	OOJJ
-妹	⿰女未	女 未	XJJJ
+陋	⿰阝𫠥	阝 𠃊 一 人 冂	OJTJ
+陌	⿰阝百	阝 一 丿 日	OQCD
+孤	⿰子瓜	子 𠂆 厶 乀	ZMSJ
+陕	⿰阝夹	阝 大 䒑	OXQJ
+降	⿰阝夅	阝 夂 十 𠃊	OOJJ
+函	⿻了⿶凵⿰冫⿱丿丶	了 凵 冫 丿 丶	TTSJ
+限	⿰阝艮	阝 艮	ORJJ
+妹	⿰女未	女 丨 二 人	XWZJ
 姑	⿰女古	女 古	XEJJ
 姐	⿰女且	女 且	XVJJ
 姓	⿰女生	女 生	XRJJ
-妮	⿰女尼	女 尼	XJJJ
+妮	⿰女尼	女 尸 匕	XMBJ
 始	⿰女台	女 台	XOJJ
-姆	⿰女母	女 母	XJJJ
-迢	⿺辶召	辶 召	OJJJ
-驾	⿱加马	加 马	JXJJ
+姆	⿰女母	女 ⺀ 一	XWQJ
+迢	⿺辶召	辶 刀 口	OBTJ
+驾	⿱加马	力 口 马	NTXJ
 叁	⿳厶大三	厶 大 三	OXQJ
 参	⿳厶大彡	厶 大 彡	OXAJ
-艰	⿰又艮	又 艮	XOJJ
-线	⿰纟戋	纟 戋	PJJJ
-练	⿰纟𫠣	纟	PJJJ
+艰	⿰又艮	又 艮	XRJJ
+线	⿰纟戋	纟 ㇂ 一 一 丿 丶	PJSJ
+练	⿰纟𫠣	纟 𠃌 𠃊 一 八	PJZJ
 组	⿰纟且	纟 且	PVJJ
-绅	⿰纟申	纟 申	PFJJ
+绅	⿰纟申	纟 丨 日	PWCJ
 细	⿰纟田	纟 田	PTJD
-驶	⿰马史	马 史	XFJJ
-织	⿰纟只	纟 只	PFJJ
-驹	⿰马句	马 句	XJJJ
-终	⿰纟冬	纟 冬	PJJJ
-驻	⿰马主	马 主	XJJJ
-绊	⿰纟半	纟 半	PJJJ
-驼	⿰马它	马 它	XJJJ
-绍	⿰纟召	纟 召	PJJJ
-绎	⿰纟𠬤	纟	PJJJ
-经	⿰纟𢀖	纟	PJJJ
-贯	⿱毌贝	毌 贝	JVJJ
-契	⿱㓞大	㓞 大	JXDJ
-贰	⿹弍贝	弍 贝	JVJJ
-奏	⿱𡗗天	天	JJJJ
-春	⿱𡗗日	日	CJJJ
-帮	⿱邦巾	邦 巾	JTJJ
+驶	⿰马史	马 丿 口 乀	XASJ
+织	⿰纟只	纟 口 八	PTZJ
+驹	⿰马句	马 勹 口	XZTJ
+终	⿰纟冬	纟 夂 ⺀	POWJ
+驻	⿰马主	马 亠 土	XWEJ
+绊	⿰纟半	纟 丶 丨 丿 二	PSQJ
+驼	⿰马它	马 宀 匕	XMBJ
+绍	⿰纟召	纟 刀 口	PBTJ
+绎	⿰纟𠬤	纟 又 丨 二	PXQJ
+经	⿰纟𢀖	纟 ㇇ 丶 工	PJEJ
+贯	⿱毌贝	囗 丨 一 贝	TWVJ
+契	⿱㓞大	丰 刀 大	EBXJ
+贰	⿹弍贝	㇂ 一 丶 二 贝	JQVJ
+奏	⿱𡗗天	人 三 一 大	ZQXJ
+春	⿱𡗗日	人 三 日	ZQCJ
+帮	⿱邦巾	丰 阝 巾	EOTJ
 玷	⿰王占	王 占	ESJJ
-珍	⿰王㐱	王 㐱	EJJJ
+珍	⿰王㐱	王 人 彡	EZAJ
 玲	⿰王令	王 令	EZJJ
-珊	⿰王册	王 册	EJJJ
+珊	⿰王册	王 ⺆ ⺆ 一	ETQJ
 玻	⿰王皮	王 皮	EMJJ
-毒	⿱龶母	龶 母	JJJJ
-型	⿱刑土	刑 土	JEJJ
-拭	⿰扌式	扌 式	UJDJ
+毒	⿱龶母	丨 二 一 ⺀ 一	WQQJ
+型	⿱刑土	一 廾 刂 土	QEEJ
+拭	⿰扌式	扌 ㇂ 一 丶 工	UJEJ
 挂	⿰扌圭	扌 圭	UEJJ
 封	⿰圭寸	圭 寸	EUJJ
-持	⿰扌寺	扌 寺	UJJJ
-拷	⿰扌考	扌 考	UJJJ
-拱	⿰扌共	扌 共	UJJJ
+持	⿰扌寺	扌 土 寸	UEUJ
+拷	⿰扌考	扌 丿 一 十 一 ㇉	UAJJ
+拱	⿰扌共	扌 艹 一 八	UEZJ
 项	⿰工页	工 页	ECJJ
-垮	⿰土夸	土 夸	EJJJ
-挎	⿰扌夸	扌 夸	UJDJ
-城	⿰土成	土 成	EJJJ
-挟	⿰扌夹	扌 夹	UJJJ
+垮	⿰土夸	土 大 二 ㇉	EXJJ
+挎	⿰扌夸	扌 大 二 ㇉	UXJJ
+城	⿰土成	土 ㇂ 厂 丿 丶 𠃌	EJJJ
+挟	⿰扌夹	扌 大 䒑	UXQJ
 挠	⿰扌尧	扌 尧	UXDJ
 政	⿰正攵	正 攵	EOJJ
 赴	⿺走卜	走 卜	OSJD
 赵	⿺走乂	走 乂	OXJJ
-挡	⿰扌当	扌 当	UJJJ
-拽	⿰扌曳	扌 曳	UFJJ
-哉	⿹𢦏口	口	TJJJ
-挺	⿰扌廷	扌 廷	UJDJ
+挡	⿰扌当	扌 丶 丨 丿 コ 一	USQJ
+拽	⿰扌曳	扌 ㇂ 日 丿	UJAJ
+哉	⿹𢦏口	戈 十 口	BETJ
+挺	⿰扌廷	扌 ㇋ 乀 丿 土	UJEJ
 括	⿰扌舌	扌 舌	UYJJ
-垢	⿰土后	土 后	EJJJ
-拴	⿰扌全	扌 全	UJJJ
+垢	⿰土后	土 𠂆 一 口	EMTJ
+拴	⿰扌全	扌 人 王	UZEJ
 拾	⿰扌合	扌 合	UTJJ
-挑	⿰扌兆	扌 兆	UJJJ
-垛	⿰土朵	土 朵	EJJJ
-指	⿰扌旨	扌 旨	UGJJ
-垫	⿱执土	执 土	JEJJ
-挣	⿰扌争	扌 争	UJJJ
-挤	⿰扌齐	扌 齐	UJDJ
-拼	⿰扌并	扌 并	UJJJ
-挖	⿰扌穵	扌 穵	UJDJ
-按	⿰扌安	扌 安	UJDJ
-挥	⿰扌军	扌 军	UJDJ
-挪	⿰扌那	扌 那	UJDJ
-拯	⿰扌丞	扌 丞	UJJJ
-某	⿱甘木	甘 木	JEJJ
-甚	⿱⿵艹二⿷匸八	艹 二 匸 八	EQZJ
-荆	⿰茾刂	茾 刂	JBJJ
+挑	⿰扌兆	扌 冫 儿 丿 丶	USSJ
+垛	⿰土朵	土 几 木	EMEJ
+指	⿰扌旨	扌 匕 日	UBCJ
+垫	⿱执土	扌 丿 ㇈ 丶 土	UAEJ
+挣	⿰扌争	扌 ⺈ 亅 コ 一	UBQJ
+挤	⿰扌齐	扌 文 丿 丨	UYWJ
+拼	⿰扌并	扌 䒑 廾	UQEJ
+挖	⿰扌穵	扌 穴 乙	UMJJ
+按	⿰扌安	扌 宀 女	UMXJ
+挥	⿰扌军	扌 冖 车	UMNJ
+挪	⿰扌那	扌 𠃌 丨 二 阝	UJOJ
+拯	⿰扌丞	扌 了 ㇇ 丿 乀 一	UTQJ
+某	⿱甘木	廿 一 木	EQEJ
+甚	⿱⿵艹二⿷匸八	艹 二 一 𠃊 八	EQZJ
+荆	⿰茾刂	艹 一 廾 刂	EQBJ
 茸	⿱艹耳	艹 耳	ELJJ
-革	⿱廿⿻中一	廿 中 一	RTQJ
-茬	⿱艹在	艹 在	EJJJ
-荐	⿱艹存	艹 存	EJJJ
-巷	⿱共巳	共 巳	JJJJ
-带	⿳卅冖巾	卅 冖 巾	RMTJ
-草	⿱艹早	艹 早	EFJJ
+革	⿱廿⿻中一	廿 中 一	ETQJ
+茬	⿱艹在	艹 丿 一 丨 土	EAEJ
+荐	⿱艹存	艹 丿 一 丨 子	EAZJ
+巷	⿱共巳	艹 一 八 巳	EQTJ
+带	⿳卅冖巾	卅 冖 巾	EMTJ
+草	⿱艹早	艹 日 十	ECEJ
 茧	⿱艹虫	艹 虫	ETJJ
-茵	⿱艹因	艹 因	EJJJ
-茶	⿱𦫸朩	朩	JJFJ
-荒	⿱艹巟	艹 巟	EJJJ
-茫	⿱艹汒	艹 汒	EJJJ
-荡	⿱艹汤	艹 汤	EJJJ
-荣	⿱艹𣎾	艹	EJFJ
-荤	⿱艹军	艹 军	EJJJ
-荧	⿱𫇦火	火	OJFJ
+茵	⿱艹因	艹 囗 大	ETXJ
+茶	⿱𦫸朩	艹 人 亅 一 八	EZZJ
+荒	⿱艹巟	艹 亠 𠃊 丨 儿	EWZJ
+茫	⿱艹汒	艹 氵 亠 𠃊	EIJJ
+荡	⿱艹汤	艹 氵 𠄎 丿 丿	EIAJ
+荣	⿱艹𣎾	艹 冖 木	EMEJ
+荤	⿱艹军	艹 冖 车	EMNJ
+荧	⿱𫇦火	艹 冖 火	EMOJ
 故	⿰古攵	古 攵	EOJJ
 胡	⿰古月	古 月	EIJJ
-荫	⿱艹阴	艹 阴	EJJJ
-荔	⿱艹劦	艹 劦	EJJJ
-南	⿵𲓜𢆉		JJJJ
-药	⿱艹约	艹 约	EJJJ
+荫	⿱艹阴	艹 阝 月	EOIJ
+荔	⿱艹劦	艹 力 力 力	ENNJ
+南	⿵𲓜𢆉	十 冂 丷 干	ETEJ
+药	⿱艹约	艹 纟 勹 丶	EPSJ
 标	⿰木示	木 示	EYJJ
-栈	⿰木戋	木 戋	EJJJ
-柑	⿰木甘	木 甘	EJDJ
+栈	⿰木戋	木 ㇂ 一 一 丿 丶	EJSJ
+柑	⿰木甘	木 廿 一	EEQJ
 枯	⿰木古	木 古	EEJJ
-柄	⿰木丙	木 丙	EDDJ
-栋	⿰木东	木 东	EJJJ
+柄	⿰木丙	木 一 人 冂	EQTJ
+栋	⿰木东	木 亅 𠃊 一 八	EWZJ
 相	⿰木目	木 目	EVJD
-查	⿱木旦	木 旦	EFJJ
+查	⿱木旦	木 日 一	ECQJ
 柏	⿰木白	木 白	ECJJ
-栅	⿰木册	木 册	EJDJ
-柳	⿰木卯	木 卯	EJJJ
-柱	⿰木主	木 主	EJJJ
-柿	⿰木市	木 市	EJJJ
-栏	⿰木兰	木 兰	EJJJ
-柠	⿰木宁	木 宁	EJDJ
-树	⿰木对	木 对	EJJJ
-勃	⿰孛力	孛 力	JNJJ
-要	⿱覀女	覀 女	JXJJ
+栅	⿰木册	木 ⺆ ⺆ 一	ETQJ
+柳	⿰木卯	木 丿 卩	EATJ
+柱	⿰木主	木 亠 土	EWEJ
+柿	⿰木市	木 亠 巾	EWTJ
+栏	⿰木兰	木 丷 三	EQQJ
+柠	⿰木宁	木 宀 丁	EMEJ
+树	⿰木对	木 又 寸	EXUJ
+勃	⿰孛力	十 冖 子 力	EMNJ
+要	⿱覀女	一 丨 丨 口 女	QWXJ
 柬	⿻十⿱⿴囗丷人	十 囗 丷 人	ETZJ
-咸	⿵戌口	戌 口	JTJJ
-威	⿵戌女	戌 女	JXJJ
-歪	⿱丕止	丕 止	JOJJ
-研	⿰石开	石 开	LJJJ
-砖	⿰石专	石 专	LJJJ
+咸	⿵戌口	㇂ 厂 丿 丶 一 口	JMTJ
+威	⿵戌女	㇂ 厂 丿 丶 一 女	JMXJ
+歪	⿱丕止	一 丿 卜 一 止	QAOJ
+研	⿰石开	石 一 廾	LQEJ
+砖	⿰石专	石 𠃑 二 丶	LJSJ
 厘	⿸厂里	厂 里	MLJJ
-厚	⿸厂㫗	厂 㫗	MJJJ
-砌	⿰石切	石 切	LJJJ
+厚	⿸厂㫗	厂 日 子	MCZJ
+砌	⿰石切	石 乚 一 刀	LJBJ
 砂	⿰石少	石 少	LSJJ
-泵	⿱石水	石 水	LJJJ
+泵	⿱石水	石 ㇇ 亅 丶 丿	LJAJ
 砚	⿰石见	石 见	LVJJ
 砍	⿰石欠	石 欠	LOJJ
-面	⿱丆囬	丆 囬	JJJD
-耐	⿰而寸	而 寸	JUJJ
-耍	⿱而女	而 女	JXJJ
+面	⿱丆囬	一 丿 囗 丨 丨 二	QAQD
+耐	⿰而寸	一 丿 冂 丨 丨 寸	QAUJ
+耍	⿱而女	一 丿 冂 丨 丨 女	QAXJ
 牵	⿳大冖牛	大 冖 牛	XMNJ
 鸥	⿰区鸟	区 鸟	MTJJ
-残	⿰歹戋	歹 戋	XJJJ
-殃	⿰歹央	歹 央	XFJJ
+残	⿰歹戋	歹 ㇂ 一 一 丿 丶	XJSJ
+殃	⿰歹央	歹 人 冂 一	XZQJ
 轴	⿰车由	车 由	NTJD
-轻	⿰车𢀖	车	NJJJ
-鸦	⿰牙鸟	牙 鸟	JTJJ
-皆	⿱比白	比 白	JCJJ
+轻	⿰车𢀖	车 ㇇ 丶 工	NJEJ
+鸦	⿰牙鸟	一 𠄌 丨 丿 鸟	QJTJ
+皆	⿱比白	匕 匕 白	BBCJ
 韭	⿱非一	非 一	VQJJ
-背	⿱北⺝	北 ⺝	JVJJ
+背	⿱北⺝	二 丨 匕 ⺝	QWVJ
 战	⿰占戈	占 戈	SBJJ
 点	⿱占灬	占 灬	SOJJ
-虐	⿸虍𰀂	虍	JJDJ
-临	⿰〢⿳𠂉丶𫩏	丶	SJJJ
-览	⿱𰀢见	见	VFFJ
-竖	⿱𰀡立	立	LJJJ
-省	⿱小自	小 自	SJJJ
+虐	⿸虍𰀂	丨 一 乚 一 匚 一	WQQJ
+临	⿰〢⿳𠂉丶𫩏	丨 丨 丿 一 丶 囗 丨	WWWJ
+览	⿱𰀢见	丨 丨 丿 一 丶 见	WWVJ
+竖	⿱𰀡立	丨 丨 又 立	WWLJ
+省	⿱小自	小 丿 目	SAVJ
 削	⿰肖刂	肖 刂	IBJJ
-尝	⿱龸云	龸 云	JSJJ
-昧	⿰日未	日 未	CJJJ
-盹	⿰目屯	目 屯	VJJJ
-是	⿱日𤴓	日	CFJJ
+尝	⿱龸云	丶 丨 丿 冖 云	SWSJ
+昧	⿰日未	日 丨 二 人	CWZJ
+盹	⿰目屯	目 乚 一 凵	VJTJ
+是	⿱日𤴓	日 一 人 丨 一	CQQJ
 盼	⿰目分	目 分	VXJJ
-眨	⿰目乏	目 乏	VJJJ
+眨	⿰目乏	目 丿 丶	VASJ
 哇	⿰口圭	口 圭	TEFJ
-哄	⿰口共	口 共	TJFJ
-哑	⿰口亚	口 亚	TJFJ
-显	⿱日业	日 业	CJFJ
-冒	⿱冃目	冃 目	JVFD
-映	⿰日央	日 央	CFJJ
+哄	⿰口共	口 艹 一 八	TEZJ
+哑	⿰口亚	口 一 丨 丨 丷 一	TQQJ
+显	⿱日业	日 丨 丨 丷 一	CWQJ
+冒	⿱冃目	冂 二 目	TQVD
+映	⿰日央	日 人 冂 一	CZQJ
 星	⿱日生	日 生	CRFJ
-昨	⿰日乍	日 乍	CJJJ
-咧	⿰口列	口 列	TJFJ
-昭	⿰日召	日 召	CJJJ
-畏	⿱𲰶𰀠		FJJJ
-趴	⿰𧾷八	八	ZFJJ
+昨	⿰日乍	日 丿 一 丨 二	CAQJ
+咧	⿰口列	口 歹 刂	TXBJ
+昭	⿰日召	日 刀 口	CBTJ
+畏	⿱𲰶𰀠	田 一 卜 丿	TQAJ
+趴	⿰𧾷八	口 止 八	TOZJ
 胃	⿱田⺝	田 ⺝	TVFJ
-贵	⿱𠀐贝	贝	VFJJ
-界	⿱田介	田 介	TJFJ
+贵	⿱𠀐贝	中 一 贝	TQVJ
+界	⿱田介	田 人 丿 丨	TZWJ
 虹	⿰虫工	虫 工	TEFJ
-虾	⿰虫下	虫 下	TJFJ
-蚁	⿰虫义	虫 义	TJFJ
+虾	⿰虫下	虫 一 卜	TQSJ
+蚁	⿰虫义	虫 丶 乂	TSXJ
 思	⿱田心	田 心	TIFJ
 蚂	⿰虫马	虫 马	TXFJ
 虽	⿱口虫	口 虫	TTFJ
-品	⿱口吅	口 吅	TJFJ
-咽	⿰口因	口 因	TJFD
-骂	⿱吅马	吅 马	JXFJ
-勋	⿰员力	员 力	FNFJ
-哗	⿰口华	口 华	TJFJ
-咱	⿰口自	口 自	TJFJ
-响	⿰口向	口 向	TJFJ
+品	⿱口吅	口 口 口	TTTJ
+咽	⿰口因	口 囗 大	TTXD
+骂	⿱吅马	口 口 马	TTXJ
+勋	⿰员力	口 贝 力	TVNJ
+哗	⿰口华	口 亻 乚 丿 十	TZEJ
+咱	⿰口自	口 丿 目	TAVJ
+响	⿰口向	口 丿 冂 口	TATJ
 哈	⿰口合	口 合	TTFJ
-哆	⿰口多	口 多	TJFJ
+哆	⿰口多	口 夕 夕	TXXJ
 咬	⿰口交	口 交	TXFJ
-咳	⿰口亥	口 亥	TJFJ
+咳	⿰口亥	口 丶 一 𠃋 丿 人	TSZJ
 咪	⿰口米	口 米	TSFJ
-哪	⿰口那	口 那	TJFJ
-哟	⿰口约	口 约	TJFJ
-炭	⿱山灰	山 灰	KJJJ
-峡	⿰山夹	山 夹	KJJJ
+哪	⿰口那	口 𠃌 丨 二 阝	TJOJ
+哟	⿰口约	口 纟 勹 丶	TPSJ
+炭	⿱山灰	山 丿 一 火	KAOJ
+峡	⿰山夹	山 大 䒑	KXQJ
 罚	⿱罒⿰讠刂	罒 讠 刂	VYBJ
-贱	⿰贝戋	贝 戋	VJJJ
+贱	⿰贝戋	贝 ㇂ 一 一 丿 丶	VJSJ
 贴	⿰贝占	贝 占	VSJJ
 贻	⿰贝台	贝 台	VOJJ
-骨	⿱冎⺝	冎 ⺝	FVFJ
-幽	⿶凵⿴𢆶丨	凵 丨	JWJJ
-钙	⿰钅丐	钅 丐	EJJJ
-钝	⿰钅屯	钅 屯	EJJJ
+骨	⿱冎⺝	冂 𠃍 冂 ⺝	TJVJ
+幽	⿶凵⿴𢆶丨	凵 幺 幺 丨	TPWJ
+钙	⿰钅丐	钅 一 ㇉ 丨 一	EQQJ
+钝	⿰钅屯	钅 乚 一 凵	EJTJ
 钞	⿰钅少	钅 少	ESJJ
 钟	⿰钅中	钅 中	ETJJ
-钢	⿰钅冈	钅 冈	EJJJ
-钠	⿰钅内	钅 内	EJJJ
+钢	⿰钅冈	钅 冂 乂	ETXJ
+钠	⿰钅内	钅 人 冂	EZTJ
 钥	⿰钅月	钅 月	EIJJ
 钦	⿰钅欠	钅 欠	EOJJ
-钧	⿰钅匀	钅 匀	EJJD
-钩	⿰钅勾	钅 勾	EJJJ
-钮	⿰钅丑	钅 丑	EJJJ
-卸	⿰𦈢卩	卩	JJJJ
-缸	⿰缶工	缶 工	JEJJ
+钧	⿰钅匀	钅 勹 冫	EZSD
+钩	⿰钅勾	钅 勹 厶	EZOJ
+钮	⿰钅丑	钅 𠃍 一 十	EJEJ
+卸	⿰𦈢卩	丿 一 十 𠃊 一 卩	AQTJ
+缸	⿰缶工	丿 一 十 凵 工	AQEJ
 拜	⿰龵⿱一丰	龵 一 丰	UQEJ
 看	⿸龵目	龵 目	UVJJ
-矩	⿰矢巨	矢 巨	XJJJ
-毡	⿺毛占	毛 占	JSJJ
-氢	⿹气𢀖	气	JJJJ
-怎	⿱乍心	乍 心	JIJJ
+矩	⿰矢巨	矢 匚 コ	XMTJ
+毡	⿺毛占	丿 乚 一 一 占	AJSJ
+氢	⿹气𢀖	丿 一 一 ㇈ ㇇ 丶 工	AQEJ
+怎	⿱乍心	丿 一 丨 二 心	AQIJ
 牲	⿰牛生	牛 生	NRJJ
-选	⿺辶先	辶 先	OJJJ
+选	⿺辶先	辶 丨 一 丿 一 儿	OWZJ
 适	⿺辶舌	辶 舌	OYJJ
 秒	⿰禾少	禾 少	RSJJ
 香	⿱禾日	禾 日	RCJJ
 种	⿰禾中	禾 中	RTJJ
 秋	⿰禾火	禾 火	ROJJ
-科	⿰禾斗	禾 斗	RJJJ
-重	⿻𡈼旦	旦	FJJJ
-复	⿱𭥍夂	夂	OJJD
-竿	⿱𥫗干	干	EJJF
-段	⿰⿷⿻𠂆一二殳	一 二 殳	QQOJ
-便	⿰亻更	亻 更	ZJJJ
-俩	⿰亻两	亻 两	ZJJJ
-贷	⿱代贝	代 贝	JVJJ
-顺	⿰川页	川 页	JCJJ
-修	⿸攸彡	攸 彡	JAJJ
+科	⿰禾斗	禾 十 ⺀	REWJ
+重	⿻𡈼旦	丿 土 日 一	AEQJ
+复	⿱𭥍夂	丿 一 日 夂	AQOD
+竿	⿱𥫗干	丿 一 丶 丿 一 丶 干	AQEF
+段	⿰⿷⿻𠂆一二殳	𠂆 一 二 殳	MQOJ
+便	⿰亻更	亻 一 丿 日 乀	ZQSJ
+俩	⿰亻两	亻 一 人 人 冂	ZQTJ
+贷	⿱代贝	亻 ㇂ 一 丶 贝	ZJVJ
+顺	⿰川页	丿 丨 丨 页	AWCJ
+修	⿸攸彡	亻 丨 攵 彡	ZWAJ
 俏	⿰亻肖	亻 肖	ZIJJ
-保	⿰亻呆	亻 呆	ZFJJ
-促	⿰亻足	亻 足	ZFJJ
-俄	⿰亻我	亻 我	ZJJJ
-俐	⿰亻利	亻 利	ZJJJ
-侮	⿰亻每	亻 每	ZJJJ
+保	⿰亻呆	亻 口 木	ZTEJ
+促	⿰亻足	亻 口 人 丨 一	ZTQJ
+俄	⿰亻我	亻 丿 亅 戈 一	ZAQJ
+俐	⿰亻利	亻 禾 刂	ZRBJ
+侮	⿰亻每	亻 丿 一 ⺀ 一	ZAQJ
 俭	⿰亻佥	亻 佥	ZTJJ
-俗	⿰亻谷	亻 谷	ZGJJ
-俘	⿰亻孚	亻 孚	ZJJJ
+俗	⿰亻谷	亻 八 人 口	ZZTJ
+俘	⿰亻孚	亻 丿 丶 丷 子	ZAZJ
 信	⿰亻言	亻 言	ZYJJ
 皇	⿱白王	白 王	CEJJ
-泉	⿱白水	白 水	CJJJ
+泉	⿱白水	白 ㇇ 亅 丶 丿	CJAJ
 鬼	⿱丿⿷⿻⿸丿乚日厶	鬼	MJFJ
-侵	⿰亻𠬶	亻	ZJJJ
-禹	⿵⿻𠂝冂⿰一丶	冂 一 丶	TQSJ
-侯	⿰亻⿱ユ矢	亻 矢	ZXJJ
-追	⿺辶𠂤	辶	OJJJ
-俊	⿰亻夋	亻 夋	ZJJJ
-盾	⿸𠂆𥃭		JJJJ
-待	⿰彳寺	彳 寺	AJJJ
+侵	⿰亻𠬶	亻 コ 一 冖 又	ZTXJ
+禹	⿵⿻𠂝冂⿰一丶	丿 中 冂 一 丶	ATSJ
+侯	⿰亻⿱ユ矢	亻 𠃍 一 矢	ZJXJ
+追	⿺辶𠂤	辶 丿 㠯	OATJ
+俊	⿰亻夋	亻 厶 八 夂	ZOOJ
+盾	⿸𠂆𥃭	𠂆 十 目	MEVJ
+待	⿰彳寺	彳 土 寸	AEUJ
 徊	⿰彳回	彳 回	ATJJ
-衍	⿰彳𣲇	彳	AJJJ
-律	⿰彳聿	彳 聿	AJJJ
-很	⿰彳艮	彳 艮	AOJJ
+衍	⿰彳𣲇	彳 氵 一 丁	AIEJ
+律	⿰彳聿	彳 丨 コ 一 二	AWQJ
+很	⿰彳艮	彳 艮	ARJJ
 须	⿰彡页	彡 页	ACJJ
-叙	⿰余又	余 又	JXJJ
+叙	⿰余又	人 一 亅 一 八 又	ZQXJ
 剑	⿰佥刂	佥 刂	TBJJ
-逃	⿺辶兆	辶 兆	OJJJ
-食	⿱人良	人 良	ZJJJ
+逃	⿺辶兆	辶 冫 儿 丿 丶	OSSJ
+食	⿱人良	人 丶 艮	ZSRJ
 盆	⿱分皿	分 皿	XTJJ
-胚	⿰月丕	月 丕	IJJJ
-胧	⿰月龙	月 龙	IJJJ
-胆	⿰月旦	月 旦	IFJJ
+胚	⿰月丕	月 一 丿 卜 一	IQQJ
+胧	⿰月龙	月 丿 一 乚 丿 丶	IASJ
+胆	⿰月旦	月 日 一	ICQJ
 胜	⿰月生	月 生	IRJJ
 胞	⿰月包	月 包	IMJJ
-胖	⿰月半	月 半	IJJJ
-脉	⿰月永	月 永	IJJJ
+胖	⿰月半	月 丶 丨 丿 二	ISQJ
+脉	⿰月永	月 丶 𠃌 ㇇ 丿 乀	ISSJ
 胎	⿰月台	月 台	IOJJ
-勉	⿺免力	免 力	JNJJ
-狭	⿰犭夹	犭 夹	ZJJJ
-狮	⿰犭师	犭 师	ZJJJ
+勉	⿺免力	⺈ 丿 乚 口 力	BANJ
+狭	⿰犭夹	犭 大 䒑	ZXQJ
+狮	⿰犭师	犭 丨 丿 一 巾	ZWTJ
 独	⿰犭虫	犭 虫	ZTJJ
-狰	⿰犭争	犭 争	ZJJJ
+狰	⿰犭争	犭 ⺈ 亅 コ 一	ZBQJ
 狡	⿰犭交	犭 交	ZXGJ
-狱	⿲犭讠犬	犭 讠 犬	ZYJJ
-狠	⿰犭艮	犭 艮	ZOJJ
-贸	⿱⿰𱍸刀贝	刀 贝	BVJJ
-怨	⿱夗心	夗 心	JIJJ
-急	⿱刍心	刍 心	JIJJ
+狱	⿲犭讠犬	犭 讠 大 丶	ZYSJ
+狠	⿰犭艮	犭 艮	ZRJJ
+贸	⿱⿰𱍸刀贝	乀 刀 贝	SBVJ
+怨	⿱夗心	夕 㔾 心	XTIJ
+急	⿱刍心	⺈ コ 一 心	BTIJ
 饵	⿰饣耳	饣 耳	ZLJJ
 饶	⿰饣尧	饣 尧	ZXJJ
 蚀	⿰饣虫	饣 虫	ZTJJ
 饺	⿰饣交	饣 交	ZXJJ
-饼	⿰饣并	饣 并	ZJJJ
-峦	⿱𰁜山	山	KJJJ
-弯	⿱𰁜弓	弓	BJJJ
-将	⿰丬𪧷	丬	MJJJ
+饼	⿰饣并	饣 䒑 廾	ZQEJ
+峦	⿱𰁜山	亠 丿 丨 丨 丶 山	WAKJ
+弯	⿱𰁜弓	亠 丿 丨 丨 丶 弓	WABJ
+将	⿰丬𪧷	丬 夕 寸	MXUJ
 奖	⿱⿰丬夕大	丬 夕 大	MXXJ
 哀	⿴衣口	衣 口	ITJJ
 亭	⿳亠口⿱冖丁	亠 口 冖 丁	WTEJ
-亮	⿳亠口冗	亠 口 冗	WTJJ
-度	⿸𲟁又	又	XJJJ
-迹	⿺辶亦	辶 亦	OJJJ
-庭	⿸广廷	广 廷	MJJJ
-疮	⿸疒仓	疒 仓	MJJJ
-疯	⿸疒风	疒 风	MJJJ
+亮	⿳亠口冗	亠 口 冖 几	WTMJ
+度	⿸𲟁又	广 廿 又	MEXJ
+迹	⿺辶亦	辶 亠 丿 小	OWSJ
+庭	⿸广廷	广 ㇋ 乀 丿 土	MJEJ
+疮	⿸疒仓	疒 人 㔾	MZTJ
+疯	⿸疒风	疒 几 乂	MMXJ
 疫	⿸疒殳	疒 殳	MOJD
-疤	⿸疒巴	疒 巴	MJJJ
-咨	⿱次口	次 口	JTJJ
-姿	⿱次女	次 女	JXJJ
-亲	⿱立朩	立 朩	LJJJ
+疤	⿸疒巴	疒 巳 丨	MTWJ
+咨	⿱次口	冫 欠 口	SOTJ
+姿	⿱次女	冫 欠 女	SOXJ
+亲	⿱立朩	立 亅 一 八	LWZJ
 音	⿱立日	立 日	LCJJ
-帝	⿱丶𢂇	丶	SJJJ
-施	⿰方㐌	方 㐌	MJJJ
+帝	⿱丶𢂇	丶 一 丷 冖 巾	SQTJ
+施	⿰方㐌	方 丿 一 乚 丨 𠃌	MAJJ
 闺	⿵门圭	门 圭	TEJJ
 闻	⿵门耳	门 耳	TLJJ
 闽	⿵门虫	门 虫	TTJJ
-阀	⿵门伐	门 伐	TJJJ
+阀	⿵门伐	门 亻 戈	TZBJ
 阁	⿵门各	门 各	TTJD
 差	⿸羊工	羊 工	XEJJ
 养	⿳䒑夫⿰丿丨	䒑 夫 丿 丨	QXWF
-美	⿱𦍌大	大	XJJJ
-姜	⿱𦍌女	女	XJJJ
-叛	⿰半反	半 反	JJJJ
-送	⿺辶关	辶 关	OJJJ
+美	⿱𦍌大	丷 王 大	QEXJ
+姜	⿱𦍌女	丷 王 女	QEXJ
+叛	⿰半反	丶 丨 丿 二 𠂆 又	SWXJ
+送	⿺辶关	辶 䒑 大	OQXJ
 类	⿱米大	米 大	SXJJ
 迷	⿺辶米	辶 米	OSJJ
 籽	⿰米子	米 子	SZJJ
 娄	⿱米女	米 女	SXJJ
-前	⿱䒑刖	䒑 刖	QJJJ
-首	⿱䒑自	䒑 自	QJJD
-逆	⿺辶屰	辶 屰	OJJJ
-兹	⿱丷𫠩	丷	QJJJ
-总	⿱𠮦心	心	IJJJ
-炼	⿰火𫠣	火	OFJJ
-炸	⿰火乍	火 乍	OJJD
-烁	⿰火乐	火 乐	OJJJ
+前	⿱䒑刖	䒑 月 刂	QIBJ
+首	⿱䒑自	䒑 丿 目	QAVD
+逆	⿺辶屰	辶 䒑 屮	OQKJ
+兹	⿱丷𫠩	丷 一 幺 幺	QQPJ
+总	⿱𠮦心	丷 口 心	QTIJ
+炼	⿰火𫠣	火 𠃌 𠃊 一 八	OJZJ
+炸	⿰火乍	火 丿 一 丨 二	OAQD
+烁	⿰火乐	火 亅 八	OWZJ
 炮	⿰火包	火 包	OMJJ
-炫	⿰火玄	火 玄	OJFJ
-烂	⿰火兰	火 兰	OJFJ
-剃	⿰弟刂	弟 刂	JBJJ
+炫	⿰火玄	火 亠 幺	OWPJ
+烂	⿰火兰	火 丷 三	OQQJ
+剃	⿰弟刂	丷 丨 弓 丿 刂	QWBJ
 洼	⿰氵圭	氵 圭	IEJJ
-洁	⿰氵吉	氵 吉	IJJJ
-洪	⿰氵共	氵 共	IJJJ
-洒	⿰氵西	氵 西	IJJD
-柒	⿱㲺木	㲺 木	JEJJ
+洁	⿰氵吉	氵 士 口	IETJ
+洪	⿰氵共	氵 艹 一 八	IEZJ
+洒	⿰氵西	氵 一 儿 口	IQTD
+柒	⿱㲺木	氵 乚 一 木	IJEJ
 浇	⿰氵尧	氵 尧	IXJJ
 浊	⿰氵虫	氵 虫	ITJJ
-洞	⿰氵同	氵 同	IJJJ
-测	⿰氵则	氵 则	IJJJ
-洗	⿰氵先	氵 先	IJJJ
+洞	⿰氵同	氵 冂 一 口	ITTJ
+测	⿰氵则	氵 贝 刂	IVBJ
+洗	⿰氵先	氵 丨 一 丿 一 儿	IWZJ
 活	⿰氵舌	氵 舌	IYJJ
-派	⿰氵𠂢	氵	IJJJ
+派	⿰氵𠂢	氵 𠂆 乀 丿	IMAJ
 洽	⿰氵合	氵 合	ITJJ
-染	⿱氿木	氿 木	JEJJ
+染	⿱氿木	氵 九 木	IKEJ
 洛	⿰氵各	氵 各	ITJJ
-浏	⿰氵刘	氵 刘	IJJJ
-济	⿰氵齐	氵 齐	IJJJ
+浏	⿰氵刘	氵 文 刂	IYBJ
+济	⿰氵齐	氵 文 丿 丨	IYWJ
 洋	⿰氵羊	氵 羊	IXJJ
-洲	⿰氵州	氵 州	IFJJ
-浑	⿰氵军	氵 军	IJJJ
-浓	⿰氵农	氵 农	IJJJ
-津	⿰氵聿	氵 聿	IJJJ
-恃	⿰忄寺	忄 寺	IJFJ
-恒	⿰忄亘	忄 亘	IJJJ
-恢	⿰忄灰	忄 灰	IJFJ
-恍	⿰忄光	忄 光	IJFJ
+洲	⿰氵州	氵 丿 丶 忄 丨	IAWJ
+浑	⿰氵军	氵 冖 车	IMNJ
+浓	⿰氵农	氵 丿 冖 卜 丿	IAAJ
+津	⿰氵聿	氵 丨 コ 一 二	IWQJ
+恃	⿰忄寺	忄 土 寸	IEUJ
+恒	⿰忄亘	忄 一 日 一	IQQJ
+恢	⿰忄灰	忄 丿 一 火	IAOJ
+恍	⿰忄光	忄 丶 丨 丿 一 儿	ISZJ
 恬	⿰忄舌	忄 舌	IYFD
-恤	⿰忄血	忄 血	IJFJ
+恤	⿰忄血	忄 丿 皿	IATJ
 恰	⿰忄合	忄 合	ITFD
-恼	⿰忄㐫	忄 㐫	IJFJ
-恨	⿰忄艮	忄 艮	IOFJ
-举	⿱兴𰀁	兴	JJJJ
-觉	⿱𰃮见	见	VJJJ
-宣	⿱宀亘	宀 亘	MJJJ
+恼	⿰忄㐫	忄 亠 凵 乂	IWXJ
+恨	⿰忄艮	忄 艮	IRFJ
+举	⿱兴𰀁	丶 丷 一 八 丨 二	SQQJ
+觉	⿱𰃮见	丶 丷 冖 见	SQVJ
+宣	⿱宀亘	宀 一 日 一	MQQJ
 宦	⿱宀臣	宀 臣	MLJJ
-室	⿱宀至	宀 至	MJJJ
-宫	⿱宀吕	宀 吕	MFJJ
-宪	⿱宀先	宀 先	MJJJ
-突	⿱穴犬	穴 犬	MJJJ
-穿	⿱穴牙	穴 牙	MJJG
-窃	⿱穴切	穴 切	MJJJ
+室	⿱宀至	宀 一 厶 土	MQEJ
+宫	⿱宀吕	宀 口 口	MTTJ
+宪	⿱宀先	宀 丨 一 丿 一 儿	MWZJ
+突	⿱穴犬	穴 大 丶	MXSJ
+穿	⿱穴牙	穴 一 𠄌 丨 丿	MQAG
+窃	⿱穴切	穴 乚 一 刀	MJBJ
 客	⿱宀各	宀 各	MTJJ
-诫	⿰讠戒	讠 戒	YJJJ
-冠	⿱冖㝴	冖 㝴	MJJJ
-诬	⿰讠巫	讠 巫	YJJJ
-语	⿰讠吾	讠 吾	YJJJ
-扁	⿸户𠕁	户	MJJJ
+诫	⿰讠戒	讠 戈 廾	YBEJ
+冠	⿱冖㝴	冖 二 儿 寸	MQUJ
+诬	⿰讠巫	讠 工 人 人	YEZJ
+语	⿰讠吾	讠 一 丨 一 𠃍 口	YQTJ
+扁	⿸户𠕁	户 冂 艹	MTEJ
 袄	⿰衤夭	衤 夭	UXJJ
 祖	⿰示且	示 且	YVJJ
-神	⿰示申	示 申	YFJJ
-祝	⿰示兄	示 兄	YFJJ
-祠	⿰示司	示 司	YJJJ
-误	⿰讠吴	讠 吴	YFJJ
-诱	⿰讠秀	讠 秀	YJJJ
-诲	⿰讠每	讠 每	YJJJ
-说	⿰讠兑	讠 兑	YJJJ
-诵	⿰讠甬	讠 甬	YJJJ
-垦	⿱艮土	艮 土	OEJJ
-退	⿺辶艮	辶 艮	OOJJ
-既	⿰⿸𢀳丶旡	丶 旡	SJJJ
-屋	⿸尸至	尸 至	MJJJ
-昼	⿱尺旦	尺 旦	JFJJ
-屏	⿸尸并	尸 并	MJJJ
+神	⿰示申	示 丨 日	YWCJ
+祝	⿰示兄	示 口 儿	YTZJ
+祠	⿰示司	示 𠃌 一 口	YJTJ
+误	⿰讠吴	讠 口 一 大	YTXJ
+诱	⿰讠秀	讠 禾 乃	YRNJ
+诲	⿰讠每	讠 丿 一 ⺀ 一	YAQJ
+说	⿰讠兑	讠 丷 口 儿	YQZJ
+诵	⿰讠甬	讠 乛 丶 ⺆ 丨 二	YJQJ
+垦	⿱艮土	艮 土	REJJ
+退	⿺辶艮	辶 艮	ORJJ
+既	⿰⿸𢀳丶旡	巳 一 丶 一 丿 乚 𠃊	TQJJ
+屋	⿸尸至	尸 一 厶 土	MQEJ
+昼	⿱尺旦	尸 乀 日 一	MSQJ
+屏	⿸尸并	尸 䒑 廾	MQEJ
 屎	⿸尸米	尸 米	MSJJ
-费	⿱弗贝	弗 贝	JVJJ
+费	⿱弗贝	丿 丨 弓 贝	AWVJ
 陡	⿰阝走	阝 走	OOJJ
-逊	⿺辶孙	辶 孙	OJJJ
-眉	⿸𠃜目	目	VJJD
-孩	⿰子亥	子 亥	ZJJJ
-陨	⿰阝员	阝 员	OFJJ
-除	⿰阝余	阝 余	OJJJ
+逊	⿺辶孙	辶 子 小	OZSJ
+眉	⿸𠃜目	尸 丨 目	MWVD
+孩	⿰子亥	子 丶 一 𠃋 丿 人	ZSZJ
+陨	⿰阝员	阝 口 贝	OTVJ
+除	⿰阝余	阝 人 一 亅 一 八	OZZJ
 险	⿰阝佥	阝 佥	OTJJ
-院	⿰阝完	阝 完	OJJJ
+院	⿰阝完	阝 宀 二 儿	OMZJ
 娃	⿰女圭	女 圭	XEJJ
-姥	⿰女老	女 老	XJJJ
-姨	⿰女夷	女 夷	XJJJ
-姻	⿰女因	女 因	XJJJ
-娇	⿰女乔	女 乔	XJJJ
-姚	⿰女兆	女 兆	XJJJ
-娜	⿰女那	女 那	XJJJ
-怒	⿱奴心	奴 心	JIJJ
-架	⿱加木	加 木	JEJJ
-贺	⿱加贝	加 贝	JVJJ
-盈	⿱夃皿	夃 皿	JTJJ
-勇	⿱甬力	甬 力	JNJG
+姥	⿰女老	女 丿 一 十 匕	XABJ
+姨	⿰女夷	女 大 弓	XXBJ
+姻	⿰女因	女 囗 大	XTXJ
+娇	⿰女乔	女 丿 大 丿 丨	XAWJ
+姚	⿰女兆	女 冫 儿 丿 丶	XSSJ
+娜	⿰女那	女 𠃌 丨 二 阝	XJOJ
+怒	⿱奴心	女 又 心	XXIJ
+架	⿱加木	力 口 木	NTEJ
+贺	⿱加贝	力 口 贝	NTVJ
+盈	⿱夃皿	乃 又 皿	NXTJ
+勇	⿱甬力	乛 丶 ⺆ 丨 二 力	JSNG
 怠	⿱台心	台 心	OIJJ
-癸	⿱癶天	癶 天	JJJJ
-蚤	⿱叉虫	叉 虫	JTJJ
-柔	⿱矛木	矛 木	JEJJ
-垒	⿱厽土	厽 土	JEJJ
-绑	⿰纟邦	纟 邦	PJJJ
-绒	⿰纟戎	纟 戎	PJJJ
-结	⿰纟吉	纟 吉	PJJD
+癸	⿱癶天	㇇ 丶 乀 丿 丿 一 大	JSXJ
+蚤	⿱叉虫	又 丶 虫	XSTJ
+柔	⿱矛木	乛 丶 乛 亅 丿 木	JSEJ
+垒	⿱厽土	厶 厶 厶 土	OOEJ
+绑	⿰纟邦	纟 丰 阝	PEOJ
+绒	⿰纟戎	纟 戈 丿 一	PBQJ
+结	⿰纟吉	纟 士 口	PETD
 绕	⿰纟尧	纟 尧	PXJJ
-骄	⿰马乔	马 乔	XJJJ
-绘	⿰纟会	纟 会	PJJJ
+骄	⿰马乔	马 丿 大 丿 丨	XAWJ
+绘	⿰纟会	纟 人 云	PZSJ
 给	⿰纟合	纟 合	PTJJ
-绚	⿰纟旬	纟 旬	PJJD
+绚	⿰纟旬	纟 勹 日	PZCD
 骆	⿰马各	马 各	XTJJ
 络	⿰纟各	纟 各	PTJJ
-绝	⿰纟色	纟 色	PJJJ
+绝	⿰纟色	纟 ⺈ 巳 丨	PBWJ
 绞	⿰纟交	纟 交	PXJJ
-骇	⿰马亥	马 亥	XJJJ
-统	⿰纟充	纟 充	PJJJ
-耕	⿰耒井	耒 井	JJJJ
-耘	⿰耒云	耒 云	JSJJ
-耗	⿰耒毛	耒 毛	JJJJ
-耙	⿰耒巴	耒 巴	JJJJ
-艳	⿰丰色	丰 色	EJJJ
-泰	⿱𡗗氺	氺	JJJJ
-秦	⿱𡗗禾	禾	RJJJ
-珠	⿰王朱	王 朱	EJDJ
-班	⿴玨𬼀	玨	DJDJ
-素	⿱龶糸	龶 糸	JPJJ
-匿	⿷匚若	匚 若	MJJJ
-蚕	⿱天虫	天 虫	JTJJ
-顽	⿰元页	元 页	JCJJ
-盏	⿱戋皿	戋 皿	JTJJ
+骇	⿰马亥	马 丶 一 𠃋 丿 人	XSZJ
+统	⿰纟充	纟 厶 一 儿	POZJ
+耕	⿰耒井	丰 人 廾 一	EZQJ
+耘	⿰耒云	丰 人 云	EZSJ
+耗	⿰耒毛	丰 人 丿 乚 一 一	EZQJ
+耙	⿰耒巴	丰 人 巳 丨	EZWJ
+艳	⿰丰色	丰 ⺈ 巳 丨	EBWJ
+泰	⿱𡗗氺	人 三 冫 亅 丶 丿	ZQAJ
+秦	⿱𡗗禾	人 三 禾	ZQRJ
+珠	⿰王朱	王 牛 人	ENZJ
+班	⿴玨𬼀	王 王 丿 丶	EESJ
+素	⿱龶糸	丨 二 一 糸	WQPJ
+匿	⿷匚若	匚 艹 丿 一 口	METJ
+蚕	⿱天虫	一 大 虫	QXTJ
+顽	⿰元页	二 儿 页	QZCJ
+盏	⿱戋皿	㇂ 一 一 丿 丶 皿	JQTJ
 匪	⿷匚非	匚 非	MVJJ
-捞	⿰扌劳	扌 劳	UJJJ
-栽	⿹𢦏木	木	EJJJ
-捕	⿰扌甫	扌 甫	UJJJ
-埂	⿰土更	土 更	EJJJ
-捂	⿰扌吾	扌 吾	UJDJ
-振	⿰扌辰	扌 辰	UJJJ
-载	⿹𢦏车	车	NJJJ
+捞	⿰扌劳	扌 艹 冖 力	UENJ
+栽	⿹𢦏木	戈 十 木	BEEJ
+捕	⿰扌甫	扌 十 ⺝ 丶	UESJ
+埂	⿰土更	土 一 丿 日 乀	EQSJ
+捂	⿰扌吾	扌 一 丨 一 𠃍 口	UQTJ
+振	⿰扌辰	扌 厂 二 卜 丿	UMAJ
+载	⿹𢦏车	戈 十 车	BENJ
 赶	⿺走干	走 干	OEDJ
-起	⿺走己	走 己	OJJJ
-盐	⿱圤皿	圤 皿	JTJJ
+起	⿺走己	走 己	OTJJ
+盐	⿱圤皿	土 卜 皿	ESTJ
 捎	⿰扌肖	扌 肖	UIJJ
-捍	⿰扌旱	扌 旱	UFJJ
-捏	⿰扌圼	扌 圼	UFJJ
+捍	⿰扌旱	扌 日 干	UCEJ
+捏	⿰扌圼	扌 日 土	UCEJ
 埋	⿰土里	土 里	ELJJ
-捉	⿰扌足	扌 足	UFJD
-捆	⿰扌困	扌 困	UJJJ
-捐	⿰扌肙	扌 肙	UFJJ
-损	⿰扌员	扌 员	UFDJ
-袁	⿱𠮷𧘇		JJJJ
-捌	⿰扌别	扌 别	UFJJ
+捉	⿰扌足	扌 口 人 丨 一	UTQD
+捆	⿰扌困	扌 囗 木	UTEJ
+捐	⿰扌肙	扌 口 ⺝	UTVJ
+损	⿰扌员	扌 口 贝	UTVJ
+袁	⿱𠮷𧘇	土 口 乀 丿	ETAJ
+捌	⿰扌别	扌 口 力 刂	UTBJ
 都	⿰者阝	者 阝	YOJJ
-哲	⿱折口	折 口	DTJJ
-逝	⿺辶折	辶 折	ODJJ
+哲	⿱折口	扌 斤 口	UBTJ
+逝	⿺辶折	辶 扌 斤	OUBJ
 捡	⿰扌佥	扌 佥	UTJJ
-挫	⿰扌坐	扌 坐	UJJJ
-换	⿰扌奂	扌 奂	UJJJ
-挽	⿰扌免	扌 免	UJJJ
-挚	⿱执手	执 手	JUJJ
-热	⿱执灬	执 灬	JOJJ
-恐	⿱巩心	巩 心	JIJJ
-捣	⿰扌岛	扌 岛	UJJJ
-壶	⿱𡉅业	业	JJJJ
-捅	⿰扌甬	扌 甬	UJDF
-埃	⿰土矣	土 矣	EJJJ
-挨	⿰扌矣	扌 矣	UJJJ
+挫	⿰扌坐	扌 丨 人 人 一 一	UWQJ
+换	⿰扌奂	扌 ⺈ 冂 大	UBXJ
+挽	⿰扌免	扌 ⺈ 丿 乚 口	UBTJ
+挚	⿱执手	扌 丿 ㇈ 丶 手	UAUJ
+热	⿱执灬	扌 丿 ㇈ 丶 灬	UAOJ
+恐	⿱巩心	工 几 丶 心	EMIJ
+捣	⿰扌岛	扌 丿 丶 山	UAKJ
+壶	⿱𡉅业	土 冂 丨 丨 丷 一	ETQJ
+捅	⿰扌甬	扌 乛 丶 ⺆ 丨 二	UJQF
+埃	⿰土矣	土 厶 矢	EOXJ
+挨	⿰扌矣	扌 厶 矢	UOXJ
 耻	⿰耳止	耳 止	LOJJ
 耿	⿰耳火	耳 火	LOJJ
-耽	⿰耳冘	耳 冘	LJJJ
-聂	⿱耳双	耳 双	LJJJ
-恭	⿱共㣺	共 㣺	JJJJ
-莽	⿱艹𬌪	艹	EJFJ
-莱	⿱艹来	艹 来	EJJJ
-莲	⿱艹连	艹 连	EJJJ
+耽	⿰耳冘	耳 丿 乚 冖	LAMJ
+聂	⿱耳双	耳 又 又	LXXJ
+恭	⿱共㣺	艹 一 八 忄 丶	EQSJ
+莽	⿱艹𬌪	艹 大 丶 廾	EXEJ
+莱	⿱艹来	艹 十 䒑 人	EEZJ
+莲	⿱艹连	艹 辶 车	EONJ
 莫	⿱艹旲	莫	EJFJ
-莉	⿱艹利	艹 利	EJJJ
-荷	⿱艹何	艹 何	EJJJ
-获	⿱艹犾	艹 犾	EJJJ
-晋	⿱亚日	亚 日	JCJJ
-恶	⿱亚心	亚 心	JIJJ
-莹	⿱𫇦玉	玉	JJFJ
-莺	⿱𫇦鸟	鸟	TJFJ
-真	⿱直八	直 八	JZJJ
-框	⿰木匡	木 匡	EJJJ
-梆	⿰木邦	木 邦	EJJJ
+莉	⿱艹利	艹 禾 刂	ERBJ
+荷	⿱艹何	艹 亻 可	EZTJ
+获	⿱艹犾	艹 犭 大 丶	EZSJ
+晋	⿱亚日	一 丨 丨 丷 一 日	QWCJ
+恶	⿱亚心	一 丨 丨 丷 一 心	QWIJ
+莹	⿱𫇦玉	艹 冖 一 土 丶	EMSJ
+莺	⿱𫇦鸟	艹 冖 鸟	EMTJ
+真	⿱直八	十 冂 一 三 八	ETZJ
+框	⿰木匡	木 匚 王	EMEJ
+梆	⿰木邦	木 丰 阝	EEOJ
 桂	⿰木圭	木 圭	EEJJ
-桔	⿰木吉	木 吉	EJJJ
-栖	⿰木西	木 西	EJJJ
-档	⿰木当	木 当	EJJJ
-桐	⿰木同	木 同	EJJJ
-株	⿰木朱	木 朱	EJJJ
-桥	⿰木乔	木 乔	EJDJ
-桦	⿰木华	木 华	EJJJ
-栓	⿰木全	木 全	EJJJ
-桃	⿰木兆	木 兆	EJDJ
+桔	⿰木吉	木 士 口	EETJ
+栖	⿰木西	木 一 儿 口	EQTJ
+档	⿰木当	木 丶 丨 丿 コ 一	ESQJ
+桐	⿰木同	木 冂 一 口	ETTJ
+株	⿰木朱	木 牛 人	ENZJ
+桥	⿰木乔	木 丿 大 丿 丨	EAWJ
+桦	⿰木华	木 亻 乚 丿 十	EZEJ
+栓	⿰木全	木 人 王	EZEJ
+桃	⿰木兆	木 冫 儿 丿 丶	ESSJ
 格	⿰木各	木 各	ETJD
-桩	⿰木庄	木 庄	EJJJ
+桩	⿰木庄	木 广 土	EMEJ
 校	⿰木交	木 交	EXDJ
-核	⿰木亥	木 亥	EJJJ
+核	⿰木亥	木 丶 一 𠃋 丿 人	ESZJ
 样	⿰木羊	木 羊	EXJJ
-根	⿰木艮	木 艮	EOJJ
+根	⿰木艮	木 艮	ERJJ
 索	⿳十冖糸	十 冖 糸	EMPJ
-哥	⿱可可	可 可	TJFJ
-速	⿺辶束	辶 束	OJJJ
-逗	⿺辶豆	辶 豆	OJJJ
-栗	⿱覀木	覀 木	JEJJ
-贾	⿱覀贝	覀 贝	JVJJ
-酌	⿰酉勺	酉 勺	TJJJ
-配	⿰酉己	酉 己	TJJJ
-翅	⿺支羽	支 羽	JPDH
-辱	⿱辰寸	辰 寸	JUJJ
-唇	⿱辰口	辰 口	JTDJ
-夏	⿱𦣻夂	夂	OJJD
-砸	⿰石匝	石 匝	LJJJ
-砰	⿰石平	石 平	LJJJ
-砾	⿰石乐	石 乐	LJJJ
+哥	⿱可可	可 可	TTJJ
+速	⿺辶束	辶 十 口 人	OEZJ
+逗	⿺辶豆	辶 一 口 䒑	OQQJ
+栗	⿱覀木	一 丨 丨 口 木	QWEJ
+贾	⿱覀贝	一 丨 丨 口 贝	QWVJ
+酌	⿰酉勺	酉 勹 丶	TZSJ
+配	⿰酉己	酉 己	TTJJ
+翅	⿺支羽	十 又 羽	EXPH
+辱	⿱辰寸	厂 二 卜 丿 寸	MQUJ
+唇	⿱辰口	厂 二 卜 丿 口	MQTJ
+夏	⿱𦣻夂	一 丿 目 夂	QAOD
+砸	⿰石匝	石 匚 巾	LMTJ
+砰	⿰石平	石 一 丨 䒑	LQQJ
+砾	⿰石乐	石 亅 八	LWZJ
 础	⿰石出	石 出	LKJF
 破	⿰石皮	石 皮	LMJJ
-原	⿸厂𤽄	厂	MJJJ
-套	⿱大镸	大 镸	XJJJ
-逐	⿺辶豕	辶 豕	ODJJ
-烈	⿱列灬	列 灬	JOJJ
-殊	⿰歹朱	歹 朱	XJJJ
-殉	⿰歹旬	歹 旬	XJJD
-顾	⿰厄页	厄 页	JCDJ
-轿	⿰车乔	车 乔	NJJJ
+原	⿸厂𤽄	厂 白 小	MCSJ
+套	⿱大镸	大 厂 二 一 厶	XMOJ
+逐	⿺辶豕	辶 一 丿 丿 丿 ㇁ 丿 乀	OQSJ
+烈	⿱列灬	歹 刂 灬	XBOJ
+殊	⿰歹朱	歹 牛 人	XNZJ
+殉	⿰歹旬	歹 勹 日	XZCD
+顾	⿰厄页	厂 㔾 页	MTCJ
+轿	⿰车乔	车 丿 大 丿 丨	NAWJ
 较	⿰车交	车 交	NXJJ
-顿	⿰屯页	屯 页	JCJJ
-毙	⿱比死	比 死	JJDJ
-致	⿰至攵	至 攵	JOJJ
-柴	⿱此木	此 木	JEJD
-桌	⿱𬺩木	木	EJJJ
-虑	⿸虍心	虍 心	JIJJ
-监	⿱𰀢皿	皿	TFJJ
-紧	⿱𰀡糸	糸	PJJJ
-党	⿱龸兄	龸 兄	JFJJ
-逞	⿺辶呈	辶 呈	OFFJ
-晒	⿰日西	日 西	CJJJ
-眠	⿰目民	目 民	VJJJ
+顿	⿰屯页	乚 一 凵 页	JQCJ
+毙	⿱比死	匕 匕 歹 匕	BBBJ
+致	⿰至攵	一 厶 土 攵	QOOJ
+柴	⿱此木	止 匕 木	OBED
+桌	⿱𬺩木	丨 一 日 木	WQEJ
+虑	⿸虍心	丨 一 乚 一 心	WQIJ
+监	⿱𰀢皿	丨 丨 丿 一 丶 皿	WWTJ
+紧	⿱𰀡糸	丨 丨 又 糸	WWPJ
+党	⿱龸兄	丶 丨 丿 冖 口 儿	SWZJ
+逞	⿺辶呈	辶 口 王	OTEJ
+晒	⿰日西	日 一 儿 口	CQTJ
+眠	⿰目民	目 巳 ㇂ 一	VTQJ
 晓	⿰日尧	日 尧	CXJJ
-哮	⿰口孝	口 孝	TJFJ
-唠	⿰口劳	口 劳	TJFJ
-鸭	⿰甲鸟	甲 鸟	FTFJ
-晃	⿱日光	日 光	CJFJ
-哺	⿰口甫	口 甫	TJFJ
-晌	⿰日向	日 向	CJJD
-剔	⿰易刂	易 刂	FBFJ
-晕	⿱日军	日 军	CJFJ
+哮	⿰口孝	口 丿 一 十 子	TAZJ
+唠	⿰口劳	口 艹 冖 力	TENJ
+鸭	⿰甲鸟	丨 日 鸟	WCTJ
+晃	⿱日光	日 丶 丨 丿 一 儿	CSZJ
+哺	⿰口甫	口 十 ⺝ 丶	TESJ
+晌	⿰日向	日 丿 冂 口	CATD
+剔	⿰易刂	日 勹 丿 丿 刂	CZBJ
+晕	⿱日军	日 冖 车	CMNJ
 蚌	⿰虫丰	虫 丰	TEFJ
-畔	⿰田半	田 半	TJFJ
-蚣	⿰虫公	虫 公	TJFJ
+畔	⿰田半	田 丶 丨 丿 二	TSQJ
+蚣	⿰虫公	虫 八 厶	TZOJ
 蚊	⿰虫文	虫 文	TYFJ
-蚪	⿰虫斗	虫 斗	TJFJ
-蚓	⿰虫引	虫 引	TJFJ
+蚪	⿰虫斗	虫 十 ⺀	TEWJ
+蚓	⿰虫引	虫 弓 丨	TBWJ
 哨	⿰口肖	口 肖	TIFJ
 哩	⿰口里	口 里	TLFJ
-圃	⿴囗甫	囗 甫	TJJD
-哭	⿱吅犬	吅 犬	JJFJ
-哦	⿰口我	口 我	TJFJ
-恩	⿱因心	因 心	JIJJ
-鸯	⿱央鸟	央 鸟	FTJJ
-唤	⿰口奂	口 奂	TJFJ
+圃	⿴囗甫	囗 十 ⺝ 丶	TESD
+哭	⿱吅犬	口 口 大 丶	TTSJ
+哦	⿰口我	口 丿 亅 戈 一	TAQJ
+恩	⿱因心	囗 大 心	TXIJ
+鸯	⿱央鸟	人 冂 一 鸟	ZTTJ
+唤	⿰口奂	口 ⺈ 冂 大	TBXJ
 唁	⿰口言	口 言	TYFJ
-哼	⿰口亨	口 亨	TJFJ
-唧	⿰口即	口 即	TJFJ
-啊	⿰口阿	口 阿	TJFJ
-唉	⿰口矣	口 矣	TJFJ
-唆	⿰口夋	口 夋	TJFJ
-罢	⿱罒去	罒 去	VJFJ
+哼	⿰口亨	口 亠 口 了	TWTJ
+唧	⿰口即	口 巳 一 丶 卩	TTTJ
+啊	⿰口阿	口 阝 可	TOTJ
+唉	⿰口矣	口 厶 矢	TOXJ
+唆	⿰口夋	口 厶 八 夂	TOOJ
+罢	⿱罒去	罒 土 厶	VEOJ
 峭	⿰山肖	山 肖	KIJJ
-峨	⿰山我	山 我	KJJJ
-峰	⿰山夆	山 夆	KJJJ
-圆	⿴囗员	囗 员	TFJJ
-峻	⿰山夋	山 夋	KJJJ
-贼	⿰贝戎	贝 戎	VJJJ
-贿	⿰贝有	贝 有	VJJJ
+峨	⿰山我	山 丿 亅 戈 一	KAQJ
+峰	⿰山夆	山 夂 丰	KOEJ
+圆	⿴囗员	囗 口 贝	TTVJ
+峻	⿰山夋	山 厶 八 夂	KOOJ
+贼	⿰贝戎	贝 戈 丿 一	VBQJ
+贿	⿰贝有	贝 丿 一 ⺝	VAVJ
 赂	⿰贝各	贝 各	VTJJ
-赃	⿰贝庄	贝 庄	VJJJ
-钱	⿰钅戋	钅 戋	EJJJ
-钳	⿰钅甘	钅 甘	EJJD
+赃	⿰贝庄	贝 广 土	VMEJ
+钱	⿰钅戋	钅 ㇂ 一 一 丿 丶	EJSJ
+钳	⿰钅甘	钅 廿 一	EEQD
 钻	⿰钅占	钅 占	ESJJ
-钾	⿰钅甲	钅 甲	EFJJ
-铁	⿰钅失	钅 失	EJJJ
+钾	⿰钅甲	钅 丨 日	EWCJ
+铁	⿰钅失	钅 人 丿 一 一	EZQJ
 铃	⿰钅令	钅 令	EZJJ
-铅	⿰钅㕣	钅 㕣	EJJJ
-缺	⿰缶夬	缶 夬	JJJJ
-氧	⿹气羊	气 羊	JXJJ
-氨	⿹气安	气 安	JJJJ
-特	⿰牛寺	牛 寺	NJJJ
-牺	⿰牛西	牛 西	NJJJ
-造	⿺辶告	辶 告	OJJJ
-乘	⿻乖人	乖 人	JZJJ
+铅	⿰钅㕣	钅 八 口	EZTJ
+缺	⿰缶夬	丿 一 十 凵 人 𠃍 一	AQQJ
+氧	⿹气羊	丿 一 一 ㇈ 羊	AQXJ
+氨	⿹气安	丿 一 一 ㇈ 宀 女	AQXJ
+特	⿰牛寺	牛 土 寸	NEUJ
+牺	⿰牛西	牛 一 儿 口	NQTJ
+造	⿺辶告	辶 丨 一 丿 一 口	OWTJ
+乘	⿻乖人	丿 十 二 丨 匕 人	AEZJ
 敌	⿰舌攵	舌 攵	YOJJ
-秤	⿰禾平	禾 平	RJJJ
+秤	⿰禾平	禾 一 丨 䒑	RQQJ
 租	⿰禾且	禾 且	RVJJ
-积	⿰禾只	禾 只	RFDJ
-秧	⿰禾央	禾 央	RFJJ
-秩	⿰禾失	禾 失	RJJJ
-称	⿰禾尔	禾 尔	RJJJ
-秘	⿰禾必	禾 必	RFJJ
-透	⿺辶秀	辶 秀	OJJJ
-笔	⿱𥫗毛	毛	JJJJ
-笑	⿱𥫗夭	夭	XJDJ
-笋	⿱𥫗尹	尹	JJJJ
-债	⿰亻责	亻 责	ZJJJ
+积	⿰禾只	禾 口 八	RTZJ
+秧	⿰禾央	禾 人 冂 一	RZQJ
+秩	⿰禾失	禾 人 丿 一 一	RZQJ
+称	⿰禾尔	禾 ⺈ 小	RBSJ
+秘	⿰禾必	禾 丶 丶 乚 丿 丶	RSSJ
+透	⿺辶秀	辶 禾 乃	ORNJ
+笔	⿱𥫗毛	丿 一 丶 丿 一 丶 丿 乚 一 一	AQQJ
+笑	⿱𥫗夭	丿 一 丶 丿 一 丶 夭	AQXJ
+笋	⿱𥫗尹	丿 一 丶 丿 一 丶 丿 コ 一	AQQJ
+债	⿰亻责	亻 丨 二 一 贝	ZWVJ
 借	⿰亻昔	亻 昔	ZCJJ
-值	⿰亻直	亻 直	ZJJJ
-倚	⿰亻奇	亻 奇	ZJJJ
-俺	⿰亻奄	亻 奄	ZJJJ
-倾	⿰亻顷	亻 顷	ZDJJ
-倒	⿰亻到	亻 到	ZJJJ
-倘	⿰亻尚	亻 尚	ZJJD
-俱	⿰亻具	亻 具	ZJJJ
-倡	⿰亻昌	亻 昌	ZFJJ
-候	⿲亻丨⿱ユ矢	亻 丨 矢	ZWXJ
-赁	⿱任贝	任 贝	JVJJ
-俯	⿰亻府	亻 府	ZJJJ
-倍	⿰亻咅	亻 咅	ZJJJ
-倦	⿰亻卷	亻 卷	ZJJJ
-健	⿰亻建	亻 建	ZJJJ
-臭	⿱自犬	自 犬	JJJJ
-射	⿰身寸	身 寸	JUJJ
-躬	⿰身弓	身 弓	JBJJ
-息	⿱自心	自 心	JIJJ
-倔	⿰亻屈	亻 屈	ZJJF
+值	⿰亻直	亻 十 冂 一 三	ZEQJ
+倚	⿰亻奇	亻 大 可	ZXTJ
+俺	⿰亻奄	亻 大 乚 日	ZXCJ
+倾	⿰亻顷	亻 匕 页	ZBCJ
+倒	⿰亻到	亻 一 厶 土 刂	ZQBJ
+倘	⿰亻尚	亻 丶 丨 丿 冂 口	ZSTD
+俱	⿰亻具	亻 冂 三 一 八	ZTZJ
+倡	⿰亻昌	亻 日 日	ZCCJ
+候	⿲亻丨⿱ユ矢	亻 丨 𠃍 一 矢	ZWXJ
+赁	⿱任贝	亻 丿 士 贝	ZAVJ
+俯	⿰亻府	亻 广 亻 寸	ZMUJ
+倍	⿰亻咅	亻 立 口	ZLTJ
+倦	⿰亻卷	亻 火 二 㔾	ZOTJ
+健	⿰亻建	亻 ㇋ 乀 丨 コ 一 二	ZJQJ
+臭	⿱自犬	丿 目 大 丶	AVSJ
+射	⿰身寸	丿 冂 丿 二 一 寸	ATUJ
+躬	⿰身弓	丿 冂 丿 二 一 弓	ATBJ
+息	⿱自心	丿 目 心	AVIJ
+倔	⿰亻屈	亻 尸 出	ZMKF
 徒	⿰彳走	彳 走	AOJD
-徐	⿰彳余	彳 余	AJJJ
-殷	⿰㐆殳	㐆 殳	JOJJ
+徐	⿰彳余	彳 人 一 亅 一 八	AZZJ
+殷	⿰㐆殳	𠂆 コ 一 𠃌 殳	MTOJ
 舰	⿰舟见	舟 见	IVJJ
-舱	⿰舟仓	舟 仓	IJJJ
+舱	⿰舟仓	舟 人 㔾	IZTJ
 般	⿰舟殳	舟 殳	IOJJ
-航	⿰舟亢	舟 亢	IJJJ
-途	⿺辶余	辶 余	OJJJ
+航	⿰舟亢	舟 亠 几	IWMJ
+途	⿺辶余	辶 人 一 亅 一 八	OZZJ
 拿	⿱合手	合 手	TUGJ
-耸	⿱从耳	从 耳	JLJJ
-爹	⿱父多	父 多	JJGJ
-舀	⿱爫臼	爫 臼	JJJD
-爱	⿳爫冖友	爫 冖 友	JMJD
-豺	⿰豸才	豸 才	JJJG
-豹	⿰豸勺	豸 勺	JJJJ
+耸	⿱从耳	人 人 耳	ZZLJ
+爹	⿱父多	八 乂 夕 夕	ZXXJ
+舀	⿱爫臼	丿 丶 丷 一 一	ASQD
+爱	⿳爫冖友	丿 丶 丷 冖 丿 一 又	ASXD
+豺	⿰豸才	丿 丶 丶 丿 丿 丿 ㇁ 亅 一 丿	ASAG
+豹	⿰豸勺	丿 丶 丶 丿 丿 丿 ㇁ 勹 丶	ASSJ
 颁	⿰分页	分 页	XCJJ
-颂	⿰公页	公 页	JCJJ
-翁	⿱公羽	公 羽	JPJJ
-胰	⿰月夷	月 夷	IJJJ
-脆	⿰月危	月 危	IJJJ
-脂	⿰月旨	月 旨	IGJD
-胸	⿰月匈	月 匈	IJJJ
+颂	⿰公页	八 厶 页	ZOCJ
+翁	⿱公羽	八 厶 羽	ZOPJ
+胰	⿰月夷	月 大 弓	IXBJ
+脆	⿰月危	月 ⺈ 厂 㔾	IBTJ
+脂	⿰月旨	月 匕 日	IBCD
+胸	⿰月匈	月 勹 凵 乂	IZXJ
 胳	⿰月各	月 各	ITJJ
-脏	⿰月庄	月 庄	IJJJ
-脐	⿰月齐	月 齐	IJJJ
+脏	⿰月庄	月 广 土	IMEJ
+脐	⿰月齐	月 文 丿 丨	IYWJ
 胶	⿰月交	月 交	IXJJ
-脑	⿰月㐫	月 㐫	IJJJ
-脓	⿰月农	月 农	IJJJ
-逛	⿺辶狂	辶 狂	OJJJ
+脑	⿰月㐫	月 亠 凵 乂	IWXJ
+脓	⿰月农	月 丿 冖 卜 丿	IAAJ
+逛	⿺辶狂	辶 犭 王	OZEJ
 狸	⿰犭里	犭 里	ZLJJ
-狼	⿰犭良	犭 良	ZJJJ
-卿	⿰𠂎即	即	JJJJ
-逢	⿺辶夆	辶 夆	OJJJ
-鸵	⿰鸟它	鸟 它	TJGJ
-留	⿱⿰𱍸刀田	刀 田	BTJJ
-鸳	⿱夗鸟	夗 鸟	JTJJ
-皱	⿰刍皮	刍 皮	JMJJ
-饿	⿰饣我	饣 我	ZJJJ
-馁	⿰饣妥	饣 妥	ZJJJ
-凌	⿰冫夌	冫 夌	SJJJ
-凄	⿰冫妻	冫 妻	SJJJ
-恋	⿱𰁜心	心	IJJJ
+狼	⿰犭良	犭 丶 艮	ZSRJ
+卿	⿰𠂎即	丿 巳 一 丶 卩	ATTJ
+逢	⿺辶夆	辶 夂 丰	OOEJ
+鸵	⿰鸟它	鸟 宀 匕	TMBJ
+留	⿱⿰𱍸刀田	乀 刀 田	SBTJ
+鸳	⿱夗鸟	夕 㔾 鸟	XTTJ
+皱	⿰刍皮	⺈ コ 一 皮	BTMJ
+饿	⿰饣我	饣 丿 亅 戈 一	ZAQJ
+馁	⿰饣妥	饣 丿 丶 丷 女	ZAXJ
+凌	⿰冫夌	冫 土 八 夂	SEOJ
+凄	⿰冫妻	冫 十 コ 一 女	SEXJ
+恋	⿱𰁜心	亠 丿 丨 丨 丶 心	WAIJ
 桨	⿱⿰丬夕木	丬 夕 木	MXEJ
-浆	⿱⿰丬夕水	丬 夕 水	MXJJ
+浆	⿱⿰丬夕水	丬 夕 ㇇ 亅 丶 丿	MXAJ
 衰	⿴衣⿻口一	衣 口 一	ITQJ
 衷	⿴衣中	衣 中	ITJJ
-高	⿳亠口冋	亠 口 冋	WTFJ
-郭	⿰享阝	享 阝	JOJF
-席	⿸广𫷄	广	MJJJ
+高	⿳亠口冋	亠 口 冂 口	WTTJ
+郭	⿰享阝	亠 口 子 阝	WTOF
+席	⿸广𫷄	广 一 凵 一 巾	MQTJ
 准	⿰冫隹	冫 隹	SVJJ
-座	⿸广坐	广 坐	MJJJ
+座	⿸广坐	广 丨 人 人 一 一	MWQJ
 症	⿸疒正	疒 正	MEJJ
-病	⿸疒丙	疒 丙	MDJJ
+病	⿸疒丙	疒 一 人 冂	MQTJ
 疾	⿸疒矢	疒 矢	MXJJ
-斋	⿱文而	文 而	YJJJ
-疹	⿸疒㐱	疒 㐱	MJJJ
-疼	⿸疒冬	疒 冬	MJJJ
+斋	⿱文而	文 一 丿 冂 丨 丨	YQWJ
+疹	⿸疒㐱	疒 人 彡	MZAJ
+疼	⿸疒冬	疒 夂 ⺀	MOWJ
 疲	⿸疒皮	疒 皮	MMJJ
 脊	⿱⿻人⿰冫⿱丿丶⺝	人 冫 丿 丶 ⺝	ZSVJ
 效	⿰交攵	交 攵	XOJJ
-离	⿱㐫禸	㐫 禸	JJJJ
+离	⿱㐫禸	亠 凵 乂 厶 冂	WTTJ
 紊	⿱文糸	文 糸	YPJJ
-唐	⿸广⿱肀口	广 肀 口	MJTJ
-瓷	⿱次瓦	次 瓦	JJJJ
-资	⿱次贝	次 贝	JVJJ
+唐	⿸广⿱肀口	广 丨 コ 一 口	MWTJ
+瓷	⿱次瓦	冫 欠 一 𠄌 ㇈ 丶	SOSJ
+资	⿱次贝	冫 欠 贝	SOVJ
 凉	⿰冫京	冫 京	SMJJ
 站	⿰立占	立 占	LSJJ
-剖	⿰咅刂	咅 刂	JBJJ
-竞	⿱立兄	立 兄	LFJJ
-部	⿰咅阝	咅 阝	JOJJ
+剖	⿰咅刂	立 口 刂	LTBJ
+竞	⿱立兄	立 口 儿	LTZJ
+部	⿰咅阝	立 口 阝	LTOJ
 旁	⿳亠丷⿱冖方	亠 丷 冖 方	WQMG
-旅	⿸𭤨𧘇		JJJJ
-畜	⿱玄田	玄 田	JTJJ
-阅	⿵门兑	门 兑	TJJJ
-羞	⿸羊丑	羊 丑	XJJJ
-羔	⿱𦍌灬	灬	OJJJ
-瓶	⿰并瓦	并 瓦	JJJJ
-拳	⿱龹手	龹 手	JUJJ
+旅	⿸𭤨𧘇	方 丿 一 乀 丿	MAAJ
+畜	⿱玄田	亠 幺 田	WPTJ
+阅	⿵门兑	门 丷 口 儿	TQZJ
+羞	⿸羊丑	羊 𠃍 一 十	XJEJ
+羔	⿱𦍌灬	丷 王 灬	QEOJ
+瓶	⿰并瓦	䒑 廾 一 𠄌 ㇈ 丶	QESJ
+拳	⿱龹手	火 二 手	OQUJ
 粉	⿰米分	米 分	SXJJ
-料	⿰米斗	米 斗	SJJJ
+料	⿰米斗	米 十 ⺀	SEWJ
 益	⿳䒑八皿	䒑 八 皿	QZTJ
-兼	⿱䒑⿻〢⿱⺕八	䒑 ⺕ 八	QJZJ
-烤	⿰火考	火 考	OJJJ
-烘	⿰火共	火 共	OJJJ
+兼	⿱䒑⿻〢⿱⺕八	䒑 丨 丨 コ 一 八	QWZJ
+烤	⿰火考	火 丿 一 十 一 ㇉	OAJJ
+烘	⿰火共	火 艹 一 八	OEZJ
 烦	⿰火页	火 页	OCJJ
 烧	⿰火尧	火 尧	OXJJ
 烛	⿰火虫	火 虫	OTJJ
-烟	⿰火因	火 因	OJFJ
+烟	⿰火因	火 囗 大	OTXJ
 烙	⿰火各	火 各	OTJD
-递	⿺辶弟	辶 弟	OJJJ
-涛	⿰氵寿	氵 寿	IJJJ
-浙	⿰氵折	氵 折	IDJJ
-涝	⿰氵劳	氵 劳	IJJJ
-浦	⿰氵甫	氵 甫	IJJJ
+递	⿺辶弟	辶 丷 丨 弓 丿	OQAJ
+涛	⿰氵寿	氵 丰 寸	IEUJ
+浙	⿰氵折	氵 扌 斤	IUBJ
+涝	⿰氵劳	氵 艹 冖 力	IENJ
+浦	⿰氵甫	氵 十 ⺝ 丶	IESJ
 酒	⿰氵酉	氵 酉	ITJJ
-涉	⿰氵步	氵 步	IJJJ
+涉	⿰氵步	氵 止 丿 丨 丿	IOAJ
 消	⿰氵肖	氵 肖	IIJJ
-涡	⿰氵呙	氵 呙	IFJJ
-浩	⿰氵告	氵 告	IJJJ
-海	⿰氵每	氵 每	IJJJ
-涂	⿰氵余	氵 余	IJJJ
-浴	⿰氵谷	氵 谷	IGJD
-浮	⿰氵孚	氵 孚	IJJJ
-涣	⿰氵奂	氵 奂	IJJJ
-涤	⿰氵条	氵 条	IJJJ
-流	⿰氵㐬	氵 㐬	IJJJ
-润	⿰氵闰	氵 闰	IJJJ
-涧	⿰氵间	氵 间	IJJJ
-涕	⿰氵弟	氵 弟	IJJG
-浪	⿰氵良	氵 良	IJJJ
-浸	⿰氵𠬶	氵	IJJJ
-涨	⿰氵张	氵 张	IJJJ
-烫	⿱汤火	汤 火	JOJJ
-涩	⿰氵𰙜	氵	IJJJ
-涌	⿰氵甬	氵 甬	IJJJ
-悖	⿰忄孛	忄 孛	IJFJ
-悟	⿰忄吾	忄 吾	IJFJ
+涡	⿰氵呙	氵 口 人 冂	ITTJ
+浩	⿰氵告	氵 丨 一 丿 一 口	IWTJ
+海	⿰氵每	氵 丿 一 ⺀ 一	IAQJ
+涂	⿰氵余	氵 人 一 亅 一 八	IZZJ
+浴	⿰氵谷	氵 八 人 口	IZTD
+浮	⿰氵孚	氵 丿 丶 丷 子	IAZJ
+涣	⿰氵奂	氵 ⺈ 冂 大	IBXJ
+涤	⿰氵条	氵 夂 亅 一 八	IOZJ
+流	⿰氵㐬	氵 厶 一 丨 儿	IOZJ
+润	⿰氵闰	氵 门 王	ITEJ
+涧	⿰氵间	氵 门 日	ITCJ
+涕	⿰氵弟	氵 丷 丨 弓 丿	IQAG
+浪	⿰氵良	氵 丶 艮	ISRJ
+浸	⿰氵𠬶	氵 コ 一 冖 又	ITXJ
+涨	⿰氵张	氵 弓 卜 丿 一	IBQJ
+烫	⿱汤火	氵 𠄎 丿 丿 火	IJOJ
+涩	⿰氵𰙜	氵 𠃌 丿 丶 止	IJOJ
+涌	⿰氵甬	氵 乛 丶 ⺆ 丨 二	IJQJ
+悖	⿰忄孛	忄 十 冖 子	IEZJ
+悟	⿰忄吾	忄 一 丨 一 𠃍 口	IQTJ
 悄	⿰忄肖	忄 肖	IIFJ
-悍	⿰忄旱	忄 旱	IFFJ
-悔	⿰忄每	忄 每	IJFJ
-悯	⿰忄闵	忄 闵	IJFJ
-悦	⿰忄兑	忄 兑	IJFJ
-害	⿱𫲸口	口	TJJJ
-宽	⿱宀苋	宀 苋	MJJJ
-家	⿱宀豕	宀 豕	MDJJ
+悍	⿰忄旱	忄 日 干	ICEJ
+悔	⿰忄每	忄 丿 一 ⺀ 一	IAQJ
+悯	⿰忄闵	忄 门 文	ITYJ
+悦	⿰忄兑	忄 丷 口 儿	IQZJ
+害	⿱𫲸口	宀 丰 口	METJ
+宽	⿱宀苋	宀 艹 见	MEVJ
+家	⿱宀豕	宀 一 丿 丿 丿 ㇁ 丿 乀	MQSJ
 宵	⿱宀肖	宀 肖	MIJJ
-宴	⿱宀妟	宀 妟	MFJJ
-宾	⿱宀兵	宀 兵	MJJJ
-窍	⿱穴巧	穴 巧	MJJJ
-窄	⿱穴乍	穴 乍	MJJD
-容	⿱宀谷	宀 谷	MGJJ
-宰	⿱宀辛	宀 辛	MJJF
-案	⿱安木	安 木	JEJJ
+宴	⿱宀妟	宀 日 女	MCXJ
+宾	⿱宀兵	宀 斤 一 八	MBZJ
+窍	⿱穴巧	穴 工 一 ㇉	MEJJ
+窄	⿱穴乍	穴 丿 一 丨 二	MAQD
+容	⿱宀谷	宀 八 人 口	MZTJ
+宰	⿱宀辛	宀 立 十	MLEF
+案	⿱安木	宀 女 木	MXEJ
 请	⿰讠青	讠 青	YVJJ
-朗	⿰⿱丶⿸𢀳丶月	丶 丶 月	SIJJ
+朗	⿰⿱丶⿸𢀳丶月	丶 巳 一 丶 月	STIJ
 诸	⿰讠者	讠 者	YYJD
-诺	⿰讠若	讠 若	YJJJ
-读	⿰讠卖	讠 卖	YJJJ
+诺	⿰讠若	讠 艹 丿 一 口	YETJ
+读	⿰讠卖	讠 十 乛 大 ⺀	YEWJ
 扇	⿸户羽	户 羽	MPJJ
 诽	⿰讠非	讠 非	YVJJ
-袜	⿰衤末	衤 末	UJJJ
+袜	⿰衤末	衤 丨 二 人	UWZJ
 袖	⿰衤由	衤 由	UTJD
 袍	⿰衤包	衤 包	UMJJ
 被	⿰衤皮	衤 皮	UMJJ
 祥	⿰示羊	示 羊	YXJJ
-课	⿰讠果	讠 果	YFJJ
-冥	⿱冖昗	冖 昗	MJJJ
+课	⿰讠果	讠 丨 日 一 人	YWZJ
+冥	⿱冖昗	冖 日 亠 八	MCZJ
 谁	⿰讠隹	讠 隹	YVJJ
-调	⿰讠周	讠 周	YJJJ
-冤	⿱冖兔	冖 兔	MJJJ
+调	⿰讠周	讠 ⺆ 土 口	YTTJ
+冤	⿱冖兔	冖 ⺈ 丿 乚 口 丶	MBSJ
 谅	⿰讠京	讠 京	YMJJ
-谆	⿰讠享	讠 享	YJJJ
-谈	⿰讠炎	讠 炎	YJJJ
-谊	⿰讠宜	讠 宜	YJJJ
-剥	⿰录刂	录 刂	JBJJ
-恳	⿱艮心	艮 心	OIJJ
-展	⿸尸⿱龷𰀠	尸 龷	MJJJ
-剧	⿰居刂	居 刂	JBJJ
+谆	⿰讠享	讠 亠 口 子	YWZJ
+谈	⿰讠炎	讠 火 火	YOOJ
+谊	⿰讠宜	讠 宀 且	YMVJ
+剥	⿰录刂	𠃍 一 一 冫 亅 丶 丿 刂	JQBJ
+恳	⿱艮心	艮 心	RIJJ
+展	⿸尸⿱龷𰀠	尸 艹 一 卜 丿	MEAJ
+剧	⿰居刂	尸 古 刂	MEBJ
 屑	⿸尸肖	尸 肖	MIJJ
 弱	⿰⿹弓冫⿹弓冫	弓 冫 弓 冫	BSSJ
-陵	⿰阝夌	阝 夌	OJJJ
+陵	⿰阝夌	阝 土 八 夂	OEOJ
 祟	⿱出示	出 示	KYJJ
-陶	⿰阝匋	阝 匋	OJJJ
-陷	⿰阝臽	阝 臽	OJJD
-陪	⿰阝咅	阝 咅	OJJJ
-娱	⿰女吴	女 吴	XFJJ
-娟	⿰女肙	女 肙	XFJJ
-恕	⿱如心	如 心	JIJJ
-娥	⿰女我	女 我	XJJJ
-娘	⿰女良	女 良	XJJJ
-通	⿺辶甬	辶 甬	OJJJ
-能	⿰䏍𫧇	䏍	JJJJ
+陶	⿰阝匋	阝 勹 丿 一 十 凵	OZTJ
+陷	⿰阝臽	阝 ⺈ 一 一	OBQD
+陪	⿰阝咅	阝 立 口	OLTJ
+娱	⿰女吴	女 口 一 大	XTXJ
+娟	⿰女肙	女 口 ⺝	XTVJ
+恕	⿱如心	女 口 心	XTIJ
+娥	⿰女我	女 丿 亅 戈 一	XAQJ
+娘	⿰女良	女 丶 艮	XSRJ
+通	⿺辶甬	辶 乛 丶 ⺆ 丨 二	OJQJ
+能	⿰䏍𫧇	厶 ⺝ 匕 匕	OVBJ
 难	⿰又隹	又 隹	XVJJ
-预	⿰予页	予 页	JCJJ
-桑	⿱叒木	叒 木	JEJJ
-绢	⿰纟肙	纟 肙	PFJJ
-绣	⿰纟秀	纟 秀	PJJJ
+预	⿰予页	乛 丶 乛 亅 页	JSCJ
+桑	⿱叒木	又 又 又 木	XXEJ
+绢	⿰纟肙	纟 口 ⺝	PTVJ
+绣	⿰纟秀	纟 禾 乃	PRNJ
 验	⿰马佥	马 佥	XTJJ
-继	⿰纟⿺𠃊米	纟 米	PSJJ
-骏	⿰马夋	马 夋	XJJJ
-球	⿰王求	王 求	EJDJ
-琐	⿰王𭕆	王	EJDJ
+继	⿰纟⿺𠃊米	纟 𠃊 米	PJSJ
+骏	⿰马夋	马 厶 八 夂	XOOJ
+球	⿰王求	王 亅 一 冫 丿 丶 丶	EWSJ
+琐	⿰王𭕆	王 丶 丨 丿 贝	ESVJ
 理	⿰王里	王 里	ELJJ
-琉	⿰王㐬	王 㐬	EJJJ
-琅	⿰王良	王 良	EJDJ
-捧	⿰扌奉	扌 奉	UJJJ
+琉	⿰王㐬	王 厶 一 丨 儿	EOZJ
+琅	⿰王良	王 丶 艮	ESRJ
+捧	⿰扌奉	扌 人 三 丨 二	UZQJ
 堵	⿰土者	土 者	EYJJ
 措	⿰扌昔	扌 昔	UCDJ
-描	⿰扌苗	扌 苗	UJJD
-域	⿰土或	土 或	EJDJ
-捺	⿰扌奈	扌 奈	UJJJ
-掩	⿰扌奄	扌 奄	UJDJ
-捷	⿰扌疌	扌 疌	UJDJ
+描	⿰扌苗	扌 艹 田	UETD
+域	⿰土或	土 戈 口 一	EBQJ
+捺	⿰扌奈	扌 大 示	UXYJ
+掩	⿰扌奄	扌 大 乚 日	UXCJ
+捷	⿰扌疌	扌 人 丨 一 一 コ 一	UZQJ
 排	⿰扌非	扌 非	UVDJ
 焉	⿱正⿹⿺㇉一灬	正 ㇉ 一 灬	EJOJ
-掉	⿰扌卓	扌 卓	UJJJ
-捶	⿰扌垂	扌 垂	UJDJ
-赦	⿰赤攵	赤 攵	JOJJ
+掉	⿰扌卓	扌 丨 一 日 十	UWEJ
+捶	⿰扌垂	扌 丿 土 艹 一	UAQJ
+赦	⿰赤攵	土 丿 小 攵	EAOJ
 堆	⿰土隹	土 隹	EVDJ
 推	⿰扌隹	扌 隹	UVDJ
-埠	⿰土阜	土 阜	EJJJ
-掀	⿰扌欣	扌 欣	UJDJ
-授	⿰扌受	扌 受	UJJJ
-捻	⿰扌念	扌 念	UGDJ
-教	⿰孝攵	孝 攵	JOJJ
-掏	⿰扌匋	扌 匋	UJJF
-掐	⿰扌臽	扌 臽	UJJD
+埠	⿰土阜	土 丿 㠯 十	EAEJ
+掀	⿰扌欣	扌 斤 欠	UBOJ
+授	⿰扌受	扌 丿 丶 丷 冖 又	UAXJ
+捻	⿰扌念	扌 人 丶 𠃍 心	UZIJ
+教	⿰孝攵	丿 一 十 子 攵	AQOJ
+掏	⿰扌匋	扌 勹 丿 一 十 凵	UZTF
+掐	⿰扌臽	扌 ⺈ 一 一	UBQD
 掠	⿰扌京	扌 京	UMJJ
-掂	⿰扌店	扌 店	UJJJ
-培	⿰土咅	土 咅	EJJD
-接	⿰扌妾	扌 妾	UJJJ
-掷	⿰扌郑	扌 郑	UJDJ
-控	⿰扌空	扌 空	UJDJ
-探	⿰扌罙	扌 罙	UJJJ
-据	⿰扌居	扌 居	UJJJ
-掘	⿰扌屈	扌 屈	UJDF
-掺	⿰扌参	扌 参	UJDJ
-职	⿰耳只	耳 只	LFJJ
-基	⿱其土	其 土	JEJJ
+掂	⿰扌店	扌 广 占	UMSJ
+培	⿰土咅	土 立 口	ELTD
+接	⿰扌妾	扌 立 女	ULXJ
+掷	⿰扌郑	扌 䒑 大 阝	UQOJ
+控	⿰扌空	扌 穴 工	UMEJ
+探	⿰扌罙	扌 冖 儿 木	UMEJ
+据	⿰扌居	扌 尸 古	UMEJ
+掘	⿰扌屈	扌 尸 出	UMKF
+掺	⿰扌参	扌 厶 大 彡	UOAJ
+职	⿰耳只	耳 口 八	LTZJ
+基	⿱其土	艹 一 二 八 土	EQEJ
 聆	⿰耳令	耳 令	LZJJ
-勘	⿰甚力	甚 力	JNJJ
-聊	⿰耳卯	耳 卯	LJJJ
-娶	⿱取女	取 女	JXJJ
+勘	⿰甚力	艹 二 一 𠃊 八 力	EQNJ
+聊	⿰耳卯	耳 丿 卩	LATJ
+娶	⿱取女	耳 又 女	LXXJ
 著	⿱艹者	艹 者	EYJJ
-菱	⿱艹夌	艹 夌	EJJJ
-勒	⿰革力	革 力	JNJJ
-黄	⿳龷由八	龷 由 八	JTZJ
+菱	⿱艹夌	艹 土 八 夂	EEOJ
+勒	⿰革力	廿 中 一 力	ETNJ
+黄	⿳龷由八	艹 一 由 八	EQZJ
 菲	⿱艹非	艹 非	EVJJ
-萌	⿱艹明	艹 明	EJJD
-萝	⿱艹罗	艹 罗	EFJJ
-菌	⿱艹囷	艹 囷	EJJJ
-萎	⿱艹委	艹 委	EJJJ
-菜	⿱艹采	艹 采	EJJJ
-萄	⿱艹匋	艹 匋	EJJJ
-菊	⿱艹匊	艹 匊	EJJJ
-菩	⿱艹咅	艹 咅	EJJJ
-萍	⿱艹泙	艹 泙	EJJJ
-菠	⿱艹波	艹 波	EJJJ
-萤	⿱𫇦虫	虫	TJFJ
-营	⿱𫇦吕	吕	FJFJ
-乾	⿰𠦝乞	乞	JJJJ
-萧	⿱艹肃	艹 肃	EJDJ
-萨	⿱艹⿰阝产	艹 阝 产	EOJJ
-菇	⿱艹姑	艹 姑	EJJJ
-械	⿰木戒	木 戒	EJJJ
-彬	⿰木杉	木 杉	EJJJ
+萌	⿱艹明	艹 日 月	ECID
+萝	⿱艹罗	艹 罒 夕	EVXJ
+菌	⿱艹囷	艹 囗 禾	ETRJ
+萎	⿱艹委	艹 禾 女	ERXJ
+菜	⿱艹采	艹 丿 丶 丷 木	EAEJ
+萄	⿱艹匋	艹 勹 丿 一 十 凵	EZTJ
+菊	⿱艹匊	艹 勹 米	EZSJ
+菩	⿱艹咅	艹 立 口	ELTJ
+萍	⿱艹泙	艹 氵 一 丨 䒑	EIQJ
+菠	⿱艹波	艹 氵 皮	EIMJ
+萤	⿱𫇦虫	艹 冖 虫	EMTJ
+营	⿱𫇦吕	艹 冖 口 口	EMTJ
+乾	⿰𠦝乞	十 日 十 丿 一 乙	ECJJ
+萧	⿱艹肃	艹 丨 コ 一 丿 八 丨	EWWJ
+萨	⿱艹⿰阝产	艹 阝 亠 丷 厂	EOMJ
+菇	⿱艹姑	艹 女 古	EXEJ
+械	⿰木戒	木 戈 廾	EBEJ
+彬	⿰木杉	木 木 彡	EEAJ
 梦	⿱林夕	林 夕	EXJJ
 婪	⿱林女	林 女	EXJJ
-梗	⿰木更	木 更	EJJJ
-梧	⿰木吾	木 吾	EJJJ
+梗	⿰木更	木 一 丿 日 乀	EQSJ
+梧	⿰木吾	木 一 丨 一 𠃍 口	EQTJ
 梢	⿰木肖	木 肖	EIJJ
-梅	⿰木每	木 每	EJJJ
+梅	⿰木每	木 丿 一 ⺀ 一	EAQJ
 检	⿰木佥	木 佥	ETJJ
-梳	⿰木㐬	木 㐬	EJJJ
-梯	⿰木弟	木 弟	EJJG
-桶	⿰木甬	木 甬	EJJJ
-梭	⿰木夋	木 夋	EJJJ
-救	⿰求攵	求 攵	JOJJ
-曹	⿱⿻艹日日	艹 日 日	ECJJ
-副	⿰畐刂	畐 刂	JBJJ
-票	⿱覀示	覀 示	JYDJ
+梳	⿰木㐬	木 厶 一 丨 儿	EOZJ
+梯	⿰木弟	木 丷 丨 弓 丿	EQAG
+桶	⿰木甬	木 乛 丶 ⺆ 丨 二	EJQJ
+梭	⿰木夋	木 厶 八 夂	EOOJ
+救	⿰求攵	亅 一 冫 丿 丶 丶 攵	WQOJ
+曹	⿱⿻艹日日	艹 日 日	ECCJ
+副	⿰畐刂	一 口 田 刂	QTBJ
+票	⿱覀示	一 丨 丨 口 示	QWYJ
 酝	⿰酉云	酉 云	TSJJ
-酗	⿰酉凶	酉 凶	TJJJ
-厢	⿸厂相	厂 相	MJJD
-戚	⿵戊尗	戊 尗	JFJJ
+酗	⿰酉凶	酉 凵 乂	TTXJ
+厢	⿸厂相	厂 木 目	MEVD
+戚	⿵戊尗	㇂ 厂 丿 丶 丨 一 一 小	JMSJ
 硅	⿰石圭	石 圭	LEJJ
 硕	⿰石页	石 页	LCJJ
 奢	⿱大者	大 者	XYJJ
-盔	⿱灰皿	灰 皿	JTJJ
-爽	⿻大㸚	大 㸚	XJJJ
-聋	⿱龙耳	龙 耳	JLJJ
-袭	⿱龙衣	龙 衣	JIJJ
-盛	⿱成皿	成 皿	JTJJ
-匾	⿷匚扁	匚 扁	MJJJ
-雪	⿱雨𫜹	雨	MJJJ
-辅	⿰车甫	车 甫	NJJJ
-辆	⿰车两	车 两	NJJJ
-颅	⿰卢页	卢 页	JCJJ
-虚	⿸虍业	虍 业	JJJJ
-彪	⿺虎彡	虎 彡	JAJJ
+盔	⿱灰皿	丿 一 火 皿	AQTJ
+爽	⿻大㸚	大 乂 乂 乂 乂	XXXJ
+聋	⿱龙耳	丿 一 乚 丿 丶 耳	AQLJ
+袭	⿱龙衣	丿 一 乚 丿 丶 衣	AQIJ
+盛	⿱成皿	㇂ 厂 丿 丶 𠃌 皿	JMTJ
+匾	⿷匚扁	匚 户 冂 艹	MMEJ
+雪	⿱雨𫜹	雨 コ 一	MTQJ
+辅	⿰车甫	车 十 ⺝ 丶	NESJ
+辆	⿰车两	车 一 人 人 冂	NQTJ
+颅	⿰卢页	丨 一 尸 页	WQCJ
+虚	⿸虍业	丨 一 乚 一 丨 丨 丷 一	WQQJ
+彪	⿺虎彡	丨 一 乚 一 几 彡	WQAJ
 雀	⿱小隹	小 隹	SVJJ
-堂	⿱𫩠土	土	EJJJ
-常	⿱龸吊	龸 吊	JFJJ
-眶	⿰目匡	目 匡	VJJJ
-匙	⿺是匕	是 匕	FBFJ
-晨	⿱日辰	日 辰	CJFJ
-睁	⿰目争	目 争	VJJJ
+堂	⿱𫩠土	丶 丨 丿 冖 口 土	SWEJ
+常	⿱龸吊	丶 丨 丿 冖 口 巾	SWTJ
+眶	⿰目匡	目 匚 王	VMEJ
+匙	⿺是匕	日 一 人 丨 一 匕	CQBJ
+晨	⿱日辰	日 厂 二 卜 丿	CMAJ
+睁	⿰目争	目 ⺈ 亅 コ 一	VBQJ
 眯	⿰目米	目 米	VSJJ
-眼	⿰目艮	目 艮	VOJJ
-悬	⿱县心	县 心	FIJJ
-野	⿰里予	里 予	LJFJ
-啪	⿰口拍	口 拍	TJFJ
-啦	⿰口拉	口 拉	TJFJ
+眼	⿰目艮	目 艮	VRJJ
+悬	⿱县心	且 厶 心	VOIJ
+野	⿰里予	里 乛 丶 乛 亅	LJWJ
+啪	⿰口拍	口 扌 白	TUCJ
+啦	⿰口拉	口 扌 立	TULJ
 曼	⿳日罒又	日 罒 又	CVXJ
-晦	⿰日每	日 每	CJJJ
-晚	⿰日免	日 免	CJJJ
-啄	⿰口豖	口 豖	TJFJ
+晦	⿰日每	日 丿 一 ⺀ 一	CAQJ
+晚	⿰日免	日 ⺈ 丿 乚 口	CBTJ
+啄	⿰口豖	口 一 丿 乂 丿 ㇁ 丿 乀	TQSJ
 啡	⿰口非	口 非	TVFJ
-距	⿰𧾷巨	巨	JFJJ
-趾	⿰𧾷止	止	OFJJ
-啃	⿰口肯	口 肯	TJFJ
-跃	⿰𧾷夭	夭	XFJJ
+距	⿰𧾷巨	口 止 匚 コ	TOTJ
+趾	⿰𧾷止	口 止 止	TOOJ
+啃	⿰口肯	口 止 ⺝	TOVJ
+跃	⿰𧾷夭	口 止 夭	TOXJ
 略	⿰田各	田 各	TTFJ
-蚯	⿰虫丘	虫 丘	TJFJ
-蛀	⿰虫主	虫 主	TJFJ
-蛇	⿰虫它	虫 它	TJFJ
-唬	⿰口虎	口 虎	TJFJ
+蚯	⿰虫丘	虫 斤 一	TBQJ
+蛀	⿰虫主	虫 亠 土	TWEJ
+蛇	⿰虫它	虫 宀 匕	TMBJ
+唬	⿰口虎	口 丨 一 乚 一 几	TWMJ
 累	⿱田糸	田 糸	TPFJ
-鄂	⿰咢阝	咢 阝	FOFJ
-唱	⿰口昌	口 昌	TFFD
-患	⿱串心	串 心	FIFJ
-啰	⿰口罗	口 罗	TFFJ
-唾	⿰口垂	口 垂	TJFJ
+鄂	⿰咢阝	口 口 二 ㇉ 阝	TTOJ
+唱	⿰口昌	口 日 日	TCCD
+患	⿱串心	中 口 心	TTIJ
+啰	⿰口罗	口 罒 夕	TVXJ
+唾	⿰口垂	口 丿 土 艹 一	TAQJ
 唯	⿰口隹	口 隹	TVFJ
-啤	⿰口卑	口 卑	TJFJ
-啥	⿰口舍	口 舍	TJFJ
-啸	⿰口肃	口 肃	TJFJ
-崖	⿱山厓	山 厓	KJJJ
-崎	⿰山奇	山 奇	KJJJ
-崭	⿱山斩	山 斩	KJJJ
-逻	⿺辶罗	辶 罗	OFFJ
+啤	⿰口卑	口 丿 田 十 丨	TAWJ
+啥	⿰口舍	口 人 舌	TZYJ
+啸	⿰口肃	口 丨 コ 一 丿 八 丨	TWWJ
+崖	⿱山厓	山 厂 圭	KMEJ
+崎	⿰山奇	山 大 可	KXTJ
+崭	⿱山斩	山 车 斤	KNBJ
+逻	⿺辶罗	辶 罒 夕	OVXJ
 崔	⿱山隹	山 隹	KVJJ
 帷	⿰巾隹	巾 隹	TVJJ
-崩	⿱山朋	山 朋	KJJJ
-崇	⿱山宗	山 宗	KJJJ
-崛	⿰山屈	山 屈	KJJF
-婴	⿱𲂻女	女	XJJJ
-圈	⿴囗卷	囗 卷	TJJJ
-铐	⿰钅考	钅 考	EJJJ
-铛	⿰钅当	钅 当	EJJJ
-铝	⿰钅吕	钅 吕	EFJJ
-铜	⿰钅同	钅 同	EJJJ
-铭	⿰钅名	钅 名	EJJJ
-铲	⿰钅产	钅 产	EJJJ
-银	⿰钅艮	钅 艮	EOJJ
-矫	⿰矢乔	矢 乔	XJJJ
-甜	⿰舌甘	舌 甘	YJGD
-秸	⿰禾吉	禾 吉	RJJJ
-梨	⿱利木	利 木	JEJJ
-犁	⿱利牛	利 牛	JNDJ
-秽	⿰禾岁	禾 岁	RJJJ
-移	⿰禾多	禾 多	RJJJ
-笨	⿱𥫗本	本	JJDJ
-笼	⿱𥫗龙	龙	JJJJ
-笛	⿱𥫗由	由	TJJD
-笙	⿱𥫗生	生	RJJJ
-符	⿱𥫗付	付	JJJJ
-第	⿱𥫗𢎨		JDJG
-敏	⿰每攵	每 攵	JOJJ
-做	⿰亻故	亻 故	ZJJJ
-袋	⿱代衣	代 衣	JIJD
-悠	⿱攸心	攸 心	JIJJ
-偿	⿰亻尝	亻 尝	ZJJJ
-偶	⿰亻禺	亻 禺	ZFJJ
-偎	⿰亻畏	亻 畏	ZFJJ
-偷	⿰亻俞	亻 俞	ZJJJ
-您	⿱你心	你 心	JIJJ
+崩	⿱山朋	山 月 月	KIIJ
+崇	⿱山宗	山 宀 示	KMYJ
+崛	⿰山屈	山 尸 出	KMKF
+婴	⿱𲂻女	贝 贝 女	VVXJ
+圈	⿴囗卷	囗 火 二 㔾	TOTJ
+铐	⿰钅考	钅 丿 一 十 一 ㇉	EAJJ
+铛	⿰钅当	钅 丶 丨 丿 コ 一	ESQJ
+铝	⿰钅吕	钅 口 口	ETTJ
+铜	⿰钅同	钅 冂 一 口	ETTJ
+铭	⿰钅名	钅 夕 口	EXTJ
+铲	⿰钅产	钅 亠 丷 厂	EWMJ
+银	⿰钅艮	钅 艮	ERJJ
+矫	⿰矢乔	矢 丿 大 丿 丨	XAWJ
+甜	⿰舌甘	舌 廿 一	YEQD
+秸	⿰禾吉	禾 士 口	RETJ
+梨	⿱利木	禾 刂 木	RBEJ
+犁	⿱利牛	禾 刂 牛	RBNJ
+秽	⿰禾岁	禾 山 夕	RKXJ
+移	⿰禾多	禾 夕 夕	RXXJ
+笨	⿱𥫗本	丿 一 丶 丿 一 丶 十 人 一	AQQJ
+笼	⿱𥫗龙	丿 一 丶 丿 一 丶 丿 一 乚 丿 丶	AQSJ
+笛	⿱𥫗由	丿 一 丶 丿 一 丶 由	AQTD
+笙	⿱𥫗生	丿 一 丶 丿 一 丶 生	AQRJ
+符	⿱𥫗付	丿 一 丶 丿 一 丶 亻 寸	AQUJ
+第	⿱𥫗𢎨	丿 一 丶 丿 一 丶 丨 弓 丿	AQAG
+敏	⿰每攵	丿 一 ⺀ 一 攵	AQOJ
+做	⿰亻故	亻 古 攵	ZEOJ
+袋	⿱代衣	亻 ㇂ 一 丶 衣	ZJID
+悠	⿱攸心	亻 丨 攵 心	ZWIJ
+偿	⿰亻尝	亻 丶 丨 丿 冖 云	ZSSJ
+偶	⿰亻禺	亻 丨 日 冂 一 丶	ZWSJ
+偎	⿰亻畏	亻 田 一 卜 丿	ZTAJ
+偷	⿰亻俞	亻 人 一 月 刂	ZZBJ
+您	⿱你心	亻 ⺈ 小 心	ZBIJ
 售	⿱隹口	隹 口	VTJJ
-停	⿰亻亭	亻 亭	ZJJJ
-偏	⿰亻扁	亻 扁	ZJJJ
-躯	⿰身区	身 区	JMJJ
-兜	⿱⿲#白コ儿	白 儿	CZJJ
-假	⿰亻叚	亻 叚	ZJJJ
-衅	⿰血半	血 半	JJJJ
+停	⿰亻亭	亻 亠 口 冖 丁	ZWEJ
+偏	⿰亻扁	亻 户 冂 艹	ZMEJ
+躯	⿰身区	丿 冂 丿 二 一 区	ATMJ
+兜	⿱⿲#白コ儿	白 コ 儿	CTZJ
+假	⿰亻叚	亻 尸 二 コ 又	ZMXJ
+衅	⿰血半	丿 皿 丶 丨 丿 二	ATQJ
 徘	⿰彳非	彳 非	AVJD
-徙	⿰彳歨	彳 歨	AJJJ
-得	⿰彳㝵	彳 㝵	AFJJ
-衔	⿴行钅	行 钅	JEJJ
+徙	⿰彳歨	彳 止 人 丨 一	AOQJ
+得	⿰彳㝵	彳 日 一 寸	ACUJ
+衔	⿴行钅	彳 一 丁 钅	AQEJ
 盘	⿱舟皿	舟 皿	ITJJ
 舶	⿰舟白	舟 白	ICJD
-船	⿰舟㕣	舟 㕣	IJJD
-舵	⿰舟它	舟 它	IJJJ
-斜	⿰余斗	余 斗	JJJJ
+船	⿰舟㕣	舟 八 口	IZTD
+舵	⿰舟它	舟 宀 匕	IMBJ
+斜	⿰余斗	人 一 亅 一 八 十 ⺀	ZQWJ
 盒	⿱合皿	合 皿	TTJJ
 鸽	⿰合鸟	合 鸟	TTJJ
 敛	⿰佥攵	佥 攵	TOJJ
-悉	⿱釆心	釆 心	JIJJ
-欲	⿰谷欠	谷 欠	GOJJ
-彩	⿰采彡	采 彡	JAJJ
+悉	⿱釆心	丿 米 心	ASIJ
+欲	⿰谷欠	八 人 口 欠	ZZOJ
+彩	⿰采彡	丿 丶 丷 木 彡	ASAJ
 领	⿰令页	令 页	ZCJJ
-脚	⿰月却	月 却	IJJJ
-脖	⿰月孛	月 孛	IJJJ
-脯	⿰月甫	月 甫	IJJJ
-豚	⿰月豕	月 豕	IDJJ
+脚	⿰月却	月 土 厶 卩	IETJ
+脖	⿰月孛	月 十 冖 子	IEZJ
+脯	⿰月甫	月 十 ⺝ 丶	IESJ
+豚	⿰月豕	月 一 丿 丿 丿 ㇁ 丿 乀	IQSJ
 脸	⿰月佥	月 佥	ITJJ
-脱	⿰月兑	月 兑	IJJJ
-象	⿳⺈⿻丿口⿲𰀪㇁⿱丿乀	⺈ 丿 口 ㇁ 丿 乀	BASJ
-够	⿰句多	句 多	JJJJ
-逸	⿺辶兔	辶 兔	OJJJ
+脱	⿰月兑	月 丷 口 儿	IQZJ
+象	⿳⺈⿻丿口⿲𰀪㇁⿱丿乀	⺈ 丿 口 丿 丿 ㇁ 丿 乀	BASJ
+够	⿰句多	勹 口 夕 夕	ZTXJ
+逸	⿺辶兔	辶 ⺈ 丿 乚 口 丶	OBSJ
 猜	⿰犭青	犭 青	ZVJJ
 猪	⿰犭者	犭 者	ZYJD
 猎	⿰犭昔	犭 昔	ZCJD
-猫	⿰犭苗	犭 苗	ZJJD
-凰	⿵几皇	几 皇	MJJJ
-猖	⿰犭昌	犭 昌	ZFJD
-猛	⿰犭孟	犭 孟	ZJJJ
-祭	⿱⿰𱼀龴示	龴 示	JYJJ
-馅	⿰饣臽	饣 臽	ZJJJ
-馆	⿰饣官	饣 官	ZJJJ
-凑	⿰冫奏	冫 奏	SJJJ
-减	⿰冫咸	冫 咸	SJJJ
-毫	⿻亳一	亳 一	JQJJ
-烹	⿱亨灬	亨 灬	JOJJ
-庶	⿸𲟁灬	灬	OJJJ
+猫	⿰犭苗	犭 艹 田	ZETD
+凰	⿵几皇	几 白 王	MCEJ
+猖	⿰犭昌	犭 日 日	ZCCD
+猛	⿰犭孟	犭 子 皿	ZZTJ
+祭	⿱⿰𱼀龴示	丿 ㇇ ⺀ 乛 丶 示	AJYJ
+馅	⿰饣臽	饣 ⺈ 一 一	ZBQJ
+馆	⿰饣官	饣 宀 㠯	ZMTJ
+凑	⿰冫奏	冫 人 三 一 大	SZXJ
+减	⿰冫咸	冫 ㇂ 厂 丿 丶 一 口	SJTJ
+毫	⿻亳一	亠 口 冖 丿 乚 一 一	WTQJ
+烹	⿱亨灬	亠 口 了 灬	WTOJ
+庶	⿸𲟁灬	广 廿 灬	MEOJ
 麻	⿸广林	广 林	MEJJ
-庵	⿸广奄	广 奄	MJJJ
-痊	⿸疒全	疒 全	MJJJ
+庵	⿸广奄	广 大 乚 日	MXCJ
+痊	⿸疒全	疒 人 王	MZEJ
 痒	⿸疒羊	疒 羊	MXJJ
-痕	⿸疒艮	疒 艮	MOJJ
-廊	⿸广郎	广 郎	MJJJ
-康	⿸广隶	广 隶	MJJJ
-庸	⿸广𬎾	广	MJJJ
-鹿	⿸广⿱⿻〢コ比	广 比	MJJJ
-盗	⿱次皿	次 皿	JTJJ
-章	⿱立早	立 早	LFJF
-竟	⿱音儿	音 儿	JZJJ
-商	⿳亠丷冏	亠 丷 冏	WQJJ
-族	⿸𭤨矢	矢	XJJJ
-旋	⿰方𭻾	方	MJJD
-望	⿱⿰亡月王	亡 月 王	JIEJ
+痕	⿸疒艮	疒 艮	MRJJ
+廊	⿸广郎	广 丶 巳 一 丶 阝	MSOJ
+康	⿸广隶	广 丨 コ 一 冫 丿 丶	MWSJ
+庸	⿸广𬎾	广 丨 コ 一 月	MWIJ
+鹿	⿸广⿱⿻〢コ比	广 丨 丨 コ 匕 匕	MWBJ
+盗	⿱次皿	冫 欠 皿	SOTJ
+章	⿱立早	立 日 十	LCEF
+竟	⿱音儿	立 日 儿	LCZJ
+商	⿳亠丷冏	亠 丷 冂 八 口	WQTJ
+族	⿸𭤨矢	方 丿 一 矢	MAXJ
+旋	⿰方𭻾	方 丿 一 乛 人 丨 一	MAQD
+望	⿱⿰亡月王	亠 𠃊 月 王	WJEJ
 率	⿳亠⿲冫幺⿱丿丶十	亠 冫 幺 丿 丶 十	WSEF
-阎	⿵门臽	门 臽	TJJJ
-阐	⿵门单	门 单	TJJJ
+阎	⿵门臽	门 ⺈ 一 一	TBQJ
+阐	⿵门单	门 丷 丨 日 一	TQQJ
 着	⿸羊目	羊 目	XVJD
 羚	⿰羊令	羊 令	XZJJ
-盖	⿱𦍌皿	皿	TJJJ
-眷	⿱龹目	龹 目	JVJD
+盖	⿱𦍌皿	丷 王 皿	QETJ
+眷	⿱龹目	火 二 目	OQVD
 粘	⿰米占	米 占	SSJJ
 粗	⿰米且	米 且	SVJJ
 粒	⿰米立	米 立	SLJJ
-断	⿰⿺𠃊米斤	米 斤	SBJJ
-剪	⿱前刀	前 刀	JBJJ
-兽	⿱𬎿𠮛		JJFJ
-焊	⿰火旱	火 旱	OFJJ
-焕	⿰火奂	火 奂	OJFJ
+断	⿰⿺𠃊米斤	𠃊 米 斤	JSBJ
+剪	⿱前刀	䒑 月 刂 刀	QIBJ
+兽	⿱𬎿𠮛	丷 田 一 口	QTTJ
+焊	⿰火旱	火 日 干	OCEJ
+焕	⿰火奂	火 ⺈ 冂 大	OBXJ
 清	⿰氵青	氵 青	IVJJ
-添	⿰氵忝	氵 忝	IJJJ
-鸿	⿰江鸟	江 鸟	JTJJ
+添	⿰氵忝	氵 一 大 忄 丶	IQSJ
+鸿	⿰江鸟	氵 工 鸟	IETJ
 淋	⿰氵林	氵 林	IEJJ
-涯	⿰氵厓	氵 厓	IJJJ
-淹	⿰氵奄	氵 奄	IJJJ
-渠	⿱洰木	洰 木	JEJD
-渐	⿰氵斩	氵 斩	IJJJ
-淑	⿰氵叔	氵 叔	IJJJ
-淌	⿰氵尚	氵 尚	IJJJ
-混	⿰氵昆	氵 昆	IFJJ
+涯	⿰氵厓	氵 厂 圭	IMEJ
+淹	⿰氵奄	氵 大 乚 日	IXCJ
+渠	⿱洰木	氵 匚 コ 木	IMED
+渐	⿰氵斩	氵 车 斤	INBJ
+淑	⿰氵叔	氵 丨 一 一 小 又	IWXJ
+淌	⿰氵尚	氵 丶 丨 丿 冂 口	ISTJ
+混	⿰氵昆	氵 日 匕 匕	ICBJ
 淮	⿰氵隹	氵 隹	IVJJ
-淆	⿰氵肴	氵 肴	IJJJ
-渊	⿰氵𫂱	氵	IJJJ
-淫	⿰氵㸒	氵 㸒	IJJJ
+淆	⿰氵肴	氵 乂 丿 一 ⺝	IXVJ
+渊	⿰氵𫂱	氵 丿 米 丨	IAWJ
+淫	⿰氵㸒	氵 丿 丶 丷 丿 士	IAEJ
 渔	⿰氵鱼	氵 鱼	IPJJ
-淘	⿰氵匋	氵 匋	IJJF
-淳	⿰氵享	氵 享	IJJJ
-液	⿰氵夜	氵 夜	IJJJ
-淤	⿰氵於	氵 於	IJJJ
-淡	⿰氵炎	氵 炎	IJJJ
-淀	⿰氵定	氵 定	IJJJ
-深	⿰氵罙	氵 罙	IJJJ
-涮	⿰氵刷	氵 刷	IJJJ
-涵	⿰氵函	氵 函	IJJJ
-婆	⿱波女	波 女	JXJJ
-梁	⿱𱥻木	木	EJJJ
-渗	⿰氵参	氵 参	IJJJ
+淘	⿰氵匋	氵 勹 丿 一 十 凵	IZTF
+淳	⿰氵享	氵 亠 口 子	IWZJ
+液	⿰氵夜	氵 亠 亻 夂 丶	IWSJ
+淤	⿰氵於	氵 方 人 ⺀	IMWJ
+淡	⿰氵炎	氵 火 火	IOOJ
+淀	⿰氵定	氵 宀 一 人 丨 一	IMQJ
+深	⿰氵罙	氵 冖 儿 木	IMEJ
+涮	⿰氵刷	氵 尸 巾 刂	IMBJ
+涵	⿰氵函	氵 了 凵 冫 丿 丶	ITSJ
+婆	⿱波女	氵 皮 女	IMXJ
+梁	⿱𱥻木	氵 𠃌 丿 丶 丶 木	IJEJ
+渗	⿰氵参	氵 厶 大 彡	IOAJ
 情	⿰忄青	忄 青	IVFJ
 惜	⿰忄昔	忄 昔	ICFJ
-惭	⿰忄斩	忄 斩	IJFJ
-悼	⿰忄卓	忄 卓	IJFJ
-惧	⿰忄具	忄 具	IJFJ
-惕	⿰忄易	忄 易	IFFJ
+惭	⿰忄斩	忄 车 斤	INBJ
+悼	⿰忄卓	忄 丨 一 日 十	IWEJ
+惧	⿰忄具	忄 冂 三 一 八	ITZJ
+惕	⿰忄易	忄 日 勹 丿 丿	ICAJ
 惟	⿰忄隹	忄 隹	IVFJ
 惊	⿰忄京	忄 京	IMFJ
-惦	⿰忄店	忄 店	IJFJ
-悴	⿰忄卒	忄 卒	IJFJ
-惋	⿰忄宛	忄 宛	IJFJ
-惨	⿰忄参	忄 参	IJJJ
-惯	⿰忄贯	忄 贯	IJJJ
-寇	⿱丶冦	丶 冦	SJJJ
-寅	⿱𫳂八	八	ZJJJ
-寄	⿱宀奇	宀 奇	MJJJ
-寂	⿱宀叔	宀 叔	MJJJ
-宿	⿱宀佰	宀 佰	MJJD
-窒	⿱穴至	穴 至	MJJJ
-窑	⿱穴缶	穴 缶	MJJJ
-密	⿱宓山	宓 山	JKJF
-谋	⿰讠某	讠 某	YJJJ
-谍	⿰讠枼	讠 枼	YJJJ
-谎	⿰讠荒	讠 荒	YJJJ
-谐	⿰讠皆	讠 皆	YJJJ
-袱	⿰衤伏	衤 伏	UJJJ
-祷	⿰示寿	示 寿	YJJJ
-祸	⿰示呙	示 呙	YFJJ
-谓	⿰讠胃	讠 胃	YFJD
-谚	⿰讠彦	讠 彦	YJJJ
-谜	⿰讠迷	讠 迷	YJJJ
-逮	⿺辶隶	辶 隶	OJJJ
-敢	⿰⿱𠃍耳攵	耳 攵	LOJJ
-尉	⿰𫵖寸	寸	UJJJ
+惦	⿰忄店	忄 广 占	IMSJ
+悴	⿰忄卒	忄 亠 人 人 十	IWEJ
+惋	⿰忄宛	忄 宀 夕 㔾	IMTJ
+惨	⿰忄参	忄 厶 大 彡	IOAJ
+惯	⿰忄贯	忄 囗 丨 一 贝	ITVJ
+寇	⿱丶冦	丶 冖 二 儿 丨 一 又	SMXJ
+寅	⿱𫳂八	宀 一 由 八	MQZJ
+寄	⿱宀奇	宀 大 可	MXTJ
+寂	⿱宀叔	宀 丨 一 一 小 又	MWXJ
+宿	⿱宀佰	宀 亻 一 丿 日	MZCD
+窒	⿱穴至	穴 一 厶 土	MQEJ
+窑	⿱穴缶	穴 丿 一 十 凵	MATJ
+密	⿱宓山	宀 丶 丶 乚 丿 丶 山	MSKF
+谋	⿰讠某	讠 廿 一 木	YEEJ
+谍	⿰讠枼	讠 𠃊 凵 一 木	YJEJ
+谎	⿰讠荒	讠 艹 亠 𠃊 丨 儿	YEZJ
+谐	⿰讠皆	讠 匕 匕 白	YBCJ
+袱	⿰衤伏	衤 亻 大 丶	UZSJ
+祷	⿰示寿	示 丰 寸	YEUJ
+祸	⿰示呙	示 口 人 冂	YTTJ
+谓	⿰讠胃	讠 田 ⺝	YTVD
+谚	⿰讠彦	讠 亠 丷 厂 彡	YWAJ
+谜	⿰讠迷	讠 辶 米	YOSJ
+逮	⿺辶隶	辶 丨 コ 一 冫 丿 丶	OWSJ
+敢	⿰⿱𠃍耳攵	𠃍 耳 攵	JLOJ
+尉	⿰𫵖寸	尸 示 寸	MYUJ
 屠	⿸尸者	尸 者	MYJJ
-弹	⿰弓单	弓 单	BJJJ
-隋	⿰阝𲺋	阝	OJJJ
-堕	⿱陏土	陏 土	JEJJ
-随	⿰阝迶	阝 迶	OJJJ
-蛋	⿱疋虫	疋 虫	JTJJ
-隅	⿰阝禺	阝 禺	OFJJ
-隆	⿰阝㚅	阝 㚅	OJJJ
-隐	⿰阝急	阝 急	OJJJ
-婚	⿰女昏	女 昏	XJJD
-婶	⿰女审	女 审	XJJF
-婉	⿰女宛	女 宛	XJJJ
+弹	⿰弓单	弓 丷 丨 日 一	BQQJ
+隋	⿰阝𲺋	阝 丿 一 工 ⺝	OAVJ
+堕	⿱陏土	阝 丿 一 ⺝ 土	OAEJ
+随	⿰阝迶	阝 辶 丿 一 ⺝	OOVJ
+蛋	⿱疋虫	乛 人 丨 一 虫	JZTJ
+隅	⿰阝禺	阝 丨 日 冂 一 丶	OWSJ
+隆	⿰阝㚅	阝 夂 一 生	OORJ
+隐	⿰阝急	阝 ⺈ コ 一 心	OBIJ
+婚	⿰女昏	女 ㇂ 一 日	XJCD
+婶	⿰女审	女 宀 丨 日	XMCF
+婉	⿰女宛	女 宀 夕 㔾	XMTJ
 颇	⿰皮页	皮 页	MCJJ
-颈	⿰𢀖页	页	CJJJ
-绩	⿰纟责	纟 责	PJJJ
+颈	⿰𢀖页	㇇ 丶 工 页	JSCJ
+绩	⿰纟责	纟 丨 二 一 贝	PWVJ
 绪	⿰纟者	纟 者	PYJJ
-续	⿰纟卖	纟 卖	PJJJ
-骑	⿰马奇	马 奇	XJJJ
-绰	⿰纟卓	纟 卓	PJJJ
-绳	⿰纟黾	纟 黾	PFJJ
+续	⿰纟卖	纟 十 乛 大 ⺀	PEWJ
+骑	⿰马奇	马 大 可	XXTJ
+绰	⿰纟卓	纟 丨 一 日 十	PWEJ
+绳	⿰纟黾	纟 口 乚 日	PTCJ
 维	⿰纟隹	纟 隹	PVJJ
-绵	⿰纟帛	纟 帛	PJJJ
-绷	⿰纟朋	纟 朋	PJJJ
-绸	⿰纟周	纟 周	PJJJ
-综	⿰纟宗	纟 宗	PJJJ
-绽	⿰纟定	纟 定	PJJD
-绿	⿰纟录	纟 录	PJJJ
-缀	⿰纟叕	纟 叕	PJJJ
-巢	⿱巛果	巛 果	JFJJ
-琴	⿱玨今	玨 今	DJJJ
+绵	⿰纟帛	纟 白 巾	PCTJ
+绷	⿰纟朋	纟 月 月	PIIJ
+绸	⿰纟周	纟 ⺆ 土 口	PTTJ
+综	⿰纟宗	纟 宀 示	PMYJ
+绽	⿰纟定	纟 宀 一 人 丨 一	PMQD
+绿	⿰纟录	纟 𠃍 一 一 冫 亅 丶 丿	PJAJ
+缀	⿰纟叕	纟 又 又 又 又	PXXJ
+巢	⿱巛果	𡿨 𡿨 𡿨 丨 日 一 人	JJZJ
+琴	⿱玨今	王 王 人 丶 𠃍	EEJJ
 琳	⿰王林	王 林	EEJJ
-琢	⿰王豖	王 豖	EJJJ
+琢	⿰王豖	王 一 丿 乂 丿 ㇁ 丿 乀	EQSJ
 琼	⿰王京	王 京	EMJJ
-斑	⿰玟王	玟 王	JEDJ
-替	⿱㚘日	㚘 日	JCJJ
-揍	⿰扌奏	扌 奏	UJJJ
-款	⿰𰧭欠	欠	OJJJ
-堪	⿰土甚	土 甚	EJDJ
-塔	⿰土荅	土 荅	EJDJ
-搭	⿰扌荅	扌 荅	UJJD
-堰	⿰土匽	土 匽	EJDJ
-揩	⿰扌皆	扌 皆	UJDD
-越	⿺走戉	走 戉	ODDJ
-趁	⿺走㐱	走 㐱	OJJJ
-趋	⿺走刍	走 刍	OJDJ
-超	⿺走召	走 召	OJJJ
-揽	⿰扌览	扌 览	UFDJ
-堤	⿰土是	土 是	EFJJ
-提	⿰扌是	扌 是	UFDJ
-博	⿰十尃	十 尃	EJJJ
+斑	⿰玟王	王 文 王	EYEJ
+替	⿱㚘日	夫 夫 日	XXCJ
+揍	⿰扌奏	扌 人 三 一 大	UZXJ
+款	⿰𰧭欠	士 示 欠	EYOJ
+堪	⿰土甚	土 艹 二 一 𠃊 八	EEZJ
+塔	⿰土荅	土 艹 合	EETJ
+搭	⿰扌荅	扌 艹 合	UETD
+堰	⿰土匽	土 匚 日 女	EMXJ
+揩	⿰扌皆	扌 匕 匕 白	UBCD
+越	⿺走戉	走 ㇂ 匚 丿 丶	OJSJ
+趁	⿺走㐱	走 人 彡	OZAJ
+趋	⿺走刍	走 ⺈ コ 一	OBQJ
+超	⿺走召	走 刀 口	OBTJ
+揽	⿰扌览	扌 丨 丨 丿 一 丶 见	UWVJ
+堤	⿰土是	土 日 一 人 丨 一	ECQJ
+提	⿰扌是	扌 日 一 人 丨 一	UCQJ
+博	⿰十尃	十 十 ⺝ 丶 寸	EEUJ
 揭	⿰扌曷	扌 曷	UCJJ
-喜	⿱壴口	壴 口	JTJJ
-彭	⿰壴彡	壴 彡	JAJJ
-揣	⿰扌耑	扌 耑	UJDJ
-插	⿰扌臿	扌 臿	UJDD
-揪	⿰扌秋	扌 秋	UJJJ
-搜	⿰扌叟	扌 叟	UJJJ
+喜	⿱壴口	士 口 䒑 口	ETTJ
+彭	⿰壴彡	士 口 䒑 彡	ETAJ
+揣	⿰扌耑	扌 山 一 丿 冂 丨 丨	UKWJ
+插	⿰扌臿	扌 丿 十 一 一	UAQD
+揪	⿰扌秋	扌 禾 火	UROJ
+搜	⿰扌叟	扌 丨 一 一 又	UWXJ
 煮	⿱者灬	者 灬	YODJ
-援	⿰扌爰	扌 爰	UJDJ
-搀	⿰扌𫥎	扌	UDJJ
-裁	⿹𢦏衣	衣	IJJJ
-搁	⿰扌阁	扌 阁	UJJJ
-搓	⿰扌差	扌 差	UJJJ
-搂	⿰扌娄	扌 娄	UJJJ
-搅	⿰扌觉	扌 觉	UJDJ
-壹	⿱𡉅豆	豆	JJJJ
-握	⿰扌屋	扌 屋	UJDJ
-搔	⿰扌蚤	扌 蚤	UJJJ
-揉	⿰扌柔	扌 柔	UJJJ
-斯	⿰其斤	其 斤	JBJJ
-期	⿰其月	其 月	JIJJ
-欺	⿰其欠	其 欠	JOJJ
-联	⿰耳关	耳 关	LJJJ
-葫	⿱艹胡	艹 胡	EJJJ
-散	⿰⿱龷⺝攵	龷 ⺝ 攵	JVOJ
-惹	⿱若心	若 心	JIJJ
-葬	⿱艹𢍈	艹	EJFJ
+援	⿰扌爰	扌 丿 丶 丷 一 丿 一 又	UAXJ
+搀	⿰扌𫥎	扌 ⺈ 丿 乚 口 ⺀	UBWJ
+裁	⿹𢦏衣	戈 十 衣	BEIJ
+搁	⿰扌阁	扌 门 各	UTTJ
+搓	⿰扌差	扌 羊 工	UXEJ
+搂	⿰扌娄	扌 米 女	USXJ
+搅	⿰扌觉	扌 丶 丷 冖 见	USVJ
+壹	⿱𡉅豆	土 冂 一 口 䒑	ETQJ
+握	⿰扌屋	扌 尸 一 厶 土	UMEJ
+搔	⿰扌蚤	扌 又 丶 虫	UXTJ
+揉	⿰扌柔	扌 乛 丶 乛 亅 丿 木	UJEJ
+斯	⿰其斤	艹 一 二 八 斤	EQBJ
+期	⿰其月	艹 一 二 八 月	EQIJ
+欺	⿰其欠	艹 一 二 八 欠	EQOJ
+联	⿰耳关	耳 䒑 大	LQXJ
+葫	⿱艹胡	艹 古 月	EEIJ
+散	⿰⿱龷⺝攵	艹 一 ⺝ 攵	EQOJ
+惹	⿱若心	艹 丿 一 口 心	EAIJ
+葬	⿱艹𢍈	艹 歹 匕 廾	EXEJ
 募	⿱莫力	莫 力	ENJJ
 葛	⿱艹曷	艹 曷	ECJJ
-董	⿱艹重	艹 重	EJJJ
-葡	⿱艹匍	艹 匍	EJJJ
-敬	⿰苟攵	苟 攵	JOJJ
-葱	⿱艹怱	艹 怱	EJJJ
-蒋	⿱艹将	艹 将	EJJJ
-蒂	⿱艹帝	艹 帝	EJJJ
-落	⿱艹洛	艹 洛	EJJJ
-韩	⿰𠦝韦	韦	JJJJ
-朝	⿰𠦝月	月	IJJJ
-辜	⿱古辛	古 辛	EJJJ
-葵	⿱艹癸	艹 癸	EJJJ
-棒	⿰木奉	木 奉	EJJJ
-棱	⿰木夌	木 夌	EJDJ
-棋	⿰木其	木 其	EJDJ
-椰	⿰木耶	木 耶	EJJJ
-植	⿰木直	木 直	EJJJ
+董	⿱艹重	艹 丿 土 日 一	EAQJ
+葡	⿱艹匍	艹 勹 十 ⺝ 丶	EZSJ
+敬	⿰苟攵	艹 勹 口 攵	EZOJ
+葱	⿱艹怱	艹 勹 丿 丿 丶 心	EZIJ
+蒋	⿱艹将	艹 丬 夕 寸	EMUJ
+蒂	⿱艹帝	艹 丶 一 丷 冖 巾	ESTJ
+落	⿱艹洛	艹 氵 各	EITJ
+韩	⿰𠦝韦	十 日 十 丨 二 𠃌	ECJJ
+朝	⿰𠦝月	十 日 十 月	ECIJ
+辜	⿱古辛	古 立 十	ELEJ
+葵	⿱艹癸	艹 ㇇ 丶 乀 丿 丿 一 大	EJXJ
+棒	⿰木奉	木 人 三 丨 二	EZQJ
+棱	⿰木夌	木 土 八 夂	EEOJ
+棋	⿰木其	木 艹 一 二 八	EEZJ
+椰	⿰木耶	木 耳 阝	ELOJ
+植	⿰木直	木 十 冂 一 三	EEQJ
 森	⿱木林	木 林	EEJJ
 焚	⿱林火	林 火	EOJJ
-椅	⿰木奇	木 奇	EJJJ
-椒	⿰木叔	木 叔	EJJJ
-棵	⿰木果	木 果	EFDJ
-棍	⿰木昆	木 昆	EFJJ
+椅	⿰木奇	木 大 可	EXTJ
+椒	⿰木叔	木 丨 一 一 小 又	EWXJ
+棵	⿰木果	木 丨 日 一 人	EWZJ
+棍	⿰木昆	木 日 匕 匕	ECBJ
 椎	⿰木隹	木 隹	EVJJ
-棉	⿰木帛	木 帛	EJJJ
-棚	⿰木朋	木 朋	EJDJ
-棕	⿰木宗	木 宗	EJJJ
-棺	⿰木官	木 官	EJDJ
-榔	⿰木郎	木 郎	EJJJ
-椭	⿰木陏	木 陏	EJDJ
-惠	⿱叀心	叀 心	JIJJ
-惑	⿱或心	或 心	JIJJ
-逼	⿺辶畐	辶 畐	OJJJ
-粟	⿱覀米	覀 米	JSJJ
-棘	⿰朿朿	朿 朿	JJFJ
-酣	⿰酉甘	酉 甘	TJJJ
+棉	⿰木帛	木 白 巾	ECTJ
+棚	⿰木朋	木 月 月	EIIJ
+棕	⿰木宗	木 宀 示	EMYJ
+棺	⿰木官	木 宀 㠯	EMTJ
+榔	⿰木郎	木 丶 巳 一 丶 阝	ESOJ
+椭	⿰木陏	木 阝 丿 一 ⺝	EOVJ
+惠	⿱叀心	十 日 厶 心	ECIJ
+惑	⿱或心	戈 口 一 心	BTIJ
+逼	⿺辶畐	辶 一 口 田	OQTJ
+粟	⿱覀米	一 丨 丨 口 米	QWSJ
+棘	⿰朿朿	十 贝 十 贝	EVVJ
+酣	⿰酉甘	酉 廿 一	TEQJ
 酥	⿰酉禾	酉 禾	TRJJ
-厨	⿸厂𭔰	厂	MJJJ
-厦	⿸厂夏	厂 夏	MJJD
-硬	⿰石更	石 更	LJJJ
+厨	⿸厂𭔰	厂 一 口 䒑 寸	MQUJ
+厦	⿸厂夏	厂 一 丿 目 夂	MQOD
+硬	⿰石更	石 一 丿 日 乀	LQSJ
 硝	⿰石肖	石 肖	LIJJ
-确	⿰石角	石 角	LJJJ
-硫	⿰石㐬	石 㐬	LJJJ
-雁	⿸厂倠	厂 倠	MJJJ
-殖	⿰歹直	歹 直	XJJJ
-裂	⿱列衣	列 衣	JIJJ
-雄	⿰厷隹	厷 隹	JVJJ
-颊	⿰夹页	夹 页	JCJJ
-雳	⿱雨历	雨 历	MJJJ
-暂	⿱斩日	斩 日	JCJJ
-雅	⿰牙隹	牙 隹	JVJJ
+确	⿰石角	石 ⺈ ⺆ 丨 二	LBQJ
+硫	⿰石㐬	石 厶 一 丨 儿	LOZJ
+雁	⿸厂倠	厂 亻 隹	MZVJ
+殖	⿰歹直	歹 十 冂 一 三	XEQJ
+裂	⿱列衣	歹 刂 衣	XBIJ
+雄	⿰厷隹	丿 一 厶 隹	AQVJ
+颊	⿰夹页	大 䒑 页	XQCJ
+雳	⿱雨历	雨 厂 力	MMNJ
+暂	⿱斩日	车 斤 日	NBCJ
+雅	⿰牙隹	一 𠄌 丨 丿 隹	QJVJ
 翘	⿺尧羽	尧 羽	XPJH
 辈	⿱非车	非 车	VNFJ
 悲	⿱非心	非 心	VIFJ
-紫	⿱此糸	此 糸	JPFJ
-凿	⿱业⿶凵𢆉	业 凵	JJJJ
-辉	⿰光军	光 军	JJJJ
-敞	⿰尚攵	尚 攵	JOJJ
-棠	⿱龸呆	龸 呆	JFJJ
-赏	⿱龸员	龸 员	JFJJ
-掌	⿱龸𠰅	龸	JJJJ
+紫	⿱此糸	止 匕 糸	OBPJ
+凿	⿱业⿶凵𢆉	丨 丨 丷 一 凵 丷 干	WWEJ
+辉	⿰光军	丶 丨 丿 一 儿 冖 车	SWNJ
+敞	⿰尚攵	丶 丨 丿 冂 口 攵	SWOJ
+棠	⿱龸呆	丶 丨 丿 冖 口 木	SWEJ
+赏	⿱龸员	丶 丨 丿 冖 口 贝	SWVJ
+掌	⿱龸𠰅	丶 丨 丿 冖 口 手	SWUJ
 晴	⿰日青	日 青	CVJJ
-睐	⿰目来	目 来	VJJJ
+睐	⿰目来	目 十 䒑 人	VEZJ
 暑	⿱日者	日 者	CYFJ
-最	⿱日取	日 取	CJFJ
-晰	⿰日析	日 析	CJJJ
-量	⿱旦里	旦 里	FLFJ
-鼎	⿶⿰⿹𠃑丆⿸#𠃍目	丆 目	JVFJ
-喷	⿰口贲	口 贲	TJFJ
-喳	⿰口查	口 查	TJFJ
-晶	⿱日昍	日 昍	CJFJ
-喇	⿰口剌	口 剌	TJFJ
-遇	⿺辶禺	辶 禺	OFFJ
-喊	⿰口咸	口 咸	TJFJ
+最	⿱日取	日 耳 又	CLXJ
+晰	⿰日析	日 木 斤	CEBJ
+量	⿱旦里	日 一 里	CQLJ
+鼎	⿶⿰⿹𠃑丆⿸#𠃍目	𠃑 一 丿 𠃍 目	JQVJ
+喷	⿰口贲	口 十 廾 贝	TEVJ
+喳	⿰口查	口 木 日 一	TEQJ
+晶	⿱日昍	日 日 日	CCCJ
+喇	⿰口剌	口 十 口 人 刂	TEBJ
+遇	⿺辶禺	辶 丨 日 冂 一 丶	OWSJ
+喊	⿰口咸	口 ㇂ 厂 丿 丶 一 口	TJTJ
 遏	⿺辶曷	辶 曷	OCFJ
 晾	⿰日京	日 京	CMJJ
 景	⿱日京	日 京	CMFJ
-畴	⿰田寿	田 寿	TJFJ
-践	⿰𧾷戋	戋	JFJJ
-跋	⿰𧾷犮	犮	JFJJ
-跌	⿰𧾷失	失	JFJJ
-跑	⿰𧾷包	包	MFJJ
-跛	⿰𧾷皮	皮	MFJJ
-遗	⿺辶贵	辶 贵	OFFJ
+畴	⿰田寿	田 丰 寸	TEUJ
+践	⿰𧾷戋	口 止 ㇂ 一 一 丿 丶	TOSJ
+跋	⿰𧾷犮	口 止 丿 一 又 丶	TOSJ
+跌	⿰𧾷失	口 止 人 丿 一 一	TOQJ
+跑	⿰𧾷包	口 止 包	TOMJ
+跛	⿰𧾷皮	口 止 皮	TOMJ
+遗	⿺辶贵	辶 中 一 贝	OTVJ
 蛙	⿰虫圭	虫 圭	TEFJ
-蛛	⿰虫朱	虫 朱	TJFJ
-蜓	⿰虫廷	虫 廷	TJFJ
-蜒	⿰虫延	虫 延	TDFJ
+蛛	⿰虫朱	虫 牛 人	TNZJ
+蜓	⿰虫廷	虫 ㇋ 乀 丿 土	TJEJ
+蜒	⿰虫延	虫 ㇋ 乀 丿 止	TJOJ
 蛤	⿰虫合	虫 合	TTFD
 喝	⿰口曷	口 曷	TCFJ
-鹃	⿰肙鸟	肙 鸟	FTFJ
-喂	⿰口畏	口 畏	TFFJ
-喘	⿰口耑	口 耑	TJFJ
-喉	⿰口侯	口 侯	TJFJ
-喻	⿰口俞	口 俞	TJFJ
-啼	⿰口帝	口 帝	TJFJ
-喧	⿰口宣	口 宣	TJFJ
-嵌	⿱山𣢟	山	KJJJ
-幅	⿰巾畐	巾 畐	TJJD
-帽	⿰巾冒	巾 冒	TFFD
-赋	⿰贝武	贝 武	VJJJ
+鹃	⿰肙鸟	口 ⺝ 鸟	TVTJ
+喂	⿰口畏	口 田 一 卜 丿	TTAJ
+喘	⿰口耑	口 山 一 丿 冂 丨 丨	TKWJ
+喉	⿰口侯	口 亻 𠃍 一 矢	TZXJ
+喻	⿰口俞	口 人 一 月 刂	TZBJ
+啼	⿰口帝	口 丶 一 丷 冖 巾	TSTJ
+喧	⿰口宣	口 宀 一 日 一	TMQJ
+嵌	⿱山𣢟	山 廿 一 欠	KEOJ
+幅	⿰巾畐	巾 一 口 田	TQTD
+帽	⿰巾冒	巾 冂 二 目	TTVD
+赋	⿰贝武	贝 ㇂ 一 丶 一 止	VJOJ
 赌	⿰贝者	贝 者	VYJD
-赎	⿰贝卖	贝 卖	VJJJ
-赐	⿰贝易	贝 易	VFJG
-赔	⿰贝咅	贝 咅	VJJJ
-黑	⿱⿻丄⿱⿴囗丷一灬	丄 囗 丷 一 灬	JTOJ
-铸	⿰钅寿	钅 寿	EJJJ
-铺	⿰钅甫	钅 甫	EJJJ
-链	⿰钅连	钅 连	EJJJ
+赎	⿰贝卖	贝 十 乛 大 ⺀	VEWJ
+赐	⿰贝易	贝 日 勹 丿 丿	VCAG
+赔	⿰贝咅	贝 立 口	VLTJ
+黑	⿱⿻丄⿱⿴囗丷一灬	丨 一 囗 丷 一 灬	WQOJ
+铸	⿰钅寿	钅 丰 寸	EEUJ
+铺	⿰钅甫	钅 十 ⺝ 丶	EESJ
+链	⿰钅连	钅 辶 车	EONJ
 销	⿰钅肖	钅 肖	EIJJ
-锁	⿰钅𭕆	钅	EJDJ
-锄	⿰钅助	钅 助	EJJJ
-锅	⿰钅呙	钅 呙	EFJJ
-锈	⿰钅秀	钅 秀	EJJJ
-锋	⿰钅夆	钅 夆	EJJJ
-锌	⿰钅辛	钅 辛	EJJJ
-锐	⿰钅兑	钅 兑	EJJJ
-甥	⿰生男	生 男	RFJJ
+锁	⿰钅𭕆	钅 丶 丨 丿 贝	ESVJ
+锄	⿰钅助	钅 且 力	EVNJ
+锅	⿰钅呙	钅 口 人 冂	ETTJ
+锈	⿰钅秀	钅 禾 乃	ERNJ
+锋	⿰钅夆	钅 夂 丰	EOEJ
+锌	⿰钅辛	钅 立 十	ELEJ
+锐	⿰钅兑	钅 丷 口 儿	EQZJ
+甥	⿰生男	生 田 力	RTNJ
 掰	⿲龵分手	龵 分 手	UXUJ
-短	⿰矢豆	矢 豆	XJJJ
-智	⿱知日	知 日	JCJD
-氮	⿹气炎	气 炎	JJJJ
-毯	⿺毛炎	毛 炎	JJJJ
-氯	⿹气录	气 录	JJJJ
-鹅	⿰我鸟	我 鸟	JTDJ
-剩	⿰乘刂	乘 刂	JBJJ
+短	⿰矢豆	矢 一 口 䒑	XQQJ
+智	⿱知日	矢 口 日	XTCD
+氮	⿹气炎	丿 一 一 ㇈ 火 火	AQOJ
+毯	⿺毛炎	丿 乚 一 一 火 火	AJOJ
+氯	⿹气录	丿 一 一 ㇈ 𠃍 一 一 冫 亅 丶 丿	AQAJ
+鹅	⿰我鸟	丿 亅 戈 一 鸟	AWTJ
+剩	⿰乘刂	丿 十 二 丨 匕 人 刂	AEBJ
 稍	⿰禾肖	禾 肖	RIJJ
-程	⿰禾呈	禾 呈	RFJJ
-稀	⿰禾希	禾 希	RJJJ
-税	⿰禾兑	禾 兑	RJJJ
-筐	⿱𥫗匡	匡	JJJJ
-等	⿱𥫗寺	寺	JJJJ
-筑	⿱𥫗巩	巩	JJDJ
-策	⿱𥫗朿	朿	JJDJ
-筛	⿱𥫗师	师	JJDJ
-筒	⿱𥫗同	同	JJJJ
-筏	⿱𥫗伐	伐	JJJJ
-答	⿱𥫗合	合	TJJJ
-筋	⿱𥫗肋	肋	JJJJ
-筝	⿱𥫗争	争	JJDJ
-傲	⿰亻敖	亻 敖	ZDJJ
-傅	⿰亻尃	亻 尃	ZJJJ
-牌	⿰片卑	片 卑	JJJJ
-堡	⿱保土	保 土	JEJJ
+程	⿰禾呈	禾 口 王	RTEJ
+稀	⿰禾希	禾 乂 丿 一 巾	RXTJ
+税	⿰禾兑	禾 丷 口 儿	RQZJ
+筐	⿱𥫗匡	丿 一 丶 丿 一 丶 匚 王	AQEJ
+等	⿱𥫗寺	丿 一 丶 丿 一 丶 土 寸	AQUJ
+筑	⿱𥫗巩	丿 一 丶 丿 一 丶 工 几 丶	AQSJ
+策	⿱𥫗朿	丿 一 丶 丿 一 丶 十 贝	AQVJ
+筛	⿱𥫗师	丿 一 丶 丿 一 丶 丨 丿 一 巾	AQTJ
+筒	⿱𥫗同	丿 一 丶 丿 一 丶 冂 一 口	AQTJ
+筏	⿱𥫗伐	丿 一 丶 丿 一 丶 亻 戈	AQBJ
+答	⿱𥫗合	丿 一 丶 丿 一 丶 合	AQTJ
+筋	⿱𥫗肋	丿 一 丶 丿 一 丶 月 力	AQNJ
+筝	⿱𥫗争	丿 一 丶 丿 一 丶 ⺈ 亅 コ 一	AQQJ
+傲	⿰亻敖	亻 丨 二 一 勹 攵	ZWOJ
+傅	⿰亻尃	亻 十 ⺝ 丶 寸	ZEUJ
+牌	⿰片卑	丿 丨 一 𠃍 丿 田 十 丨	AWWJ
+堡	⿱保土	亻 口 木 土	ZTEJ
 集	⿱隹木	隹 木	VEJJ
 焦	⿱隹灬	隹 灬	VOJJ
-傍	⿰亻旁	亻 旁	ZJJJ
-储	⿰亻诸	亻 诸	ZJJJ
-皓	⿰白告	白 告	CJJJ
-皖	⿰白完	白 完	CJJJ
-粤	⿳丿𡇒丂	丿 丂	AJGJ
-奥	⿳丿𭁨大	丿 大	AXJJ
-街	⿰徍亍	徍 亍	JJJJ
-惩	⿱征心	征 心	JIJJ
-御	⿰彳卸	彳 卸	AJJJ
-循	⿰彳盾	彳 盾	AJJJ
-艇	⿰舟廷	舟 廷	IJJJ
-舒	⿰舍予	舍 予	JJJJ
-逾	⿺辶俞	辶 俞	OJJJ
-番	⿱釆田	釆 田	JTJJ
-释	⿰釆𠬤	釆	JJJJ
-禽	⿱人离	人 离	ZJJJ
+傍	⿰亻旁	亻 亠 丷 冖 方	ZWMJ
+储	⿰亻诸	亻 讠 者	ZYYJ
+皓	⿰白告	白 丨 一 丿 一 口	CWTJ
+皖	⿰白完	白 宀 二 儿	CMZJ
+粤	⿳丿𡇒丂	丿 囗 米 一 ㇉	ATJJ
+奥	⿳丿𭁨大	丿 冂 米 大	ATXJ
+街	⿰徍亍	彳 圭 一 丁	AEEJ
+惩	⿱征心	彳 正 心	AEIJ
+御	⿰彳卸	彳 丿 一 十 𠃊 一 卩	AATJ
+循	⿰彳盾	彳 𠂆 十 目	AMVJ
+艇	⿰舟廷	舟 ㇋ 乀 丿 土	IJEJ
+舒	⿰舍予	人 舌 乛 丶 乛 亅	ZYWJ
+逾	⿺辶俞	辶 人 一 月 刂	OZBJ
+番	⿱釆田	丿 米 田	ASTJ
+释	⿰釆𠬤	丿 米 又 丨 二	ASQJ
+禽	⿱人离	人 亠 凵 乂 厶 冂	ZWTJ
 腊	⿰月昔	月 昔	ICFJ
-脾	⿰月卑	月 卑	IJFJ
-腋	⿰月夜	月 夜	IJJJ
-腔	⿰月空	月 空	IJJJ
-腕	⿰月宛	月 宛	IJJJ
+脾	⿰月卑	月 丿 田 十 丨	IAWJ
+腋	⿰月夜	月 亠 亻 夂 丶	IWSJ
+腔	⿰月空	月 穴 工	IMEJ
+腕	⿰月宛	月 宀 夕 㔾	IMTJ
 鲁	⿱鱼日	鱼 日	PCJD
-猩	⿰犭星	犭 星	ZFJJ
-猬	⿰犭胃	犭 胃	ZFJJ
-猾	⿰犭骨	犭 骨	ZFJJ
-猴	⿰犭侯	犭 侯	ZJJJ
-惫	⿱夂思	夂 思	OFJJ
-然	⿱⿰𱼀犬灬	犬 灬	JOJJ
-馈	⿰饣贵	饣 贵	ZFJJ
-馋	⿰饣𫥎	饣	ZJJJ
-装	⿱壮衣	壮 衣	JIJJ
-蛮	⿱𰁜虫	虫	TJJJ
-就	⿰京尤	京 尤	MJJJ
-敦	⿰享攵	享 攵	JOJJ
-斌	⿰文武	文 武	YJJJ
-痘	⿸疒豆	疒 豆	MJJJ
-痢	⿸疒利	疒 利	MJJJ
-痪	⿸疒奂	疒 奂	MJJJ
-痛	⿸疒甬	疒 甬	MJJJ
+猩	⿰犭星	犭 日 生	ZCRJ
+猬	⿰犭胃	犭 田 ⺝	ZTVJ
+猾	⿰犭骨	犭 冂 𠃍 冂 ⺝	ZTVJ
+猴	⿰犭侯	犭 亻 𠃍 一 矢	ZZXJ
+惫	⿱夂思	夂 田 心	OTIJ
+然	⿱⿰𱼀犬灬	丿 ㇇ ⺀ 大 丶 灬	AJOJ
+馈	⿰饣贵	饣 中 一 贝	ZTVJ
+馋	⿰饣𫥎	饣 ⺈ 丿 乚 口 ⺀	ZBWJ
+装	⿱壮衣	丬 士 衣	MEIJ
+蛮	⿱𰁜虫	亠 丿 丨 丨 丶 虫	WATJ
+就	⿰京尤	京 丿 乚 一 丶	MASJ
+敦	⿰享攵	亠 口 子 攵	WTOJ
+斌	⿰文武	文 ㇂ 一 丶 一 止	YJOJ
+痘	⿸疒豆	疒 一 口 䒑	MQQJ
+痢	⿸疒利	疒 禾 刂	MRBJ
+痪	⿸疒奂	疒 ⺈ 冂 大	MBXJ
+痛	⿸疒甬	疒 乛 丶 ⺆ 丨 二	MJQJ
 童	⿱立里	立 里	LLJJ
-竣	⿰立夋	立 夋	LJJJ
-阔	⿵门活	门 活	TJJJ
-善	⿱⿻羊丷𠮛	羊 丷	XQJJ
+竣	⿰立夋	立 厶 八 夂	LOOJ
+阔	⿵门活	门 氵 舌	TIYJ
+善	⿱⿻羊丷𠮛	羊 丷 一 口	XQTJ
 翔	⿰羊羽	羊 羽	XPJJ
-羡	⿱𦍌次	次	JJJJ
-普	⿱並日	並 日	JCJJ
-粪	⿱米共	米 共	SJJJ
-尊	⿱酋寸	酋 寸	JUJJ
-奠	⿱酋大	酋 大	JXJJ
-道	⿺辶首	辶 首	OJJJ
-遂	⿺辶㒸	辶 㒸	OJJJ
-曾	⿱丷𭥴	丷	QJJJ
-焰	⿰火臽	火 臽	OJJJ
-港	⿰氵巷	氵 巷	IJJJ
-滞	⿰氵带	氵 带	IJJJ
-湖	⿰氵胡	氵 胡	IJJJ
-湘	⿰氵相	氵 相	IJJJ
-渣	⿰氵查	氵 查	IJJJ
-渤	⿰氵勃	氵 勃	IJJJ
-渺	⿰氵眇	氵 眇	IJJJ
-湿	⿰氵显	氵 显	IFJJ
-温	⿰氵昷	氵 昷	IFJJ
+羡	⿱𦍌次	丷 王 冫 欠	QEOJ
+普	⿱並日	丷 一 丨 丨 丷 一 日	QQCJ
+粪	⿱米共	米 艹 一 八	SEZJ
+尊	⿱酋寸	丷 酉 寸	QTUJ
+奠	⿱酋大	丷 酉 大	QTXJ
+道	⿺辶首	辶 䒑 丿 目	OQVJ
+遂	⿺辶㒸	辶 丷 一 丿 丿 丿 ㇁ 丿 乀	OQSJ
+曾	⿱丷𭥴	丷 囗 丶 丨 丿 日	QTCJ
+焰	⿰火臽	火 ⺈ 一 一	OBQJ
+港	⿰氵巷	氵 艹 一 八 巳	IETJ
+滞	⿰氵带	氵 卅 冖 巾	IETJ
+湖	⿰氵胡	氵 古 月	IEIJ
+湘	⿰氵相	氵 木 目	IEVJ
+渣	⿰氵查	氵 木 日 一	IEQJ
+渤	⿰氵勃	氵 十 冖 子 力	IENJ
+渺	⿰氵眇	氵 目 少	IVSJ
+湿	⿰氵显	氵 日 丨 丨 丷 一	ICQJ
+温	⿰氵昷	氵 日 皿	ICTJ
 渴	⿰氵曷	氵 曷	ICJJ
-溃	⿰氵贵	氵 贵	IFJJ
-溅	⿰氵贱	氵 贱	IJJJ
-滑	⿰氵骨	氵 骨	IFJJ
-湃	⿰氵拜	氵 拜	IJJJ
-渝	⿰氵俞	氵 俞	IJJJ
-湾	⿰氵弯	氵 弯	IJJJ
-渡	⿰氵度	氵 度	IJJJ
-游	⿰氵斿	氵 斿	IJJJ
-滋	⿰氵兹	氵 兹	IJJJ
-渲	⿰氵宣	氵 宣	IJJJ
-溉	⿰氵既	氵 既	IJJJ
-愤	⿰忄贲	忄 贲	IJFJ
-慌	⿰忄荒	忄 荒	IJFJ
-惰	⿰忄𲺋	忄	IFJJ
-愕	⿰忄咢	忄 咢	IFJJ
-愣	⿰忄𬙙	忄	IFJJ
-惶	⿰忄皇	忄 皇	IJFJ
+溃	⿰氵贵	氵 中 一 贝	ITVJ
+溅	⿰氵贱	氵 贝 ㇂ 一 一 丿 丶	IVSJ
+滑	⿰氵骨	氵 冂 𠃍 冂 ⺝	ITVJ
+湃	⿰氵拜	氵 龵 一 丰	IUEJ
+渝	⿰氵俞	氵 人 一 月 刂	IZBJ
+湾	⿰氵弯	氵 亠 丿 丨 丨 丶 弓	IWBJ
+渡	⿰氵度	氵 广 廿 又	IMXJ
+游	⿰氵斿	氵 方 丿 一 子	IMZJ
+滋	⿰氵兹	氵 丷 一 幺 幺	IQPJ
+渲	⿰氵宣	氵 宀 一 日 一	IMQJ
+溉	⿰氵既	氵 巳 一 丶 一 丿 乚 𠃊	ITJJ
+愤	⿰忄贲	忄 十 廾 贝	IEVJ
+慌	⿰忄荒	忄 艹 亠 𠃊 丨 儿	IEZJ
+惰	⿰忄𲺋	忄 丿 一 工 ⺝	IAVJ
+愕	⿰忄咢	忄 口 口 二 ㇉	ITJJ
+愣	⿰忄𬙙	忄 罒 方	IVMJ
+惶	⿰忄皇	忄 白 王	ICEJ
 愧	⿰忄鬼	忄 鬼	IMFJ
-愉	⿰忄俞	忄 俞	IJFJ
-慨	⿰忄既	忄 既	IJJJ
-割	⿰害刂	害 刂	JBJJ
-寒	⿱𡨄⺀	⺀	WJJJ
-富	⿱宀畐	宀 畐	MJJD
-寓	⿱宀禺	宀 禺	MFJJ
-窜	⿱穴串	穴 串	MFJJ
-窝	⿱穴呙	穴 呙	MFJJ
-窖	⿱穴告	穴 告	MJJJ
-窗	⿱穴囱	穴 囱	MJJD
-窘	⿱穴君	穴 君	MJJJ
-遍	⿺辶扁	辶 扁	OJJJ
+愉	⿰忄俞	忄 人 一 月 刂	IZBJ
+慨	⿰忄既	忄 巳 一 丶 一 丿 乚 𠃊	ITJJ
+割	⿰害刂	宀 丰 口 刂	MEBJ
+寒	⿱𡨄⺀	宀 艹 一 一 八 ⺀	MEWJ
+富	⿱宀畐	宀 一 口 田	MQTD
+寓	⿱宀禺	宀 丨 日 冂 一 丶	MWSJ
+窜	⿱穴串	穴 中 口	MTTJ
+窝	⿱穴呙	穴 口 人 冂	MTTJ
+窖	⿱穴告	穴 丨 一 丿 一 口	MWTJ
+窗	⿱穴囱	穴 丿 囗 夂	MAOD
+窘	⿱穴君	穴 丿 コ 一 口	MATJ
+遍	⿺辶扁	辶 户 冂 艹	OMEJ
 雇	⿸户隹	户 隹	MVJJ
-裕	⿰衤谷	衤 谷	UGJJ
-裤	⿰衤库	衤 库	UJJJ
-裙	⿰衤君	衤 君	UJJJ
-禅	⿰示单	示 单	YJJJ
-禄	⿰示录	示 录	YJJJ
-谢	⿰讠射	讠 射	YJJJ
-谣	⿰讠䍃	讠 䍃	YJJF
-谤	⿰讠旁	讠 旁	YJJJ
-谦	⿰讠兼	讠 兼	YJJJ
-犀	⿸尸⿱氺牛	尸 氺 牛	MJNJ
-属	⿸尸禹	尸 禹	MJJJ
-屡	⿸尸娄	尸 娄	MJJJ
-强	⿰弓虽	弓 虽	BFJJ
-粥	⿰弓𥸲	弓	BJJJ
-疏	⿰𤴔㐬	㐬	JJJJ
-隔	⿰阝鬲	阝 鬲	OJJJ
-隙	⿰阝𡭴	阝	OJJJ
-隘	⿰阝益	阝 益	OJJJ
-媒	⿰女某	女 某	XJJJ
-絮	⿱如糸	如 糸	JPJJ
-嫂	⿰女叟	女 叟	XJJJ
-媚	⿰女眉	女 眉	XJJJ
-婿	⿰女胥	女 胥	XJJJ
-登	⿱癶豆	癶 豆	JJJJ
-缅	⿰纟面	纟 面	PJJD
-缆	⿰纟览	纟 览	PFJJ
-缉	⿰纟咠	纟 咠	PFJJ
-缎	⿰纟段	纟 段	PJJJ
-缓	⿰纟爰	纟 爰	PJJJ
-缔	⿰纟帝	纟 帝	PJJJ
-缕	⿰纟娄	纟 娄	PJJJ
-骗	⿰马扁	马 扁	XJJJ
-编	⿰纟扁	纟 扁	PJJJ
-骚	⿰马蚤	马 蚤	XJJJ
-缘	⿰纟彖	纟 彖	PJJJ
-瑟	⿱玨必	玨 必	DFJJ
-鹉	⿰武鸟	武 鸟	JTJJ
-瑞	⿰王耑	王 耑	EJDJ
+裕	⿰衤谷	衤 八 人 口	UZTJ
+裤	⿰衤库	衤 广 车	UMNJ
+裙	⿰衤君	衤 丿 コ 一 口	UATJ
+禅	⿰示单	示 丷 丨 日 一	YQQJ
+禄	⿰示录	示 𠃍 一 一 冫 亅 丶 丿	YJAJ
+谢	⿰讠射	讠 丿 冂 丿 二 一 寸	YAUJ
+谣	⿰讠䍃	讠 丿 丶 丷 丿 一 十 凵	YATF
+谤	⿰讠旁	讠 亠 丷 冖 方	YWMJ
+谦	⿰讠兼	讠 䒑 丨 丨 コ 一 八	YQZJ
+犀	⿸尸⿱氺牛	尸 冫 亅 丶 丿 牛	MSNJ
+属	⿸尸禹	尸 丿 中 冂 一 丶	MASJ
+屡	⿸尸娄	尸 米 女	MSXJ
+强	⿰弓虽	弓 口 虫	BTTJ
+粥	⿰弓𥸲	弓 米 弓	BSBJ
+疏	⿰𤴔㐬	了 一 丨 一 厶 一 丨 儿	TQZJ
+隔	⿰阝鬲	阝 一 口 冂 䒑 丨	OQWJ
+隙	⿰阝𡭴	阝 小 日 小	OSSJ
+隘	⿰阝益	阝 䒑 八 皿	OQTJ
+媒	⿰女某	女 廿 一 木	XEEJ
+絮	⿱如糸	女 口 糸	XTPJ
+嫂	⿰女叟	女 丨 一 一 又	XWXJ
+媚	⿰女眉	女 尸 丨 目	XMVJ
+婿	⿰女胥	女 乛 人 丨 一 ⺝	XJVJ
+登	⿱癶豆	㇇ 丶 乀 丿 丿 一 口 䒑	JSQJ
+缅	⿰纟面	纟 一 丿 囗 丨 丨 二	PQQD
+缆	⿰纟览	纟 丨 丨 丿 一 丶 见	PWVJ
+缉	⿰纟咠	纟 口 耳	PTLJ
+缎	⿰纟段	纟 𠂆 一 二 殳	PMOJ
+缓	⿰纟爰	纟 丿 丶 丷 一 丿 一 又	PAXJ
+缔	⿰纟帝	纟 丶 一 丷 冖 巾	PSTJ
+缕	⿰纟娄	纟 米 女	PSXJ
+骗	⿰马扁	马 户 冂 艹	XMEJ
+编	⿰纟扁	纟 户 冂 艹	PMEJ
+骚	⿰马蚤	马 又 丶 虫	XXTJ
+缘	⿰纟彖	纟 𠃊 𠃍 一 丿 丿 丿 ㇁ 丿 乀	PJSJ
+瑟	⿱玨必	王 王 丶 丶 乚 丿 丶	EESJ
+鹉	⿰武鸟	㇂ 一 丶 一 止 鸟	JQTJ
+瑞	⿰王耑	王 山 一 丿 冂 丨 丨	EKWJ
 瑰	⿰王鬼	王 鬼	EMJJ
-瑙	⿰王𡿺	王	EJDJ
+瑙	⿰王𡿺	王 𡿨 𡿨 𡿨 丿 囗 乂	EJXJ
 魂	⿰云鬼	云 鬼	SMJJ
-肆	⿰镸聿	镸 聿	JJJJ
-摄	⿰扌聂	扌 聂	UJJJ
+肆	⿰镸聿	厂 二 一 厶 丨 コ 一 二	MQQJ
+摄	⿰扌聂	扌 耳 又 又	ULXJ
 摸	⿰扌莫	扌 莫	UEJJ
-填	⿰土真	土 真	EJDJ
-搏	⿰扌尃	扌 尃	UJJJ
-塌	⿰土𦐇	土	EJJH
-鼓	⿰壴支	壴 支	JJJJ
-摆	⿰扌罢	扌 罢	UFDJ
-携	⿰扌隽	扌 隽	UJJJ
-搬	⿰扌般	扌 般	UJDJ
-摇	⿰扌䍃	扌 䍃	UJJJ
-搞	⿰扌高	扌 高	UJJJ
-塘	⿰土唐	土 唐	EJJJ
-摊	⿰扌难	扌 难	UJJJ
-聘	⿰耳甹	耳 甹	LFJJ
-斟	⿰甚斗	甚 斗	JJJJ
-蒜	⿱艹祘	艹 祘	EJJJ
-勤	⿰堇力	堇 力	JNJJ
-靴	⿰革化	革 化	JJJJ
-靶	⿰革巴	革 巴	JJJJ
+填	⿰土真	土 十 冂 一 三 八	EEZJ
+搏	⿰扌尃	扌 十 ⺝ 丶 寸	UEUJ
+塌	⿰土𦐇	土 日 羽	ECPH
+鼓	⿰壴支	士 口 䒑 十 又	ETXJ
+摆	⿰扌罢	扌 罒 土 厶	UVOJ
+携	⿰扌隽	扌 隹 乃	UVNJ
+搬	⿰扌般	扌 舟 殳	UIOJ
+摇	⿰扌䍃	扌 丿 丶 丷 丿 一 十 凵	UATJ
+搞	⿰扌高	扌 亠 口 冂 口	UWTJ
+塘	⿰土唐	土 广 丨 コ 一 口	EMTJ
+摊	⿰扌难	扌 又 隹	UXVJ
+聘	⿰耳甹	耳 由 一 ㇉	LTJJ
+斟	⿰甚斗	艹 二 一 𠃊 八 十 ⺀	EQWJ
+蒜	⿱艹祘	艹 示 示	EYYJ
+勤	⿰堇力	廿 丨 一 口 二 力	EWNJ
+靴	⿰革化	廿 中 一 亻 乚 丿	ETAJ
+靶	⿰革巴	廿 中 一 巳 丨	ETWJ
 鹊	⿰昔鸟	昔 鸟	CTJJ
-蓝	⿱艹监	艹 监	EFJJ
-墓	⿱艹𡋵	艹	EJFJ
+蓝	⿱艹监	艹 丨 丨 丿 一 丶 皿	EWTJ
+墓	⿱艹𡋵	艹 日 大 土	ECEJ
 幕	⿱莫巾	莫 巾	ETJJ
-蓬	⿱艹逢	艹 逢	EJJJ
-蓄	⿱艹畜	艹 畜	EJJD
-蒲	⿱艹浦	艹 浦	EJJJ
-蓉	⿱艹容	艹 容	EJJJ
-蒙	⿱艹冡	艹 冡	EJJD
-蒸	⿱艹烝	艹 烝	EJJJ
-献	⿰南犬	南 犬	JJJJ
-椿	⿰木春	木 春	EJJJ
+蓬	⿱艹逢	艹 辶 夂 丰	EOEJ
+蓄	⿱艹畜	艹 亠 幺 田	EWTD
+蒲	⿱艹浦	艹 氵 十 ⺝ 丶	EISJ
+蓉	⿱艹容	艹 宀 八 人 口	EMTJ
+蒙	⿱艹冡	艹 冖 二 丿 丿 丿 ㇁ 丿 乀	EMSD
+蒸	⿱艹烝	艹 了 ㇇ 丿 乀 一 灬	ETOJ
+献	⿰南犬	十 冂 丷 干 大 丶	ETSJ
+椿	⿰木春	木 人 三 日	EZCJ
 禁	⿱林示	林 示	EYJJ
-楚	⿱林疋	林 疋	EJJJ
-楷	⿰木皆	木 皆	EJJD
-榄	⿰木览	木 览	EFJJ
-想	⿱相心	相 心	JIJJ
+楚	⿱林疋	林 乛 人 丨 一	EJQJ
+楷	⿰木皆	木 匕 匕 白	EBCD
+榄	⿰木览	木 丨 丨 丿 一 丶 见	EWVJ
+想	⿱相心	木 目 心	EVIJ
 槐	⿰木鬼	木 鬼	EMDJ
-榆	⿰木俞	木 俞	EJDJ
-楼	⿰木娄	木 娄	EJJJ
-概	⿰木既	木 既	EJJJ
-赖	⿰束负	束 负	JJJJ
+榆	⿰木俞	木 人 一 月 刂	EZBJ
+楼	⿰木娄	木 米 女	ESXJ
+概	⿰木既	木 巳 一 丶 一 丿 乚 𠃊	ETJJ
+赖	⿰束负	十 口 人 ⺈ 贝	ETVJ
 酪	⿰酉各	酉 各	TTJJ
-酬	⿰酉州	酉 州	TFJJ
-感	⿱咸心	咸 心	JIJJ
-碍	⿰石㝵	石 㝵	LFJJ
-碘	⿰石典	石 典	LFJJ
-碑	⿰石卑	石 卑	LJJJ
-碎	⿰石卒	石 卒	LJJJ
-碰	⿰石並	石 並	LJJJ
-碗	⿰石宛	石 宛	LJJJ
-碌	⿰石录	石 录	LJJJ
-尴	⿺尢监	尢 监	JFJJ
+酬	⿰酉州	酉 丿 丶 忄 丨	TAWJ
+感	⿱咸心	㇂ 厂 丿 丶 一 口 心	JMIJ
+碍	⿰石㝵	石 日 一 寸	LCUJ
+碘	⿰石典	石 丨 丨 冂 一 一 八	LWZJ
+碑	⿰石卑	石 丿 田 十 丨	LAWJ
+碎	⿰石卒	石 亠 人 人 十	LWEJ
+碰	⿰石並	石 丷 一 丨 丨 丷 一	LQQJ
+碗	⿰石宛	石 宀 夕 㔾	LMTJ
+碌	⿰石录	石 𠃍 一 一 冫 亅 丶 丿	LJAJ
+尴	⿺尢监	丿 乚 一 丨 丨 丿 一 丶 皿	AJTJ
 雷	⿱雨田	雨 田	MTJD
 零	⿱雨令	雨 令	MZJJ
-雾	⿱雨务	雨 务	MJJJ
+雾	⿱雨务	雨 夂 力	MONJ
 雹	⿱雨包	雨 包	MMJJ
-辐	⿰车畐	车 畐	NJJJ
-辑	⿰车咠	车 咠	NFJJ
-输	⿰车俞	车 俞	NJJJ
-督	⿱叔目	叔 目	JVJD
-频	⿰步页	步 页	JCJJ
-龄	⿰齿令	齿 令	JZJJ
-鉴	⿱𰀢金	金	JFJJ
+辐	⿰车畐	车 一 口 田	NQTJ
+辑	⿰车咠	车 口 耳	NTLJ
+输	⿰车俞	车 人 一 月 刂	NZBJ
+督	⿱叔目	丨 一 一 小 又 目	WQVD
+频	⿰步页	止 丿 丨 丿 页	OACJ
+龄	⿰齿令	止 凵 人 令	OTZJ
+鉴	⿱𰀢金	丨 丨 丿 一 丶 人 王 丷	WWQJ
 睛	⿰目青	目 青	VVJJ
 睹	⿰目者	目 者	VYJD
-睦	⿰目坴	目 坴	VJJJ
-瞄	⿰目苗	目 苗	VJJJ
-睫	⿰目疌	目 疌	VJJJ
-睡	⿰目垂	目 垂	VJJJ
-睬	⿰目采	目 采	VJJJ
-嗜	⿰口耆	口 耆	TJFJ
-鄙	⿰啚阝	啚 阝	FOFJ
-嗦	⿰口索	口 索	TJFJ
-愚	⿱禺心	禺 心	FIFJ
-暖	⿰日爰	日 爰	CJJD
-盟	⿱明皿	明 皿	JTJJ
+睦	⿰目坴	目 土 八 土	VEEJ
+瞄	⿰目苗	目 艹 田	VETJ
+睫	⿰目疌	目 人 丨 一 一 コ 一	VZQJ
+睡	⿰目垂	目 丿 土 艹 一	VAQJ
+睬	⿰目采	目 丿 丶 丷 木	VAEJ
+嗜	⿰口耆	口 丿 一 十 匕 日	TACJ
+鄙	⿰啚阝	口 十 回 阝	TEOJ
+嗦	⿰口索	口 十 冖 糸	TEPJ
+愚	⿱禺心	丨 日 冂 一 丶 心	WCIJ
+暖	⿰日爰	日 丿 丶 丷 一 丿 一 又	CAXD
+盟	⿱明皿	日 月 皿	CITJ
 歇	⿰曷欠	曷 欠	COFJ
-暗	⿰日音	日 音	CJJD
-暇	⿰日叚	日 叚	CJJJ
-照	⿱昭灬	昭 灬	JOJJ
-畸	⿰田奇	田 奇	TJFJ
-跨	⿰𧾷夸	夸	JFJJ
-跷	⿰𧾷尧	尧	XFJJ
-跳	⿰𧾷兆	兆	JFJJ
-跺	⿰𧾷朵	朵	JFJJ
-跪	⿰𧾷危	危	JFJJ
-路	⿰𧾷各	各	TFJJ
-跤	⿰𧾷交	交	XFJJ
-跟	⿰𧾷艮	艮	OFJJ
-遣	⿺辶𠳋	辶	OFJJ
-蜈	⿰虫吴	虫 吴	TFFJ
-蜗	⿰虫呙	虫 呙	TFFJ
-蛾	⿰虫我	虫 我	TJFJ
-蜂	⿰虫夆	虫 夆	TJFJ
-蜕	⿰虫兑	虫 兑	TJFJ
-嗅	⿰口臭	口 臭	TJFJ
-嗡	⿰口翁	口 翁	TJFH
-嗓	⿰口桑	口 桑	TJFJ
+暗	⿰日音	日 立 日	CLCD
+暇	⿰日叚	日 尸 二 コ 又	CMXJ
+照	⿱昭灬	日 刀 口 灬	CBOJ
+畸	⿰田奇	田 大 可	TXTJ
+跨	⿰𧾷夸	口 止 大 二 ㇉	TOJJ
+跷	⿰𧾷尧	口 止 尧	TOXJ
+跳	⿰𧾷兆	口 止 冫 儿 丿 丶	TOSJ
+跺	⿰𧾷朵	口 止 几 木	TOEJ
+跪	⿰𧾷危	口 止 ⺈ 厂 㔾	TOTJ
+路	⿰𧾷各	口 止 各	TOTJ
+跤	⿰𧾷交	口 止 交	TOXJ
+跟	⿰𧾷艮	口 止 艮	TORJ
+遣	⿺辶𠳋	辶 中 一 㠯	OTTJ
+蜈	⿰虫吴	虫 口 一 大	TTXJ
+蜗	⿰虫呙	虫 口 人 冂	TTTJ
+蛾	⿰虫我	虫 丿 亅 戈 一	TAQJ
+蜂	⿰虫夆	虫 夂 丰	TOEJ
+蜕	⿰虫兑	虫 丷 口 儿	TQZJ
+嗅	⿰口臭	口 丿 目 大 丶	TASJ
+嗡	⿰口翁	口 八 厶 羽	TZPH
+嗓	⿰口桑	口 又 又 又 木	TXEJ
 署	⿱罒者	罒 者	VYFJ
-置	⿱罒直	罒 直	VJFJ
+置	⿱罒直	罒 十 冂 一 三	VEQJ
 罪	⿱罒非	罒 非	VVFJ
-罩	⿱罒卓	罒 卓	VJJF
-蜀	⿱罒𠣜	罒	VFJJ
-幌	⿰巾晃	巾 晃	TFJJ
+罩	⿱罒卓	罒 丨 一 日 十	VWEF
+蜀	⿱罒𠣜	罒 勹 虫	VZTJ
+幌	⿰巾晃	巾 日 丶 丨 丿 一 儿	TCZJ
 错	⿰钅昔	钅 昔	ECJD
-锚	⿰钅苗	钅 苗	EJJJ
-锡	⿰钅易	钅 易	EFJJ
-锣	⿰钅罗	钅 罗	EFJJ
-锤	⿰钅垂	钅 垂	EJJJ
+锚	⿰钅苗	钅 艹 田	EETJ
+锡	⿰钅易	钅 日 勹 丿 丿	ECAJ
+锣	⿰钅罗	钅 罒 夕	EVXJ
+锤	⿰钅垂	钅 丿 土 艹 一	EAQJ
 锥	⿰钅隹	钅 隹	EVJJ
-锦	⿰钅帛	钅 帛	EJJJ
-键	⿰钅建	钅 建	EJJJ
-锯	⿰钅居	钅 居	EJJJ
-锰	⿰钅孟	钅 孟	EJJJ
-矮	⿰矢委	矢 委	XJJJ
-辞	⿰舌辛	舌 辛	YJJJ
+锦	⿰钅帛	钅 白 巾	ECTJ
+键	⿰钅建	钅 ㇋ 乀 丨 コ 一 二	EJQJ
+锯	⿰钅居	钅 尸 古	EMEJ
+锰	⿰钅孟	钅 子 皿	EZTJ
+矮	⿰矢委	矢 禾 女	XRXJ
+辞	⿰舌辛	舌 立 十	YLEJ
 稚	⿰禾隹	禾 隹	RVJJ
-稠	⿰禾周	禾 周	RJJJ
-颓	⿰秃页	秃 页	JCJJ
-愁	⿱秋心	秋 心	JIJJ
-筹	⿱𥫗寿	寿	JJDJ
-签	⿱𥫗佥	佥	TJJJ
-简	⿱𥫗间	间	JJDJ
-筷	⿱𥫗快	快	FJDJ
-毁	⿰𬛸殳	殳	OJFJ
-舅	⿱臼男	臼 男	JFJJ
-鼠	⿱臼⿲𠄌⺀⿲𠄌⺀㇂	臼 ⺀ ⺀ ㇂	JWJJ
-催	⿰亻崔	亻 崔	ZJJJ
-傻	⿰亻𡕩	亻	ZJJJ
-像	⿰亻象	亻 象	ZJJD
-躲	⿰身朵	身 朵	JJJJ
-魁	⿺鬼斗	鬼 斗	MJJJ
-衙	⿰𢓲亍	亍	JJJJ
-微	⿰彳𢼸	彳	AJJJ
-愈	⿱俞心	俞 心	JIJJ
-遥	⿺辶䍃	辶 䍃	OJJJ
-腻	⿰月贰	月 贰	IJFJ
-腰	⿰月要	月 要	IJJJ
-腥	⿰月星	月 星	IFJJ
-腮	⿰月思	月 思	IFJJ
-腹	⿰月复	月 复	IJJJ
-腺	⿰月泉	月 泉	IJJJ
-鹏	⿰朋鸟	朋 鸟	JTJJ
-腾	⿰月𱅑	月	IJJJ
-腿	⿰月退	月 退	IJJJ
+稠	⿰禾周	禾 ⺆ 土 口	RTTJ
+颓	⿰秃页	禾 几 页	RMCJ
+愁	⿱秋心	禾 火 心	ROIJ
+筹	⿱𥫗寿	丿 一 丶 丿 一 丶 丰 寸	AQUJ
+签	⿱𥫗佥	丿 一 丶 丿 一 丶 佥	AQTJ
+简	⿱𥫗间	丿 一 丶 丿 一 丶 门 日	AQCJ
+筷	⿱𥫗快	丿 一 丶 丿 一 丶 忄 人 𠃍 一	AQQJ
+毁	⿰𬛸殳	一 一 工 殳	QQOJ
+舅	⿱臼男	一 一 田 力	QQNJ
+鼠	⿱臼⿲𠄌⺀⿲𠄌⺀㇂	一 一 𠄌 ⺀ 𠄌 ⺀ ㇂	QQJJ
+催	⿰亻崔	亻 山 隹	ZKVJ
+傻	⿰亻𡕩	亻 丿 囗 乂 八 夂	ZAOJ
+像	⿰亻象	亻 ⺈ 丿 口 丿 丿 ㇁ 丿 乀	ZBSD
+躲	⿰身朵	丿 冂 丿 二 一 几 木	ATEJ
+魁	⿺鬼斗	鬼 十 ⺀	MEWJ
+衙	⿰𢓲亍	彳 一 丨 一 𠃍 口 一 丁	AQEJ
+微	⿰彳𢼸	彳 山 一 几 攵	AKOJ
+愈	⿱俞心	人 一 月 刂 心	ZQIJ
+遥	⿺辶䍃	辶 丿 丶 丷 丿 一 十 凵	OATJ
+腻	⿰月贰	月 ㇂ 一 丶 二 贝	IJVJ
+腰	⿰月要	月 一 丨 丨 口 女	IQXJ
+腥	⿰月星	月 日 生	ICRJ
+腮	⿰月思	月 田 心	ITIJ
+腹	⿰月复	月 丿 一 日 夂	IAOJ
+腺	⿰月泉	月 白 ㇇ 亅 丶 丿	ICAJ
+鹏	⿰朋鸟	月 月 鸟	IITJ
+腾	⿰月𱅑	月 火 二 马	IOXJ
+腿	⿰月退	月 辶 艮	IORJ
 鲍	⿰鱼包	鱼 包	PMJJ
-猿	⿰犭袁	犭 袁	ZJJJ
-颖	⿹顷禾	顷 禾	DRJJ
-触	⿰角虫	角 虫	JTJJ
-解	⿰角𭷔	角	JJJJ
-煞	⿱𭣦灬	灬	OJJJ
-雏	⿰刍隹	刍 隹	JVJJ
+猿	⿰犭袁	犭 土 口 乀 丿	ZEAJ
+颖	⿹顷禾	匕 页 禾	BCRJ
+触	⿰角虫	⺈ ⺆ 丨 二 虫	BTTJ
+解	⿰角𭷔	⺈ ⺆ 丨 二 刀 牛	BTNJ
+煞	⿱𭣦灬	⺈ コ 一 攵 灬	BTOJ
+雏	⿰刍隹	⺈ コ 一 隹	BTVJ
 馍	⿰饣莫	饣 莫	ZEJJ
-馏	⿰饣留	饣 留	ZJJD
+馏	⿰饣留	饣 乀 刀 田	ZSTD
 酱	⿱⿰丬夕酉	丬 夕 酉	MXTJ
-禀	⿱㐭示	㐭 示	JYJJ
-痹	⿸疒畀	疒 畀	MFJJ
-廓	⿸广郭	广 郭	MJJJ
-痴	⿸疒知	疒 知	MJJJ
-痰	⿸疒炎	疒 炎	MJJJ
-廉	⿸广兼	广 兼	MJJJ
+禀	⿱㐭示	亠 回 示	WTYJ
+痹	⿸疒畀	疒 田 一 丨 丿	MTAJ
+廓	⿸广郭	广 亠 口 子 阝	MWOJ
+痴	⿸疒知	疒 矢 口	MXTJ
+痰	⿸疒炎	疒 火 火	MOOJ
+廉	⿸广兼	广 䒑 丨 丨 コ 一 八	MQZJ
 靖	⿰立青	立 青	LVJJ
-新	⿰亲斤	亲 斤	JBJJ
-韵	⿰音匀	音 匀	JJJH
-意	⿱音心	音 心	JIJJ
-誊	⿱龹言	龹 言	JYJJ
-粮	⿰米良	米 良	SJJJ
-数	⿰娄攵	娄 攵	JOJJ
-煎	⿱前灬	前 灬	JOJJ
-塑	⿱朔土	朔 土	JEJJ
-慈	⿱兹心	兹 心	JIJJ
-煤	⿰火某	火 某	OJJJ
-煌	⿰火皇	火 皇	OJJJ
-满	⿰氵𬜯	氵	IJJJ
+新	⿰亲斤	立 亅 一 八 斤	LWBJ
+韵	⿰音匀	立 日 勹 冫	LCSH
+意	⿱音心	立 日 心	LCIJ
+誊	⿱龹言	火 二 言	OQYJ
+粮	⿰米良	米 丶 艮	SSRJ
+数	⿰娄攵	米 女 攵	SXOJ
+煎	⿱前灬	䒑 月 刂 灬	QIOJ
+塑	⿱朔土	䒑 屮 月 土	QKEJ
+慈	⿱兹心	丷 一 幺 幺 心	QQIJ
+煤	⿰火某	火 廿 一 木	OEEJ
+煌	⿰火皇	火 白 王	OCEJ
+满	⿰氵𬜯	氵 艹 一 人 人 冂	IETJ
 漠	⿰氵莫	氵 莫	IEJJ
-滇	⿰氵真	氵 真	IJJJ
-源	⿰氵原	氵 原	IJJJ
-滤	⿰氵虑	氵 虑	IJJJ
-滥	⿰氵监	氵 监	IFJJ
-滔	⿰氵舀	氵 舀	IJJD
-溪	⿰氵奚	氵 奚	IJJJ
-溜	⿰氵留	氵 留	IJJJ
-漓	⿰氵离	氵 离	IJJJ
-滚	⿰氵衮	氵 衮	IJJJ
-溢	⿰氵益	氵 益	IJJJ
-溯	⿰氵朔	氵 朔	IJJJ
-滨	⿰氵宾	氵 宾	IJJJ
-溶	⿰氵容	氵 容	IJJJ
-溺	⿰氵弱	氵 弱	IJJH
-粱	⿱𱥻米	米	SJJJ
-滩	⿰氵难	氵 难	IJJJ
-慎	⿰忄真	忄 真	IJFJ
-誉	⿱兴言	兴 言	JYJJ
-塞	⿱𡨄土	土	EJJJ
+滇	⿰氵真	氵 十 冂 一 三 八	IEZJ
+源	⿰氵原	氵 厂 白 小	IMSJ
+滤	⿰氵虑	氵 丨 一 乚 一 心	IWIJ
+滥	⿰氵监	氵 丨 丨 丿 一 丶 皿	IWTJ
+滔	⿰氵舀	氵 丿 丶 丷 一 一	IAQD
+溪	⿰氵奚	氵 丿 丶 丷 幺 大	IAXJ
+溜	⿰氵留	氵 乀 刀 田	ISTJ
+漓	⿰氵离	氵 亠 凵 乂 厶 冂	IWTJ
+滚	⿰氵衮	氵 衣 八 厶	IIOJ
+溢	⿰氵益	氵 䒑 八 皿	IQTJ
+溯	⿰氵朔	氵 䒑 屮 月	IQIJ
+滨	⿰氵宾	氵 宀 斤 一 八	IMZJ
+溶	⿰氵容	氵 宀 八 人 口	IMTJ
+溺	⿰氵弱	氵 弓 冫 弓 冫	IBSH
+粱	⿱𱥻米	氵 𠃌 丿 丶 丶 米	IJSJ
+滩	⿰氵难	氵 又 隹	IXVJ
+慎	⿰忄真	忄 十 冂 一 三 八	IEZJ
+誉	⿱兴言	丶 丷 一 八 言	SQYJ
+塞	⿱𡨄土	宀 艹 一 一 八 土	MEEJ
 寞	⿱宀莫	宀 莫	MEJJ
-窥	⿱穴规	穴 规	MDJJ
-窟	⿱穴屈	穴 屈	MJJJ
-寝	⿱宀⿰丬𠬶	宀 丬	MMJJ
-谨	⿰讠堇	讠 堇	YJJJ
-褂	⿰衤卦	衤 卦	UJJD
-裸	⿰衤果	衤 果	UFJJ
-福	⿰示畐	示 畐	YJJD
-谬	⿰讠翏	讠 翏	YJJJ
-群	⿰君羊	君 羊	JXJJ
-殿	⿰𡱒殳	殳	OJJJ
-辟	⿰𡰪辛	辛	JJJJ
-障	⿰阝章	阝 章	OJJJ
-媳	⿰女息	女 息	XJJJ
-嫉	⿰女疾	女 疾	XJJJ
-嫌	⿰女兼	女 兼	XJJJ
-嫁	⿰女家	女 家	XJJJ
-叠	⿱叒冝	叒 冝	JJJJ
-缚	⿰纟尃	纟 尃	PJJJ
-缝	⿰纟逢	纟 逢	PJJJ
-缠	⿰纟㢆	纟 㢆	PJJJ
-缤	⿰纟宾	纟 宾	PJJJ
-剿	⿰巢刂	巢 刂	JBJJ
-静	⿰青争	青 争	VJJJ
-碧	⿱珀石	珀 石	JLJJ
-璃	⿰王离	王 离	EJJJ
-赘	⿱敖贝	敖 贝	DVJJ
-熬	⿱敖灬	敖 灬	DOJJ
-墙	⿰土啬	土 啬	EDJJ
-墟	⿰土虚	土 虚	EJJJ
-嘉	⿱壴加	壴 加	JJJJ
-摧	⿰扌崔	扌 崔	UJDJ
-赫	⿰赤赤	赤 赤	JDJJ
-截	⿹𢦏隹	隹	VJJJ
-誓	⿱折言	折 言	DYJJ
-境	⿰土竟	土 竟	EJJJ
-摘	⿰扌啇	扌 啇	UJDJ
-摔	⿰扌率	扌 率	UJDJ
-撇	⿰扌敝	扌 敝	UJDJ
-聚	⿱取乑	取 乑	JJJJ
-慕	⿱莫㣺	莫 㣺	EJJJ
+窥	⿱穴规	穴 夫 见	MXVJ
+窟	⿱穴屈	穴 尸 出	MMKJ
+寝	⿱宀⿰丬𠬶	宀 丬 コ 一 冖 又	MMXJ
+谨	⿰讠堇	讠 廿 丨 一 口 二	YEQJ
+褂	⿰衤卦	衤 圭 卜	UESD
+裸	⿰衤果	衤 丨 日 一 人	UWZJ
+福	⿰示畐	示 一 口 田	YQTD
+谬	⿰讠翏	讠 羽 人 彡	YPAJ
+群	⿰君羊	丿 コ 一 口 羊	ATXJ
+殿	⿰𡱒殳	尸 艹 一 八 殳	MEOJ
+辟	⿰𡰪辛	尸 口 立 十	MTEJ
+障	⿰阝章	阝 立 日 十	OLEJ
+媳	⿰女息	女 丿 目 心	XAIJ
+嫉	⿰女疾	女 疒 矢	XMXJ
+嫌	⿰女兼	女 䒑 丨 丨 コ 一 八	XQZJ
+嫁	⿰女家	女 宀 一 丿 丿 丿 ㇁ 丿 乀	XMSJ
+叠	⿱叒冝	又 又 又 冖 且	XXVJ
+缚	⿰纟尃	纟 十 ⺝ 丶 寸	PEUJ
+缝	⿰纟逢	纟 辶 夂 丰	POEJ
+缠	⿰纟㢆	纟 广 里	PMLJ
+缤	⿰纟宾	纟 宀 斤 一 八	PMZJ
+剿	⿰巢刂	𡿨 𡿨 𡿨 丨 日 一 人 刂	JJBJ
+静	⿰青争	青 ⺈ 亅 コ 一	VBQJ
+碧	⿱珀石	王 白 石	ECLJ
+璃	⿰王离	王 亠 凵 乂 厶 冂	EWTJ
+赘	⿱敖贝	丨 二 一 勹 攵 贝	WQVJ
+熬	⿱敖灬	丨 二 一 勹 攵 灬	WQOJ
+墙	⿰土啬	土 土 丷 回	EETJ
+墟	⿰土虚	土 丨 一 乚 一 丨 丨 丷 一	EWQJ
+嘉	⿱壴加	士 口 䒑 力 口	ETTJ
+摧	⿰扌崔	扌 山 隹	UKVJ
+赫	⿰赤赤	土 丿 小 土 丿 小	EASJ
+截	⿹𢦏隹	戈 十 隹	BEVJ
+誓	⿱折言	扌 斤 言	UBYJ
+境	⿰土竟	土 立 日 儿	ELZJ
+摘	⿰扌啇	扌 亠 丷 冂 古	UWEJ
+摔	⿰扌率	扌 亠 冫 幺 丿 丶 十	UWEJ
+撇	⿰扌敝	扌 丶 丨 丿 冂 儿 攵	USOJ
+聚	⿱取乑	耳 又 丿 丿 丿 卜 丿	LXAJ
+慕	⿱莫㣺	莫 忄 丶	EISJ
 暮	⿱莫日	莫 日	ECJD
 摹	⿱莫手	莫 手	EUJJ
-蔓	⿱艹曼	艹 曼	EFJJ
-蔑	⿱𦭝戍	戍	JJFJ
-蔡	⿱艹祭	艹 祭	EJJJ
-蔗	⿱艹庶	艹 庶	EJJJ
-蔽	⿱艹敝	艹 敝	EJJJ
-蔼	⿱艹谒	艹 谒	EJJJ
-熙	⿱巸灬	巸 灬	JOJJ
-蔚	⿱艹尉	艹 尉	EJJJ
-兢	⿰克克	克 克	JJJJ
+蔓	⿱艹曼	艹 日 罒 又	ECXJ
+蔑	⿱𦭝戍	艹 罒 ㇂ 厂 丿 丶 丶	EVSJ
+蔡	⿱艹祭	艹 丿 ㇇ ⺀ 乛 丶 示	EAYJ
+蔗	⿱艹庶	艹 广 廿 灬	EMOJ
+蔽	⿱艹敝	艹 丶 丨 丿 冂 儿 攵	ESOJ
+蔼	⿱艹谒	艹 讠 曷	EYCJ
+熙	⿱巸灬	匚 丨 口 丨 巳 灬	MWOJ
+蔚	⿱艹尉	艹 尸 示 寸	EMUJ
+兢	⿰克克	古 儿 古 儿	EZZJ
 模	⿰木莫	木 莫	EEJJ
-槛	⿰木监	木 监	EFDJ
-榴	⿰木留	木 留	EJJJ
-榜	⿰木旁	木 旁	EJJG
-榨	⿰木窄	木 窄	EJJJ
-榕	⿰木容	木 容	EJJJ
-歌	⿰哥欠	哥 欠	JOJJ
-遭	⿺辶曹	辶 曹	OJJJ
-酵	⿰酉孝	酉 孝	TJJJ
-酷	⿰酉告	酉 告	TJJJ
-酿	⿰酉良	酉 良	TJJJ
-酸	⿰酉夋	酉 夋	TJJJ
-碟	⿰石枼	石 枼	LJJJ
-碱	⿰石咸	石 咸	LJJJ
-碳	⿰石炭	石 炭	LJDJ
-磁	⿰石兹	石 兹	LJDJ
-愿	⿱原心	原 心	JIJJ
-需	⿱雨而	雨 而	MJJJ
-辖	⿰车害	车 害	NJJJ
-辗	⿰车展	车 展	NJJJ
-雌	⿰此隹	此 隹	JVJJ
-裳	⿱龸𧘗	龸	JJJJ
-颗	⿰果页	果 页	FCFJ
-瞅	⿰目秋	目 秋	VJJJ
-墅	⿱野土	野 土	FEFJ
-嗽	⿰口欶	口 欶	TJFJ
-踊	⿰𧾷甬	甬	JFJJ
+槛	⿰木监	木 丨 丨 丿 一 丶 皿	EWTJ
+榴	⿰木留	木 乀 刀 田	ESTJ
+榜	⿰木旁	木 亠 丷 冖 方	EWMG
+榨	⿰木窄	木 穴 丿 一 丨 二	EMQJ
+榕	⿰木容	木 宀 八 人 口	EMTJ
+歌	⿰哥欠	可 可 欠	TTOJ
+遭	⿺辶曹	辶 艹 日 日	OECJ
+酵	⿰酉孝	酉 丿 一 十 子	TAZJ
+酷	⿰酉告	酉 丨 一 丿 一 口	TWTJ
+酿	⿰酉良	酉 丶 艮	TSRJ
+酸	⿰酉夋	酉 厶 八 夂	TOOJ
+碟	⿰石枼	石 𠃊 凵 一 木	LJEJ
+碱	⿰石咸	石 ㇂ 厂 丿 丶 一 口	LJTJ
+碳	⿰石炭	石 山 丿 一 火	LKOJ
+磁	⿰石兹	石 丷 一 幺 幺	LQPJ
+愿	⿱原心	厂 白 小 心	MCIJ
+需	⿱雨而	雨 一 丿 冂 丨 丨	MQWJ
+辖	⿰车害	车 宀 丰 口	NMTJ
+辗	⿰车展	车 尸 艹 一 卜 丿	NMAJ
+雌	⿰此隹	止 匕 隹	OBVJ
+裳	⿱龸𧘗	丶 丨 丿 冖 口 衣	SWIJ
+颗	⿰果页	丨 日 一 人 页	WCCJ
+瞅	⿰目秋	目 禾 火	VROJ
+墅	⿱野土	里 乛 丶 乛 亅 土	LJEJ
+嗽	⿰口欶	口 十 口 人 欠	TEOJ
+踊	⿰𧾷甬	口 止 乛 丶 ⺆ 丨 二	TOQJ
 蜻	⿰虫青	虫 青	TVFJ
 蜡	⿰虫昔	虫 昔	TCFJ
-蝇	⿰虫黾	虫 黾	TFFJ
-蜘	⿰虫知	虫 知	TJFJ
-蝉	⿰虫单	虫 单	TJFJ
-嘛	⿰口麻	口 麻	TJFJ
-嘀	⿰口啇	口 啇	TJFJ
-赚	⿰贝兼	贝 兼	VJJJ
-锹	⿰钅秋	钅 秋	EJJJ
-锻	⿰钅段	钅 段	EJJJ
-镀	⿰钅度	钅 度	EJJJ
-舞	⿳𠂉卌⿸歹㐄	卌 歹 㐄	RXJJ
-舔	⿰舌忝	舌 忝	YJJJ
-稳	⿰禾急	禾 急	RJJJ
-熏	⿱⿻𡈼⿱⿴囗丷一灬	囗 丷 一 灬	TQOJ
-箕	⿱𥫗其	其	JJJJ
-算	⿱𥫗𥃲		JJJJ
-箩	⿱𥫗罗	罗	FJDJ
-管	⿱𥫗官	官	JJJD
-箫	⿱𥫗肃	肃	JJJJ
-舆	⿶𲻋车	车	NJFJ
-僚	⿰亻尞	亻 尞	ZJJJ
-僧	⿰亻曾	亻 曾	ZJJJ
-鼻	⿱自畀	自 畀	JFJJ
+蝇	⿰虫黾	虫 口 乚 日	TTCJ
+蜘	⿰虫知	虫 矢 口	TXTJ
+蝉	⿰虫单	虫 丷 丨 日 一	TQQJ
+嘛	⿰口麻	口 广 林	TMEJ
+嘀	⿰口啇	口 亠 丷 冂 古	TWEJ
+赚	⿰贝兼	贝 䒑 丨 丨 コ 一 八	VQZJ
+锹	⿰钅秋	钅 禾 火	EROJ
+锻	⿰钅段	钅 𠂆 一 二 殳	EMOJ
+镀	⿰钅度	钅 广 廿 又	EMXJ
+舞	⿳𠂉卌⿸歹㐄	丿 一 卌 歹 十 𠃊	AQJJ
+舔	⿰舌忝	舌 一 大 忄 丶	YQSJ
+稳	⿰禾急	禾 ⺈ コ 一 心	RBIJ
+熏	⿱⿻𡈼⿱⿴囗丷一灬	丿 土 囗 丷 一 灬	AEOJ
+箕	⿱𥫗其	丿 一 丶 丿 一 丶 艹 一 二 八	AQZJ
+算	⿱𥫗𥃲	丿 一 丶 丿 一 丶 目 廾	AQEJ
+箩	⿱𥫗罗	丿 一 丶 丿 一 丶 罒 夕	AQXJ
+管	⿱𥫗官	丿 一 丶 丿 一 丶 宀 㠯	AQTD
+箫	⿱𥫗肃	丿 一 丶 丿 一 丶 丨 コ 一 丿 八 丨	AQWJ
+舆	⿶𲻋车	𠂆 一 一 コ 一 一 八 车	MQNJ
+僚	⿰亻尞	亻 大 丷 日 小	ZXSJ
+僧	⿰亻曾	亻 丷 囗 丶 丨 丿 日	ZQCJ
+鼻	⿱自畀	丿 目 田 一 丨 丿	AVAJ
 魄	⿰白鬼	白 鬼	CMJJ
-魅	⿺鬼未	鬼 未	MJJJ
-貌	⿰豸皃	豸 皃	JJJJ
+魅	⿺鬼未	鬼 丨 二 人	MWZJ
+貌	⿰豸皃	丿 丶 丶 丿 丿 丿 ㇁ 白 儿	ASZJ
 膜	⿰月莫	月 莫	IEJJ
-膊	⿰月尃	月 尃	IJJJ
-膀	⿰月旁	月 旁	IJJJ
+膊	⿰月尃	月 十 ⺝ 丶 寸	IEUJ
+膀	⿰月旁	月 亠 丷 冖 方	IWMJ
 鲜	⿰鱼羊	鱼 羊	PXJJ
-疑	⿰𠤕⿱龴疋	龴 疋	JJJD
-孵	⿰卵孚	卵 孚	JJJJ
-馒	⿰饣曼	饣 曼	ZFJD
-裹	⿱亠褁	亠 褁	WJJJ
-敲	⿰高攴	高 攴	JJJJ
-豪	⿳亠口⿱冖豕	亠 口 冖 豕	WTDJ
-膏	⿳亠口⿱冖肙	亠 口 冖 肙	WTFJ
-遮	⿺辶庶	辶 庶	OJJJ
-腐	⿱府肉	府 肉	JIJJ
-瘩	⿸疒荅	疒 荅	MJJJ
-瘟	⿸疒昷	疒 昷	MFJJ
-瘦	⿸疒叟	疒 叟	MJJJ
-辣	⿰辛束	辛 束	JJJJ
-彰	⿰章彡	章 彡	JAJJ
+疑	⿰𠤕⿱龴疋	匕 矢 乛 丶 乛 人 丨 一	BXQD
+孵	⿰卵孚	丿 丶 卩 丶 丿 丶 丷 子	ASZJ
+馒	⿰饣曼	饣 日 罒 又	ZCXD
+裹	⿱亠褁	亠 丨 日 一 人 乀 丿	WWAJ
+敲	⿰高攴	亠 口 冂 口 丨 一 又	WTXJ
+豪	⿳亠口⿱冖豕	亠 口 冖 一 丿 丿 丿 ㇁ 丿 乀	WTSJ
+膏	⿳亠口⿱冖肙	亠 口 冖 口 ⺝	WTVJ
+遮	⿺辶庶	辶 广 廿 灬	OMOJ
+腐	⿱府肉	广 亻 寸 肉	MZIJ
+瘩	⿸疒荅	疒 艹 合	METJ
+瘟	⿸疒昷	疒 日 皿	MCTJ
+瘦	⿸疒叟	疒 丨 一 一 又	MWXJ
+辣	⿰辛束	立 十 十 口 人	LEZJ
+彰	⿰章彡	立 日 十 彡	LCAJ
 竭	⿰立曷	立 曷	LCJJ
-端	⿰立耑	立 耑	LJJJ
-旗	⿸𭤨其	其	JJJJ
+端	⿰立耑	立 山 一 丿 冂 丨 丨	LKWJ
+旗	⿸𭤨其	方 丿 一 艹 一 二 八	MAZJ
 精	⿰米青	米 青	SVJJ
-粹	⿰米卒	米 卒	SJJJ
-歉	⿰兼欠	兼 欠	JOJJ
-弊	⿱敝廾	敝 廾	JRJJ
-熄	⿰火息	火 息	OJJJ
-熔	⿰火容	火 容	OJJJ
-煽	⿰火扇	火 扇	OJFH
-潇	⿰氵萧	氵 萧	IDJJ
-漆	⿰氵桼	氵 桼	IJJJ
-漱	⿰氵欶	氵 欶	IJJJ
-漂	⿰氵票	氵 票	IDJJ
-漫	⿰氵曼	氵 曼	IFJJ
-滴	⿰氵啇	氵 啇	IJJJ
-漾	⿰氵羕	氵 羕	IJJJ
-演	⿰氵寅	氵 寅	IJJJ
-漏	⿰氵屚	氵 屚	IJJJ
-慢	⿰忄曼	忄 曼	IFFJ
-慷	⿰忄康	忄 康	IJFJ
-寨	⿱𡨄朩	朩	JJJJ
-赛	⿱𡨄贝	贝	VJJJ
-寡	⿱宀𪟊	宀	MJJJ
-察	⿱宀祭	宀 祭	MJJJ
-蜜	⿱宓虫	宓 虫	JTJJ
-寥	⿱宀翏	宀 翏	MJJJ
-谭	⿰讠覃	讠 覃	YJJJ
-肇	⿱𢼄聿	聿	JJJJ
+粹	⿰米卒	米 亠 人 人 十	SWEJ
+歉	⿰兼欠	䒑 丨 丨 コ 一 八 欠	QWOJ
+弊	⿱敝廾	丶 丨 丿 冂 儿 攵 廾	SWEJ
+熄	⿰火息	火 丿 目 心	OAIJ
+熔	⿰火容	火 宀 八 人 口	OMTJ
+煽	⿰火扇	火 户 羽	OMPH
+潇	⿰氵萧	氵 艹 丨 コ 一 丿 八 丨	IEWJ
+漆	⿰氵桼	氵 木 人 冫 亅 丶 丿	IEAJ
+漱	⿰氵欶	氵 十 口 人 欠	IEOJ
+漂	⿰氵票	氵 一 丨 丨 口 示	IQYJ
+漫	⿰氵曼	氵 日 罒 又	ICXJ
+滴	⿰氵啇	氵 亠 丷 冂 古	IWEJ
+漾	⿰氵羕	氵 丷 王 丶 𠃌 ㇇ 丿 乀	IQSJ
+演	⿰氵寅	氵 宀 一 由 八	IMZJ
+漏	⿰氵屚	氵 尸 雨	IMMJ
+慢	⿰忄曼	忄 日 罒 又	ICXJ
+慷	⿰忄康	忄 广 丨 コ 一 冫 丿 丶	IMSJ
+寨	⿱𡨄朩	宀 艹 一 一 八 亅 一 八	MEZJ
+赛	⿱𡨄贝	宀 艹 一 一 八 贝	MEVJ
+寡	⿱宀𪟊	宀 一 丿 且 分	MQXJ
+察	⿱宀祭	宀 丿 ㇇ ⺀ 乛 丶 示	MAYJ
+蜜	⿱宓虫	宀 丶 丶 乚 丿 丶 虫	MSTJ
+寥	⿱宀翏	宀 羽 人 彡	MPAJ
+谭	⿰讠覃	讠 一 丨 丨 口 日 十	YQEJ
+肇	⿱𢼄聿	户 攵 丨 コ 一 二	MOQJ
 褐	⿰衤曷	衤 曷	UCJJ
-褪	⿰衤退	衤 退	UJJJ
-谱	⿰讠普	讠 普	YJJD
-隧	⿰阝遂	阝 遂	OJJJ
-嫩	⿰女敕	女 敕	XJJJ
-翠	⿱羽卒	羽 卒	PJJJ
-熊	⿱能灬	能 灬	JOJJ
-凳	⿱登几	登 几	JMJJ
-骡	⿰马累	马 累	XFJJ
-缩	⿰纟宿	纟 宿	PJJJ
-慧	⿱彗心	彗 心	JIDJ
-撵	⿰扌辇	扌 辇	UDJJ
-撕	⿰扌斯	扌 斯	UJDJ
-撒	⿰扌散	扌 散	UJDJ
-撩	⿰扌尞	扌 尞	UJDJ
-趣	⿺走取	走 取	OJJJ
-趟	⿺走尚	走 尚	OJJJ
-撑	⿰扌掌	扌 掌	UJJJ
-撮	⿰扌最	扌 最	UFDJ
-撬	⿰扌毳	扌 毳	UJDJ
-播	⿰扌番	扌 番	UJJD
-擒	⿰扌禽	扌 禽	UJDJ
-墩	⿰土敦	土 敦	EJJJ
-撞	⿰扌童	扌 童	UJJJ
-撤	⿰扌𰕎	扌	UDJJ
-增	⿰土曾	土 曾	EJJD
-撰	⿰扌巽	扌 巽	UJJJ
-聪	⿰耳总	耳 总	LJJJ
-鞋	⿰革圭	革 圭	JEJJ
-鞍	⿰革安	革 安	JJJJ
-蕉	⿱艹焦	艹 焦	EJJJ
-蕊	⿱艹惢	艹 惢	EFJJ
-蔬	⿱艹疏	艹 疏	EJJJ
-蕴	⿱艹缊	艹 缊	EJJJ
-横	⿰木黄	木 黄	EJJJ
-槽	⿰木曹	木 曹	EJJD
-樱	⿰木婴	木 婴	EJDJ
-橡	⿰木象	木 象	EJDJ
-樟	⿰木章	木 章	EJJJ
-橄	⿰木敢	木 敢	EJJJ
-敷	⿰旉攵	旉 攵	JOJJ
-豌	⿰豆宛	豆 宛	JJJJ
-飘	⿰票风	票 风	DJJJ
+褪	⿰衤退	衤 辶 艮	UORJ
+谱	⿰讠普	讠 丷 一 丨 丨 丷 一 日	YQCD
+隧	⿰阝遂	阝 辶 丷 一 丿 丿 丿 ㇁ 丿 乀	OOSJ
+嫩	⿰女敕	女 十 口 人 攵	XEOJ
+翠	⿱羽卒	羽 亠 人 人 十	PWEJ
+熊	⿱能灬	厶 ⺝ 匕 匕 灬	OVOJ
+凳	⿱登几	㇇ 丶 乀 丿 丿 一 口 䒑 几	JSMJ
+骡	⿰马累	马 田 糸	XTPJ
+缩	⿰纟宿	纟 宀 亻 一 丿 日	PMCJ
+慧	⿱彗心	丰 丰 コ 一 心	EEIJ
+撵	⿰扌辇	扌 夫 夫 车	UXNJ
+撕	⿰扌斯	扌 艹 一 二 八 斤	UEBJ
+撒	⿰扌散	扌 艹 一 ⺝ 攵	UEOJ
+撩	⿰扌尞	扌 大 丷 日 小	UXSJ
+趣	⿺走取	走 耳 又	OLXJ
+趟	⿺走尚	走 丶 丨 丿 冂 口	OSTJ
+撑	⿰扌掌	扌 丶 丨 丿 冖 口 手	USUJ
+撮	⿰扌最	扌 日 耳 又	UCXJ
+撬	⿰扌毳	扌 丿 乚 一 一 丿 乚 一 一 丿 乚 一 一	UAQJ
+播	⿰扌番	扌 丿 米 田	UATD
+擒	⿰扌禽	扌 人 亠 凵 乂 厶 冂	UZTJ
+墩	⿰土敦	土 亠 口 子 攵	EWOJ
+撞	⿰扌童	扌 立 里	ULLJ
+撤	⿰扌𰕎	扌 亠 厶 ⺝ 攵	UWOJ
+增	⿰土曾	土 丷 囗 丶 丨 丿 日	EQCD
+撰	⿰扌巽	扌 巳 巳 艹 一 八	UTZJ
+聪	⿰耳总	耳 丷 口 心	LQIJ
+鞋	⿰革圭	廿 中 一 圭	ETEJ
+鞍	⿰革安	廿 中 一 宀 女	ETXJ
+蕉	⿱艹焦	艹 隹 灬	EVOJ
+蕊	⿱艹惢	艹 心 心 心	EIIJ
+蔬	⿱艹疏	艹 了 一 丨 一 厶 一 丨 儿	ETZJ
+蕴	⿱艹缊	艹 纟 日 皿	EPTJ
+横	⿰木黄	木 艹 一 由 八	EEZJ
+槽	⿰木曹	木 艹 日 日	EECD
+樱	⿰木婴	木 贝 贝 女	EVXJ
+橡	⿰木象	木 ⺈ 丿 口 丿 丿 ㇁ 丿 乀	EBSJ
+樟	⿰木章	木 立 日 十	ELEJ
+橄	⿰木敢	木 𠃍 耳 攵	EJOJ
+敷	⿰旉攵	十 ⺝ 丶 方 攵	EVOJ
+豌	⿰豆宛	一 口 䒑 宀 夕 㔾	QTTJ
+飘	⿰票风	一 丨 丨 口 示 几 乂	QWXJ
 醋	⿰酉昔	酉 昔	TCDJ
-醇	⿰酉享	酉 享	TJJJ
-醉	⿰酉卒	酉 卒	TJJJ
-磕	⿰石盍	石 盍	LJJJ
-磊	⿱石砳	石 砳	LJJJ
-磅	⿰石旁	石 旁	LJJJ
-碾	⿰石展	石 展	LJJJ
-震	⿱雨辰	雨 辰	MJJJ
+醇	⿰酉享	酉 亠 口 子	TWZJ
+醉	⿰酉卒	酉 亠 人 人 十	TWEJ
+磕	⿰石盍	石 土 厶 皿	LETJ
+磊	⿱石砳	石 石 石	LLLJ
+磅	⿰石旁	石 亠 丷 冖 方	LWMJ
+碾	⿰石展	石 尸 艹 一 卜 丿	LMAJ
+震	⿱雨辰	雨 厂 二 卜 丿	MMAJ
 霄	⿱雨肖	雨 肖	MIJJ
-霉	⿱雨每	雨 每	MJJJ
-瞒	⿰目𬜯	目	VJJJ
-题	⿺是页	是 页	FCFJ
-暴	⿱日㳟	日 㳟	CJFJ
-瞎	⿰目害	目 害	VJJD
-嘻	⿰口喜	口 喜	TJFJ
-嘶	⿰口斯	口 斯	TJFJ
-嘲	⿰口朝	口 朝	TJFJ
-嘹	⿰口尞	口 尞	TJFJ
-影	⿰景彡	景 彡	FAFJ
-踢	⿰𧾷易	易	FFJJ
-踏	⿰𧾷沓	沓	JFJJ
-踩	⿰𧾷采	采	JFJJ
-踪	⿰𧾷宗	宗	JFJJ
-蝶	⿰虫枼	虫 枼	TJFJ
-蝴	⿰虫胡	虫 胡	TJFJ
-蝠	⿰虫畐	虫 畐	TJFJ
+霉	⿱雨每	雨 丿 一 ⺀ 一	MAQJ
+瞒	⿰目𬜯	目 艹 一 人 人 冂	VETJ
+题	⿺是页	日 一 人 丨 一 页	CQCJ
+暴	⿱日㳟	日 艹 一 八 冫 亅 丶 丿	CEAJ
+瞎	⿰目害	目 宀 丰 口	VMTD
+嘻	⿰口喜	口 士 口 䒑 口	TETJ
+嘶	⿰口斯	口 艹 一 二 八 斤	TEBJ
+嘲	⿰口朝	口 十 日 十 月	TEIJ
+嘹	⿰口尞	口 大 丷 日 小	TXSJ
+影	⿰景彡	日 京 彡	CMAJ
+踢	⿰𧾷易	口 止 日 勹 丿 丿	TOAJ
+踏	⿰𧾷沓	口 止 ㇇ 亅 丶 丿 日	TOCJ
+踩	⿰𧾷采	口 止 丿 丶 丷 木	TOEJ
+踪	⿰𧾷宗	口 止 宀 示	TOYJ
+蝶	⿰虫枼	虫 𠃊 凵 一 木	TJEJ
+蝴	⿰虫胡	虫 古 月	TEIJ
+蝠	⿰虫畐	虫 一 口 田	TQTJ
 蝎	⿰虫曷	虫 曷	TCFJ
-蝌	⿰虫科	虫 科	TJFJ
-蝗	⿰虫皇	虫 皇	TJFJ
-蝙	⿰虫扁	虫 扁	TJFJ
-嘿	⿰口黑	口 黑	TFFJ
-嘱	⿰口属	口 属	TJFJ
-幢	⿰巾童	巾 童	TJJJ
-墨	⿱黑土	黑 土	FEFJ
-镇	⿰钅真	钅 真	EJJJ
-镐	⿰钅高	钅 高	EJJJ
-镑	⿰钅旁	钅 旁	EJJJ
-靠	⿱告非	告 非	JVJJ
-稽	⿰禾⿱尤旨	禾 尤 旨	RJGJ
-稻	⿰禾舀	禾 舀	RJJJ
-黎	⿱𥝢𱥯		JJJJ
-稿	⿰禾高	禾 高	RJJJ
-稼	⿰禾家	禾 家	RJJJ
-箱	⿱𥫗相	相	JJJJ
-篓	⿱𥫗娄	娄	JJJJ
-箭	⿱𥫗前	前	JJJJ
-篇	⿱𥫗扁	扁	JJJJ
-僵	⿰亻畺	亻 畺	ZJJJ
-躺	⿰身尚	身 尚	JJJJ
-僻	⿰亻辟	亻 辟	ZJJJ
-德	⿰彳𢛳	彳	AJJJ
-艘	⿰舟叟	舟 叟	IJJJ
-膝	⿰月桼	月 桼	IJJJ
-膛	⿰月堂	月 堂	IJJJ
+蝌	⿰虫科	虫 禾 十 ⺀	TRWJ
+蝗	⿰虫皇	虫 白 王	TCEJ
+蝙	⿰虫扁	虫 户 冂 艹	TMEJ
+嘿	⿰口黑	口 丨 一 囗 丷 一 灬	TWOJ
+嘱	⿰口属	口 尸 丿 中 冂 一 丶	TMSJ
+幢	⿰巾童	巾 立 里	TLLJ
+墨	⿱黑土	丨 一 囗 丷 一 灬 土	WQEJ
+镇	⿰钅真	钅 十 冂 一 三 八	EEZJ
+镐	⿰钅高	钅 亠 口 冂 口	EWTJ
+镑	⿰钅旁	钅 亠 丷 冖 方	EWMJ
+靠	⿱告非	丨 一 丿 一 口 非	WQVJ
+稽	⿰禾⿱尤旨	禾 丿 乚 一 丶 匕 日	RACJ
+稻	⿰禾舀	禾 丿 丶 丷 一 一	RAQJ
+黎	⿱𥝢𱥯	禾 勹 丿 人 冫 亅 丶 丿	RZAJ
+稿	⿰禾高	禾 亠 口 冂 口	RWTJ
+稼	⿰禾家	禾 宀 一 丿 丿 丿 ㇁ 丿 乀	RMSJ
+箱	⿱𥫗相	丿 一 丶 丿 一 丶 木 目	AQVJ
+篓	⿱𥫗娄	丿 一 丶 丿 一 丶 米 女	AQXJ
+箭	⿱𥫗前	丿 一 丶 丿 一 丶 䒑 月 刂	AQBJ
+篇	⿱𥫗扁	丿 一 丶 丿 一 丶 户 冂 艹	AQEJ
+僵	⿰亻畺	亻 一 田 一 田 一	ZQQJ
+躺	⿰身尚	丿 冂 丿 二 一 丶 丨 丿 冂 口	ATTJ
+僻	⿰亻辟	亻 尸 口 立 十	ZMEJ
+德	⿰彳𢛳	彳 十 罒 一 心	AEIJ
+艘	⿰舟叟	舟 丨 一 一 又	IWXJ
+膝	⿰月桼	月 木 人 冫 亅 丶 丿	IEAJ
+膛	⿰月堂	月 丶 丨 丿 冖 口 土	ISEJ
 鲤	⿰鱼里	鱼 里	PLJJ
-鲫	⿰鱼即	鱼 即	PJJJ
-熟	⿱孰灬	孰 灬	JOJJ
-摩	⿸麻手	麻 手	JUJJ
-褒	⿴衣保	衣 保	IJJJ
-瘪	⿸疒⿱自仑	疒 自 仑	MJJJ
-瘤	⿸疒留	疒 留	MJJJ
-瘫	⿸疒难	疒 难	MJJJ
-凛	⿰冫禀	冫 禀	SJJJ
-颜	⿰彦页	彦 页	JCJJ
-毅	⿰豙殳	豙 殳	JOJJ
-糊	⿰米胡	米 胡	SJJJ
-遵	⿺辶尊	辶 尊	OJJJ
-憋	⿱敝心	敝 心	JIJJ
-潜	⿰氵替	氵 替	IJJJ
-澎	⿰氵彭	氵 彭	IJJJ
-潮	⿰氵朝	氵 朝	IJJJ
-潭	⿰氵覃	氵 覃	IJJJ
-鲨	⿱沙鱼	沙 鱼	JPJJ
-澳	⿰氵奥	氵 奥	IJJJ
-潘	⿰氵番	氵 番	IJJJ
-澈	⿰淯攵	淯 攵	JOJJ
-澜	⿰氵阑	氵 阑	IJJJ
-澄	⿰氵登	氵 登	IJJJ
-懂	⿰忄董	忄 董	IJJJ
-憔	⿰忄焦	忄 焦	IJFJ
-懊	⿰忄奥	忄 奥	IJJJ
-憎	⿰忄曾	忄 曾	IJFJ
-额	⿰客页	客 页	JCJJ
-翩	⿰扁羽	扁 羽	JPJH
-褥	⿰衤辱	衤 辱	UJJJ
-谴	⿰讠遣	讠 遣	YFJJ
-鹤	⿰隺鸟	隺 鸟	JTJJ
-憨	⿱敢心	敢 心	JIJJ
-慰	⿱尉心	尉 心	JIJJ
-劈	⿱辟刀	辟 刀	JBJJ
-履	⿸尸復	尸 復	MJJD
-豫	⿰予象	予 象	JJJJ
-缭	⿰纟尞	纟 尞	PJJJ
-撼	⿰扌感	扌 感	UJJJ
-擂	⿰扌雷	扌 雷	UJDJ
-操	⿰扌喿	扌 喿	UFJJ
-擅	⿰扌亶	扌 亶	UJDJ
-燕	⿳廿⿴北口灬	廿 北 口 灬	RJOJ
-蕾	⿱艹雷	艹 雷	EJJD
-薯	⿱艹署	艹 署	EFJJ
-薛	⿱艹𳄔	艹	EJFJ
-薇	⿱艹微	艹 微	EJJJ
-擎	⿱敬手	敬 手	JUJJ
-薪	⿱艹新	艹 新	EJJJ
-薄	⿱艹溥	艹 溥	EJJJ
-颠	⿰真页	真 页	JCJJ
-翰	⿸倝羽	倝 羽	JPJJ
-噩	⿻𪡅吅	吅	JJJJ
-橱	⿰木厨	木 厨	EJDJ
-橙	⿰木登	木 登	EJJJ
-橘	⿰木矞	木 矞	EJDJ
-整	⿱敕正	敕 正	JEJJ
-融	⿰鬲虫	鬲 虫	JTJJ
-瓢	⿰票瓜	票 瓜	DJJJ
-醒	⿰酉星	酉 星	TFJJ
+鲫	⿰鱼即	鱼 巳 一 丶 卩	PTTJ
+熟	⿱孰灬	亠 口 子 丿 ㇈ 丶 灬	WTOJ
+摩	⿸麻手	广 林 手	MEUJ
+褒	⿴衣保	衣 亻 口 木	IZEJ
+瘪	⿸疒⿱自仑	疒 丿 目 人 匕	MABJ
+瘤	⿸疒留	疒 乀 刀 田	MSTJ
+瘫	⿸疒难	疒 又 隹	MXVJ
+凛	⿰冫禀	冫 亠 回 示	SWYJ
+颜	⿰彦页	亠 丷 厂 彡 页	WQCJ
+毅	⿰豙殳	亠 丷 一 丿 丿 丿 ㇁ 丿 乀 殳	WQOJ
+糊	⿰米胡	米 古 月	SEIJ
+遵	⿺辶尊	辶 丷 酉 寸	OQUJ
+憋	⿱敝心	丶 丨 丿 冂 儿 攵 心	SWIJ
+潜	⿰氵替	氵 夫 夫 日	IXCJ
+澎	⿰氵彭	氵 士 口 䒑 彡	IEAJ
+潮	⿰氵朝	氵 十 日 十 月	IEIJ
+潭	⿰氵覃	氵 一 丨 丨 口 日 十	IQEJ
+鲨	⿱沙鱼	氵 少 鱼	ISPJ
+澳	⿰氵奥	氵 丿 冂 米 大	IAXJ
+潘	⿰氵番	氵 丿 米 田	IATJ
+澈	⿰淯攵	氵 亠 厶 ⺝ 攵	IWOJ
+澜	⿰氵阑	氵 门 十 囗 丷 人	ITZJ
+澄	⿰氵登	氵 ㇇ 丶 乀 丿 丿 一 口 䒑	IJQJ
+懂	⿰忄董	忄 艹 丿 土 日 一	IEQJ
+憔	⿰忄焦	忄 隹 灬	IVOJ
+懊	⿰忄奥	忄 丿 冂 米 大	IAXJ
+憎	⿰忄曾	忄 丷 囗 丶 丨 丿 日	IQCJ
+额	⿰客页	宀 各 页	MTCJ
+翩	⿰扁羽	户 冂 艹 羽	MTPH
+褥	⿰衤辱	衤 厂 二 卜 丿 寸	UMUJ
+谴	⿰讠遣	讠 辶 中 一 㠯	YOTJ
+鹤	⿰隺鸟	丿 冖 丨 亠 丨 二 一 鸟	AMTJ
+憨	⿱敢心	𠃍 耳 攵 心	JLIJ
+慰	⿱尉心	尸 示 寸 心	MYIJ
+劈	⿱辟刀	尸 口 立 十 刀	MTBJ
+履	⿸尸復	尸 彳 丿 一 日 夂	MAOD
+豫	⿰予象	乛 丶 乛 亅 ⺈ 丿 口 丿 丿 ㇁ 丿 乀	JSSJ
+缭	⿰纟尞	纟 大 丷 日 小	PXSJ
+撼	⿰扌感	扌 ㇂ 厂 丿 丶 一 口 心	UJIJ
+擂	⿰扌雷	扌 雨 田	UMTJ
+操	⿰扌喿	扌 口 口 口 木	UTEJ
+擅	⿰扌亶	扌 亠 回 日 一	UWQJ
+燕	⿳廿⿴北口灬	廿 二 丨 匕 口 灬	EQOJ
+蕾	⿱艹雷	艹 雨 田	EMTD
+薯	⿱艹署	艹 罒 者	EVYJ
+薛	⿱艹𳄔	艹 丿 㠯 立 十	EAEJ
+薇	⿱艹微	艹 彳 山 一 几 攵	EAOJ
+擎	⿱敬手	艹 勹 口 攵 手	EZUJ
+薪	⿱艹新	艹 立 亅 一 八 斤	ELBJ
+薄	⿱艹溥	艹 氵 十 ⺝ 丶 寸	EIUJ
+颠	⿰真页	十 冂 一 三 八 页	ETCJ
+翰	⿸倝羽	十 日 十 人 羽	ECPJ
+噩	⿻𪡅吅	一 丨 一 口 口 一 口 口	QWTJ
+橱	⿰木厨	木 厂 一 口 䒑 寸	EMUJ
+橙	⿰木登	木 ㇇ 丶 乀 丿 丿 一 口 䒑	EJQJ
+橘	⿰木矞	木 乛 丶 乛 亅 丿 冂 八 口	EJTJ
+整	⿱敕正	十 口 人 攵 正	ETEJ
+融	⿰鬲虫	一 口 冂 䒑 丨 虫	QTTJ
+瓢	⿰票瓜	一 丨 丨 口 示 𠂆 厶 乀	QWSJ
+醒	⿰酉星	酉 日 生	TCRJ
 霍	⿱雨隹	雨 隹	MVJJ
-霎	⿱雨妾	雨 妾	MJJJ
-辙	⿰车𰕎	车	NDJJ
-冀	⿱北異	北 異	JFJJ
-餐	⿱𣦼食	食	JJDJ
-嘴	⿰口觜	口 觜	TJFJ
-踱	⿰𧾷度	度	JFJJ
-蹄	⿰𧾷帝	帝	JFJF
-蹂	⿰𧾷柔	柔	JFJJ
+霎	⿱雨妾	雨 立 女	MLXJ
+辙	⿰车𰕎	车 亠 厶 ⺝ 攵	NWOJ
+冀	⿱北異	二 丨 匕 田 艹 一 八	QWZJ
+餐	⿱𣦼食	歺 又 人 丶 艮	OXRJ
+嘴	⿰口觜	口 止 匕 ⺈ ⺆ 丨 二	TOQJ
+踱	⿰𧾷度	口 止 广 廿 又	TOXJ
+蹄	⿰𧾷帝	口 止 丶 一 丷 冖 巾	TOTF
+蹂	⿰𧾷柔	口 止 乛 丶 乛 亅 丿 木	TOEJ
 蟆	⿰虫莫	虫 莫	TEFJ
-螃	⿰虫旁	虫 旁	TJFJ
-器	⿱哭吅	哭 吅	FJFJ
-噪	⿰口喿	口 喿	TFFJ
-鹦	⿰婴鸟	婴 鸟	JTJJ
-赠	⿰贝曾	贝 曾	VJJJ
-默	⿰黑犬	黑 犬	FJFJ
-黔	⿰黑今	黑 今	FJFJ
-镜	⿰钅竟	钅 竟	EJJJ
-赞	⿱兟贝	兟 贝	JVJJ
-穆	⿰禾㣎	禾 㣎	RJJJ
-篮	⿱𥫗监	监	FJJJ
-篡	⿱𮅕厶	厶	OJDJ
-篷	⿱𥫗逢	逢	JJDJ
-篱	⿱𥫗离	离	JJDJ
-儒	⿰亻需	亻 需	ZJJJ
-邀	⿺辶敫	辶 敫	OJJJ
-衡	⿰彳𩶷	彳	AJJJ
-膨	⿰月彭	月 彭	IJJJ
-雕	⿰周隹	周 隹	JVJJ
+螃	⿰虫旁	虫 亠 丷 冖 方	TWMJ
+器	⿱哭吅	口 口 大 丶 口 口	TTTJ
+噪	⿰口喿	口 口 口 口 木	TTEJ
+鹦	⿰婴鸟	贝 贝 女 鸟	VVTJ
+赠	⿰贝曾	贝 丷 囗 丶 丨 丿 日	VQCJ
+默	⿰黑犬	丨 一 囗 丷 一 灬 大 丶	WQSJ
+黔	⿰黑今	丨 一 囗 丷 一 灬 人 丶 𠃍	WQJJ
+镜	⿰钅竟	钅 立 日 儿	ELZJ
+赞	⿱兟贝	丨 一 丿 一 儿 丨 一 丿 一 儿 贝	WQVJ
+穆	⿰禾㣎	禾 白 小 彡	RCAJ
+篮	⿱𥫗监	丿 一 丶 丿 一 丶 丨 丨 丿 一 丶 皿	AQTJ
+篡	⿱𮅕厶	丿 一 丶 丿 一 丶 目 大 厶	AQOJ
+篷	⿱𥫗逢	丿 一 丶 丿 一 丶 辶 夂 丰	AQEJ
+篱	⿱𥫗离	丿 一 丶 丿 一 丶 亠 凵 乂 厶 冂	AQTJ
+儒	⿰亻需	亻 雨 一 丿 冂 丨 丨	ZMWJ
+邀	⿺辶敫	辶 白 方 攵	OCOJ
+衡	⿰彳𩶷	彳 ⺈ 田 大 一 丁	ABEJ
+膨	⿰月彭	月 士 口 䒑 彡	IEAJ
+雕	⿰周隹	⺆ 土 口 隹	TEVJ
 鲸	⿰鱼京	鱼 京	PMJJ
-磨	⿸麻石	麻 石	JLJJ
-瘾	⿸疒隐	疒 隐	MJJJ
-瘸	⿸疒𦙲	疒	MJJJ
-凝	⿰冫疑	冫 疑	SJJJ
-辨	⿴辡𬼀	辡	JJJJ
-辩	⿴辡讠	辡 讠	JYJJ
-糙	⿰米造	米 造	SJJJ
-糖	⿰米唐	米 唐	SJJJ
-糕	⿰米羔	米 羔	SJJJ
-燃	⿰火然	火 然	OJJJ
-濒	⿰氵频	氵 频	IJJJ
-澡	⿰氵喿	氵 喿	IFJJ
-激	⿰氵敫	氵 敫	IJJJ
-懒	⿰忄赖	忄 赖	IJFJ
-憾	⿰忄感	忄 感	IJFJ
-懈	⿰忄解	忄 解	IJFJ
-窿	⿱穴隆	穴 隆	MJJJ
-壁	⿱辟土	辟 土	JEJJ
-避	⿺辶辟	辶 辟	OJJJ
-缰	⿰纟畺	纟 畺	PJJJ
-缴	⿰纟敫	纟 敫	PJJJ
-戴	⿹𢦏異	異	FJJJ
-擦	⿰扌察	扌 察	UJDJ
-藉	⿱艹耤	艹 耤	EDJD
-鞠	⿰革匊	革 匊	JJJJ
-藏	⿱艹臧	艹 臧	EDJJ
-藐	⿱艹貌	艹 貌	EJJJ
-檬	⿰木蒙	木 蒙	EJJJ
-檐	⿰木詹	木 詹	EJJJ
-檀	⿰木亶	木 亶	EJDJ
-礁	⿰石焦	石 焦	LJJJ
-磷	⿰石粦	石 粦	LJJJ
-霜	⿱雨相	雨 相	MJDJ
-霞	⿱雨叚	雨 叚	MJJJ
-瞭	⿰目尞	目 尞	VJJJ
-瞧	⿰目焦	目 焦	VJJJ
-瞬	⿰目舜	目 舜	VJJJ
-瞳	⿰目童	目 童	VJJJ
-瞩	⿰目属	目 属	VJJF
-瞪	⿰目登	目 登	VJJJ
-曙	⿰日署	日 署	CFJD
-蹋	⿰𧾷𦐇		FJDJ
-蹈	⿰𧾷舀	舀	JFJJ
-螺	⿰虫累	虫 累	TFFJ
-蟋	⿰虫悉	虫 悉	TJFJ
-蟀	⿰虫率	虫 率	TJFJ
-嚎	⿰口豪	口 豪	TJFD
-赡	⿰贝詹	贝 詹	VJJJ
-穗	⿰禾惠	禾 惠	RJJJ
-魏	⿰委鬼	委 鬼	JMDJ
-簧	⿱𥫗黄	黄	JJDJ
-簇	⿱𥫗族	族	JJDJ
-繁	⿱敏糸	敏 糸	JPJJ
-徽	⿰彳𢾰	彳	AJJJ
-爵	⿳爫罒𡬠	爫 罒	JVJJ
-朦	⿰月蒙	月 蒙	IJJD
-臊	⿰月喿	月 喿	IFJJ
-鳄	⿰鱼咢	鱼 咢	PFJJ
-癌	⿸疒嵒	疒 嵒	MFJJ
-辫	⿴辡纟	辡 纟	JPJJ
-赢	⿵𣎆贝	贝	VJJJ
-糟	⿰米曹	米 曹	SJJD
-糠	⿰米康	米 康	SJJJ
-燥	⿰火喿	火 喿	OFJJ
-懦	⿰忄需	忄 需	IJFJ
-豁	⿰害谷	害 谷	JGJJ
-臀	⿱殿⺝	殿 ⺝	JVJJ
-臂	⿱辟⺝	辟 ⺝	JVJJ
-翼	⿱羽異	羽 異	PFJJ
-骤	⿰马聚	马 聚	XJJJ
-藕	⿱艹耦	艹 耦	EJJJ
-鞭	⿰革便	革 便	JJJJ
-藤	⿱艹滕	艹 滕	EJJJ
-覆	⿱覀復	覀 復	JJJJ
-瞻	⿰目詹	目 詹	VJJD
-蹦	⿰𧾷崩	崩	JFJD
-嚣	⿱𬱞吅	吅	JFJJ
-镰	⿰钅廉	钅 廉	EJJJ
-翻	⿰番羽	番 羽	JPJH
-鳍	⿰鱼耆	鱼 耆	PJJJ
-鹰	⿸䧹鸟	䧹 鸟	JTJJ
-瀑	⿰氵暴	氵 暴	IFJJ
-襟	⿰衤禁	衤 禁	UJJJ
-璧	⿱辟玉	辟 玉	JJJJ
-戳	⿰翟戈	翟 戈	JBJJ
-孽	⿱艹𫲲	艹	EJFJ
-警	⿱敬言	敬 言	JYJJ
-蘑	⿱艹磨	艹 磨	EJJJ
-藻	⿱艹澡	艹 澡	EJJJ
-攀	⿱樊手	樊 手	JUDJ
-曝	⿰日暴	日 暴	CFJJ
-蹲	⿰𧾷尊	尊	JFJJ
-蹭	⿰𧾷曾	曾	JFJJ
-蹬	⿰𧾷登	登	JFJJ
-巅	⿱山颠	山 颠	KJJJ
-簸	⿱𥫗𤿺		JDJJ
-簿	⿱𥫗溥	溥	JJJJ
-蟹	⿱解虫	解 虫	JTGJ
-颤	⿰亶页	亶 页	JCJJ
-靡	⿸麻非	麻 非	JVJJ
-癣	⿸疒鲜	疒 鲜	MJJJ
-瓣	⿴辡瓜	辡 瓜	JJJF
-羹	⿱羔美	羔 美	JJJD
-鳖	⿱敝鱼	敝 鱼	JPJJ
-爆	⿰火暴	火 暴	OFFJ
-疆	⿹彊土	彊 土	JEJJ
-鬓	⿱髟宾	髟 宾	JJJJ
-壤	⿰土襄	土 襄	EJJD
-馨	⿱殸香	殸 香	JJJD
-耀	⿰光翟	光 翟	JJJJ
-躁	⿰𧾷喿	喿	FFJJ
-蠕	⿰虫需	虫 需	TJFJ
-嚼	⿰口爵	口 爵	TJFJ
-嚷	⿰口襄	口 襄	TJFJ
-巍	⿱山魏	山 魏	KDJJ
-籍	⿱𥫗耤	耤	DJDJ
-鳞	⿰鱼粦	鱼 粦	PJJJ
-魔	⿸麻鬼	麻 鬼	JMDJ
-糯	⿰米需	米 需	SJJJ
-灌	⿰氵雚	氵 雚	IJJJ
-譬	⿱辟言	辟 言	JYJJ
-蠢	⿱春䖵	春 䖵	JJJJ
-霸	⿱雨䩗	雨 䩗	MJJJ
-露	⿱雨路	雨 路	MFJJ
-霹	⿱雨辟	雨 辟	MJJJ
-躏	⿰𧾷蔺	蔺	JFJJ
-黯	⿰黑音	黑 音	FJFJ
-髓	⿰骨遀	骨 遀	FJJD
-赣	⿰章⿱夂贡	章 夂 贡	JOJJ
-囊	⿳𰀉冖𱔞	冖	MJJD
-镶	⿰钅襄	钅 襄	EJJJ
-瓤	⿰襄瓜	襄 瓜	JJJJ
-罐	⿰缶雚	缶 雚	JJJJ
-矗	⿱直⿰直直	直 直 直	JJJJ
+磨	⿸麻石	广 林 石	MELJ
+瘾	⿸疒隐	疒 阝 ⺈ コ 一 心	MOIJ
+瘸	⿸疒𦙲	疒 力 口 肉	MNIJ
+凝	⿰冫疑	冫 匕 矢 乛 丶 乛 人 丨 一	SBQJ
+辨	⿴辡𬼀	立 十 立 十 丿 丶	LESJ
+辩	⿴辡讠	立 十 立 十 讠	LEYJ
+糙	⿰米造	米 辶 丨 一 丿 一 口	SOTJ
+糖	⿰米唐	米 广 丨 コ 一 口	SMTJ
+糕	⿰米羔	米 丷 王 灬	SQOJ
+燃	⿰火然	火 丿 ㇇ ⺀ 大 丶 灬	OAOJ
+濒	⿰氵频	氵 止 丿 丨 丿 页	IOCJ
+澡	⿰氵喿	氵 口 口 口 木	ITEJ
+激	⿰氵敫	氵 白 方 攵	ICOJ
+懒	⿰忄赖	忄 十 口 人 ⺈ 贝	IEVJ
+憾	⿰忄感	忄 ㇂ 厂 丿 丶 一 口 心	IJIJ
+懈	⿰忄解	忄 ⺈ ⺆ 丨 二 刀 牛	IBNJ
+窿	⿱穴隆	穴 阝 夂 一 生	MORJ
+壁	⿱辟土	尸 口 立 十 土	MTEJ
+避	⿺辶辟	辶 尸 口 立 十	OMEJ
+缰	⿰纟畺	纟 一 田 一 田 一	PQQJ
+缴	⿰纟敫	纟 白 方 攵	PCOJ
+戴	⿹𢦏異	戈 十 田 艹 一 八	BEZJ
+擦	⿰扌察	扌 宀 丿 ㇇ ⺀ 乛 丶 示	UMYJ
+藉	⿱艹耤	艹 丰 人 昔	EECD
+鞠	⿰革匊	廿 中 一 勹 米	ETSJ
+藏	⿱艹臧	艹 𠃊 一 丿 ㇂ 厂 丿 丶 臣	EJLJ
+藐	⿱艹貌	艹 丿 丶 丶 丿 丿 丿 ㇁ 白 儿	EAZJ
+檬	⿰木蒙	木 艹 冖 二 丿 丿 丿 ㇁ 丿 乀	EESJ
+檐	⿰木詹	木 ⺈ 厂 八 言	EBYJ
+檀	⿰木亶	木 亠 回 日 一	EWQJ
+礁	⿰石焦	石 隹 灬	LVOJ
+磷	⿰石粦	石 米 夕 十 𠃊	LSJJ
+霜	⿱雨相	雨 木 目	MEVJ
+霞	⿱雨叚	雨 尸 二 コ 又	MMXJ
+瞭	⿰目尞	目 大 丷 日 小	VXSJ
+瞧	⿰目焦	目 隹 灬	VVOJ
+瞬	⿰目舜	目 丿 丶 丷 冖 夕 十 𠃊	VAJJ
+瞳	⿰目童	目 立 里	VLLJ
+瞩	⿰目属	目 尸 丿 中 冂 一 丶	VMSF
+瞪	⿰目登	目 ㇇ 丶 乀 丿 丿 一 口 䒑	VJQJ
+曙	⿰日署	日 罒 者	CVYD
+蹋	⿰𧾷𦐇	口 止 日 羽	TOPJ
+蹈	⿰𧾷舀	口 止 丿 丶 丷 一 一	TOQJ
+螺	⿰虫累	虫 田 糸	TTPJ
+蟋	⿰虫悉	虫 丿 米 心	TAIJ
+蟀	⿰虫率	虫 亠 冫 幺 丿 丶 十	TWEJ
+嚎	⿰口豪	口 亠 口 冖 一 丿 丿 丿 ㇁ 丿 乀	TWSD
+赡	⿰贝詹	贝 ⺈ 厂 八 言	VBYJ
+穗	⿰禾惠	禾 十 日 厶 心	REIJ
+魏	⿰委鬼	禾 女 鬼	RXMJ
+簧	⿱𥫗黄	丿 一 丶 丿 一 丶 艹 一 由 八	AQZJ
+簇	⿱𥫗族	丿 一 丶 丿 一 丶 方 丿 一 矢	AQXJ
+繁	⿱敏糸	丿 一 ⺀ 一 攵 糸	AQPJ
+徽	⿰彳𢾰	彳 山 丿 糸 攵	AKOJ
+爵	⿳爫罒𡬠	丿 丶 丷 罒 巳 一 丶 寸	ASUJ
+朦	⿰月蒙	月 艹 冖 二 丿 丿 丿 ㇁ 丿 乀	IESD
+臊	⿰月喿	月 口 口 口 木	ITEJ
+鳄	⿰鱼咢	鱼 口 口 二 ㇉	PTJJ
+癌	⿸疒嵒	疒 口 口 口 山	MTKJ
+辫	⿴辡纟	立 十 立 十 纟	LEPJ
+赢	⿵𣎆贝	亠 𠃊 口 月 几 丶 贝	WJVJ
+糟	⿰米曹	米 艹 日 日	SECD
+糠	⿰米康	米 广 丨 コ 一 冫 丿 丶	SMSJ
+燥	⿰火喿	火 口 口 口 木	OTEJ
+懦	⿰忄需	忄 雨 一 丿 冂 丨 丨	IMWJ
+豁	⿰害谷	宀 丰 口 八 人 口	METJ
+臀	⿱殿⺝	尸 艹 一 八 殳 ⺝	MEVJ
+臂	⿱辟⺝	尸 口 立 十 ⺝	MTVJ
+翼	⿱羽異	羽 田 艹 一 八	PTZJ
+骤	⿰马聚	马 耳 又 丿 丿 丿 卜 丿	XLAJ
+藕	⿱艹耦	艹 丰 人 丨 日 冂 一 丶	EESJ
+鞭	⿰革便	廿 中 一 亻 一 丿 日 乀	ETSJ
+藤	⿱艹滕	艹 月 火 二 冫 亅 丶 丿	EIAJ
+覆	⿱覀復	一 丨 丨 口 彳 丿 一 日 夂	QWOJ
+瞻	⿰目詹	目 ⺈ 厂 八 言	VBYD
+蹦	⿰𧾷崩	口 止 山 月 月	TOID
+嚣	⿱𬱞吅	口 口 页 口 口	TTTJ
+镰	⿰钅廉	钅 广 䒑 丨 丨 コ 一 八	EMZJ
+翻	⿰番羽	丿 米 田 羽	ASPH
+鳍	⿰鱼耆	鱼 丿 一 十 匕 日	PACJ
+鹰	⿸䧹鸟	广 亻 隹 鸟	MZTJ
+瀑	⿰氵暴	氵 日 艹 一 八 冫 亅 丶 丿	ICAJ
+襟	⿰衤禁	衤 林 示	UEYJ
+璧	⿱辟玉	尸 口 立 十 一 土 丶	MTSJ
+戳	⿰翟戈	羽 隹 戈	PVBJ
+孽	⿱艹𫲲	艹 丿 㠯 立 十 子	EAZJ
+警	⿱敬言	艹 勹 口 攵 言	EZYJ
+蘑	⿱艹磨	艹 广 林 石	EMLJ
+藻	⿱艹澡	艹 氵 口 口 口 木	EIEJ
+攀	⿱樊手	木 乂 乂 木 大 手	EXUJ
+曝	⿰日暴	日 日 艹 一 八 冫 亅 丶 丿	CCAJ
+蹲	⿰𧾷尊	口 止 丷 酉 寸	TOUJ
+蹭	⿰𧾷曾	口 止 丷 囗 丶 丨 丿 日	TOCJ
+蹬	⿰𧾷登	口 止 ㇇ 丶 乀 丿 丿 一 口 䒑	TOQJ
+巅	⿱山颠	山 十 冂 一 三 八 页	KECJ
+簸	⿱𥫗𤿺	丿 一 丶 丿 一 丶 艹 一 二 八 皮	AQMJ
+簿	⿱𥫗溥	丿 一 丶 丿 一 丶 氵 十 ⺝ 丶 寸	AQUJ
+蟹	⿱解虫	⺈ ⺆ 丨 二 刀 牛 虫	BTTJ
+颤	⿰亶页	亠 回 日 一 页	WTCJ
+靡	⿸麻非	广 林 非	MEVJ
+癣	⿸疒鲜	疒 鱼 羊	MPXJ
+瓣	⿴辡瓜	立 十 立 十 𠂆 厶 乀	LESF
+羹	⿱羔美	丷 王 灬 丷 王 大	QEXD
+鳖	⿱敝鱼	丶 丨 丿 冂 儿 攵 鱼	SWPJ
+爆	⿰火暴	火 日 艹 一 八 冫 亅 丶 丿	OCAJ
+疆	⿹彊土	弓 一 田 一 田 一 土	BQEJ
+鬓	⿱髟宾	厂 二 一 厶 彡 宀 斤 一 八	MQZJ
+壤	⿰土襄	土 亠 口 口 艹 一 一 乀 丿	EWAD
+馨	⿱殸香	士 尸 丨 殳 禾 日	EMCD
+耀	⿰光翟	丶 丨 丿 一 儿 羽 隹	SWVJ
+躁	⿰𧾷喿	口 止 口 口 口 木	TOEJ
+蠕	⿰虫需	虫 雨 一 丿 冂 丨 丨	TMWJ
+嚼	⿰口爵	口 丿 丶 丷 罒 巳 一 丶 寸	TAUJ
+嚷	⿰口襄	口 亠 口 口 艹 一 一 乀 丿	TWAJ
+巍	⿱山魏	山 禾 女 鬼	KRMJ
+籍	⿱𥫗耤	丿 一 丶 丿 一 丶 丰 人 昔	AQCJ
+鳞	⿰鱼粦	鱼 米 夕 十 𠃊	PSJJ
+魔	⿸麻鬼	广 林 鬼	MEMJ
+糯	⿰米需	米 雨 一 丿 冂 丨 丨	SMWJ
+灌	⿰氵雚	氵 艹 口 口 隹	IEVJ
+譬	⿱辟言	尸 口 立 十 言	MTYJ
+蠢	⿱春䖵	人 三 日 虫 虫	ZQTJ
+霸	⿱雨䩗	雨 廿 中 一 月	MEIJ
+露	⿱雨路	雨 口 止 各	MTTJ
+霹	⿱雨辟	雨 尸 口 立 十	MMEJ
+躏	⿰𧾷蔺	口 止 艹 门 隹	TOVJ
+黯	⿰黑音	丨 一 囗 丷 一 灬 立 日	WQCJ
+髓	⿰骨遀	冂 𠃍 冂 ⺝ 辶 丿 一 工 ⺝	TJVD
+赣	⿰章⿱夂贡	立 日 十 夂 工 贝	LCVJ
+囊	⿳𰀉冖𱔞	十 口 冖 口 口 艹 一 一 乀 丿	ETAD
+镶	⿰钅襄	钅 亠 口 口 艹 一 一 乀 丿	EWAJ
+瓤	⿰襄瓜	亠 口 口 艹 一 一 乀 丿 𠂆 厶 乀	WTSJ
+罐	⿰缶雚	丿 一 十 凵 艹 口 口 隹	AQVJ
+矗	⿱直⿰直直	十 冂 一 三 十 冂 一 三 十 冂 一 三	ETQJ

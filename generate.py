@@ -12,18 +12,18 @@ ROOTS = {
     "Q": ["一", "二", "三", "丷", "䒑"],
     "W": ["丨", "亅", "亠", "⺀"],
     "E": ["十", "土", "士", "工", "王", "丁", "干", "丰", "正", "木", "艹", "钅", "古", "圭", "莫", "林", "廿", "卅", "卌", "廾"],
-    "R": ["廿", "卅", "卌", "廾", "生", "禾", "艮"],
+    "R": ["生", "禾", "艮"],
     "A": ["丿", "彳", "彡"],
     "S": ["丶", "冫", "米", "卜", "占", "小", "少", "云", "乀"],
     "Z": ["人", "亻", "入", "八", "勹", "儿", "犭", "饣", "子", "令"],
-    "X": ["大", "夫", "夭", "又", "久", "女", "马", "分", "羊", "肖", "夕", "矢", "交", "尧", "歹", "夲", "乂"],
-    "T": ["口", "囗", "冂", "田", "回", "虫", "巾", "门", "皿", "鸟", "酉", "由", "中", "合", "佥", "可", "各", "各"],
+    "X": ["大", "夫", "夭", "又", "久", "女", "马", "分", "羊", "夕", "矢", "交", "尧", "歹", "夲", "乂"],
+    "T": ["口", "囗", "冂", "田", "回", "虫", "巾", "门", "皿", "鸟", "酉", "由", "中", "合", "佥", "可", "各"],
     "C": ["日", "曰", "白", "页", "昔", "曷"],
     "V": ["目", "罒", "且", "贝", "隹", "非", "青", "见", "⺝"],
-    "U": ["手", "扌", "龵", "寸", "衤", "立"],
+    "U": ["手", "扌", "龵", "寸", "衤"],
     "I": ["心", "忄", "⺗", "月", "肉", "氵", "肖", "舟", "衣"],
-    "O": ["攵", "夂", "辶", "止", "走", "歺", "阝", "火", "灬", "欠", "艮", "殳", "台", "厶"],
-    "K": ["山", "屮", "出", "九", "⺈"],
+    "O": ["攵", "夂", "辶", "止", "走", "歺", "阝", "火", "灬", "欠", "殳", "台", "厶"],
+    "K": ["山", "屮", "出", "九"],
     "L": ["石", "立", "耳", "臣", "里"],
     "M": ["厂", "广", "疒", "宀", "尸", "穴", "冖", "几", "户", "方", "包", "皮", "匚", "区", "京", "鬼", "丬", "雨"],
     "B": ["刀", "刂", "ヒ", "弓", "斤", "匕", "戈", "⺈"],
@@ -32,12 +32,56 @@ ROOTS = {
     "Y": ["言", "讠", "示", "者", "舌", "文"],
 }
 
+COMPONENT_ALIASES = {
+    "コ": "T",
+    "凵": "T",
+    "⺆": "T",
+    "㔾": "T",
+    "卩": "T",
+    "㠯": "T",
+    "凸": "T",
+    "凹": "T",
+    "己": "T",
+    "巳": "T",
+    "了": "T",
+    "𠂆": "M",
+    "乚": "J",
+    "𠃌": "J",
+    "㇂": "J",
+    "乛": "J",
+    "𠃊": "J",
+    "𠃍": "J",
+    "㇇": "J",
+    "㇉": "J",
+    "㇁": "J",
+    "㇈": "J",
+    "𠄌": "J",
+    "㇋": "J",
+    "𡿨": "J",
+    "𠃋": "J",
+    "乙": "J",
+    "𠄎": "J",
+    "𠃑": "J",
+    "㇀": "D",
+}
+
 ROOT_KEY = {}
 for key, roots in ROOTS.items():
     for root in roots:
+        if root in ROOT_KEY:
+            raise ValueError(f"Root {root!r} is assigned to multiple keys")
         ROOT_KEY[root] = key
 
-IDS_OPS = set("⿰⿱⿲⿳⿴⿵⿶⿷⿸⿹⿺⿻")
+for root, key in COMPONENT_ALIASES.items():
+    if root in ROOT_KEY:
+        raise ValueError(f"Root alias {root!r} conflicts with the root table")
+    ROOT_KEY[root] = key
+
+IDS_OPS = {
+    **{chr(codepoint): 2 for codepoint in range(0x2FF0, 0x3000)},
+    "⿲": 3,
+    "⿳": 3,
+}
 
 
 def read_primary_ids(path):
@@ -59,21 +103,65 @@ def clean_ids_sequence(sequence):
     sequence = re.sub(r"\([^)]*\)", "", sequence)
     sequence = re.sub(r"\{[^}]*\}", "", sequence)
     sequence = re.sub(r"\[[^\]]*\]", "", sequence)
-    return sequence
+    return sequence.strip()
+
+
+def parse_ids(sequence):
+    if not sequence or sequence in {"#", "?", "？"}:
+        return None
+
+    def parse_at(index):
+        if index >= len(sequence):
+            raise ValueError(f"Incomplete IDS: {sequence!r}")
+        symbol = sequence[index]
+        index += 1
+        if symbol == "#":
+            return None, index
+        arity = IDS_OPS.get(symbol)
+        if arity is None:
+            return symbol, index
+        children = []
+        for _ in range(arity):
+            child, index = parse_at(index)
+            children.append(child)
+        return (symbol, tuple(children)), index
+
+    tree, end = parse_at(0)
+    if end != len(sequence):
+        raise ValueError(f"Unexpected trailing IDS data: {sequence!r}")
+    return tree
+
+
+def expand_component(component, ids_map, visited=frozenset()):
+    if component is None:
+        return []
+    if isinstance(component, tuple):
+        roots = []
+        for child in component[1]:
+            roots.extend(expand_component(child, ids_map, visited))
+        return roots
+    if component in ROOT_KEY:
+        return [component]
+    if component in visited:
+        return [component]
+
+    component_ids = clean_ids_sequence(ids_map.get(component, ""))
+    if not component_ids or component_ids in {"#", "?", "？"}:
+        return [component]
+    nested = parse_ids(component_ids)
+    if not isinstance(nested, tuple):
+        return [component]
+    return expand_component(nested, ids_map, visited | {component})
 
 
 def extract_roots(char, ids_map):
     if char in ROOT_KEY:
         return [char]
-
     sequence = clean_ids_sequence(ids_map.get(char, ""))
-    roots = []
-    for ch in sequence:
-        if ch in IDS_OPS or ch in ".？?":
-            continue
-        if "\u2e80" <= ch <= "\u2eff" or "\u31c0" <= ch <= "\u31ef" or "\u3400" <= ch <= "\u9fff":
-            roots.append(ch)
-    return roots
+    tree = parse_ids(sequence)
+    if tree is None:
+        return [char]
+    return expand_component(tree, ids_map)
 
 
 def load_graphics(path):
@@ -125,25 +213,17 @@ def stroke_codes(char, graphics):
     return codes, codes[-1]
 
 
-def deduplicate_adjacent_roots(roots):
-    if not roots:
-        return []
-    result = [roots[0]]
-    for root in roots[1:]:
-        if root != result[-1]:
-            result.append(root)
-    return result
-
-
 def take_root_codes(char, roots):
-    roots = deduplicate_adjacent_roots(roots)
     if len(roots) >= 3:
         selected = [roots[0], roots[1], roots[-1]]
     else:
         selected = roots[:]
     codes = []
     for root in selected:
-        codes.append(ROOT_KEY.get(root, classify_root_as_stroke(root)))
+        key = ROOT_KEY.get(root)
+        if key is None:
+            raise ValueError(f"Unmapped component {root!r} in {char!r}")
+        codes.append(key)
     if len(codes) < 3:
         strokes, _ = stroke_codes(char, GRAPHICS)
         root_count = len(codes)
@@ -154,36 +234,6 @@ def take_root_codes(char, roots):
             else:
                 codes.append(strokes[0])
     return codes[:3]
-
-
-def classify_root_as_stroke(root):
-    if root in GRAPHICS:
-        strokes, _ = stroke_codes(root, GRAPHICS)
-        if strokes:
-            return strokes[0]
-    if root in {"一", "二", "三", "十", "土", "工", "王", "丁"}:
-        return "D"
-    if root in {"丨", "亅", "山", "儿", "门"}:
-        return "F"
-    if root in {"丿", "彳", "彡"}:
-        return "G"
-    if root in {"丶", "八", "八", "冫"}:
-        return "H"
-    if root in {"乚", "乙", "乛", "⺄"}:
-        return "J"
-    if root == "丶":
-        return "H"
-    if root == "丿":
-        return "G"
-    if root == "乀" or root == "㇏":
-        return "H"
-    if root in {"一", "㇀", "㇐"}:
-        return "D"
-    if root in {"丨", "亅", "㇑", "㇒", "㇓", "㇚"}:
-        return "F"
-    if root in {"𠃌", "乚", "乙", "乛", "⺄"}:
-        return "J"
-    return "J"
 
 
 def main():
@@ -219,7 +269,12 @@ def main():
 
     code_path = OUTPUT / "terui-square-code-3500.tsv"
     with code_path.open("w", encoding="utf-8", newline="") as handle:
-        writer = csv.DictWriter(handle, fieldnames=["char", "ids", "roots", "code"], delimiter="\t")
+        writer = csv.DictWriter(
+            handle,
+            fieldnames=["char", "ids", "roots", "code"],
+            delimiter="\t",
+            lineterminator="\n",
+        )
         writer.writeheader()
         writer.writerows(table)
 
@@ -230,10 +285,15 @@ def main():
 
     root_path = OUTPUT / "terui-root-table.tsv"
     with root_path.open("w", encoding="utf-8", newline="") as handle:
-        writer = csv.writer(handle, delimiter="\t")
+        writer = csv.writer(handle, delimiter="\t", lineterminator="\n")
         writer.writerow(["key", "roots"])
-        for key, roots in ROOTS.items():
-            writer.writerow([key, " ".join(roots)])
+        roots_by_key = {key: list(roots) for key, roots in ROOTS.items()}
+        for root, key in COMPONENT_ALIASES.items():
+            roots_by_key.setdefault(key, []).append(root)
+        key_order = list(ROOTS) + [key for key in "DFGHJ" if key not in ROOTS]
+        for key in key_order:
+            if key in roots_by_key:
+                writer.writerow([key, " ".join(roots_by_key[key])])
 
     duplicate_count = sum(1 for chars in duplicate_codes.values() if len(chars) > 1)
     duplicate_items = sum(len(chars) for chars in duplicate_codes.values() if len(chars) > 1)
