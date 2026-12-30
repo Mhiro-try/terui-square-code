@@ -1,7 +1,7 @@
-王	IDS=⿱一土	roots=王	root_codes=E	stroke_codes=DDFD	shape=上下	code=EDDD
-整	IDS=⿱敕正	roots=十 口 人 攵 正	root_codes=ETZOE	stroke_codes=DFDDFGHGDGJDFDFD	shape=上下	code=ETZE
-心	IDS=⿲丶⿺乚丶丶	roots=心	root_codes=I	stroke_codes=FDHH	shape=左右	code=IIII
-佛	IDS=⿰亻弗	roots=亻 丿 丨 弓	root_codes=ZAWB	stroke_codes=GFDDJFF	shape=左右	code=ZAWB
-旮	IDS=⿱九日	roots=九 日	root_codes=KC	stroke_codes=GDFJDD	shape=上下	code=KCDF
-旯	IDS=⿱日九	roots=日 九	root_codes=CK	stroke_codes=FJDDGD	shape=上下	code=CKDF
-于	IDS=⿱一𬺰	roots=一 亅 一	root_codes=QWQ	stroke_codes=DDF	shape=上下	code=QWQA
+王	IDS=⿱(一,土)	roots=王	root_codes=E	root_count=1	stroke_codes=DDFD	last_stroke=横	shape=上下	rule=1根：根+首笔+次笔+末笔	why=王(E) + 首笔横(D) + 次笔横(D) + 末笔横(D)	code=EDDD
+整	IDS=⿱(敕,正)	roots=十 口 人 攵 正	root_codes=ETZOE	root_count=5	stroke_codes=DFDDFGHGDGJDFDFD	last_stroke=横	shape=上下	rule=4根及以上：首三根+末根	why=十(E) + 口(T) + 人(Z) + 正(E)；舍去中间根：攵	code=ETZE
+心	IDS=⿲(丶,⿺(乚,丶),丶)	roots=心	root_codes=I	root_count=1	stroke_codes=FDHH	last_stroke=捺	shape=左右	rule=键名字根：根键重复四次	why=I×4（键名字根心）	code=IIII
+佛	IDS=⿰(亻,弗)	roots=亻 丿 丨 弓	root_codes=ZAWB	root_count=4	stroke_codes=GFDDJFF	last_stroke=竖	shape=左右	rule=4根及以上：首三根+末根	why=亻(Z) + 丿(A) + 丨(W) + 弓(B)	code=ZAWB
+旮	IDS=⿱(九,日)	roots=九 日	root_codes=KC	root_count=2	stroke_codes=GDFJDD	last_stroke=横	shape=上下	rule=2根：两根+末笔+字型	why=九(K) + 日(C) + 末笔横(D) + 字型上下(F)	code=KCDF
+旯	IDS=⿱(日,九)	roots=日 九	root_codes=CK	root_count=2	stroke_codes=FJDDGD	last_stroke=横	shape=上下	rule=2根：两根+末笔+字型	why=日(C) + 九(K) + 末笔横(D) + 字型上下(F)	code=CKDF
+于	IDS=⿱(一,𬺰)	roots=一 亅 一	root_codes=QWQ	root_count=3	stroke_codes=DDF	last_stroke=竖	shape=上下	rule=3根：三根+末笔×字型识别码	why=一(Q) + 亅(W) + 一(Q) + 识别码[竖×上下]=A	code=QWQA

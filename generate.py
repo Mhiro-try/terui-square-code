@@ -300,6 +300,63 @@ def structure_class(char, ids_map):
     return "杂合"
 
 
+def format_ids_tree(tree):
+    if tree is None:
+        return "?"
+    if not isinstance(tree, tuple):
+        return tree
+    operator, children = tree
+    return f"{operator}(" + ",".join(format_ids_tree(child) for child in children) + ")"
+
+
+def describe_code(char, roots, root_codes, strokes, end_stroke, structure):
+    if char in KEYNAME_ROOTS.values():
+        return "键名字根：根键重复四次", f"{root_codes[0]}×4（键名字根{char}）"
+
+    if len(roots) >= 4:
+        selected = [
+            f"{roots[0]}({root_codes[0]})",
+            f"{roots[1]}({root_codes[1]})",
+            f"{roots[2]}({root_codes[2]})",
+            f"{roots[-1]}({root_codes[-1]})",
+        ]
+        omitted = roots[3:-1]
+        explanation = " + ".join(selected)
+        if omitted:
+            explanation += f"；舍去中间根：{'、'.join(omitted)}"
+        return "4根及以上：首三根+末根", explanation
+
+    if len(roots) == 3:
+        recognizer = RECOGNIZER_KEYS[(STROKE_KEYS[end_stroke], structure)]
+        roots_text = " + ".join(
+            f"{root}({key})" for root, key in zip(roots, root_codes)
+        )
+        return (
+            "3根：三根+末笔×字型识别码",
+            f"{roots_text} + 识别码[{STROKE_KEYS[end_stroke]}×{structure}]={recognizer}",
+        )
+
+    if len(roots) == 2:
+        shape_key = STRUCTURE_KEYS[structure]
+        roots_text = " + ".join(
+            f"{root}({key})" for root, key in zip(roots, root_codes)
+        )
+        return (
+            "2根：两根+末笔+字型",
+            f"{roots_text} + 末笔{STROKE_KEYS[end_stroke]}({end_stroke})"
+            f" + 字型{structure}({shape_key})",
+        )
+
+    first = strokes[0]
+    second = strokes[1] if len(strokes) > 1 else strokes[-1]
+    return (
+        "1根：根+首笔+次笔+末笔",
+        f"{roots[0]}({root_codes[0]}) + 首笔{STROKE_KEYS[first]}({first})"
+        f" + 次笔{STROKE_KEYS[second]}({second})"
+        f" + 末笔{STROKE_KEYS[end_stroke]}({end_stroke})",
+    )
+
+
 def encode_character(char, roots, ids_map, graphics):
     if not roots:
         raise ValueError(f"No decomposed roots for {char!r}")
@@ -377,13 +434,28 @@ def main():
     root_count_distribution = {}
     for char in first_3500:
         roots = extract_roots(char, ids_map)
+        strokes, end_stroke = stroke_codes(char, GRAPHICS)
+        structure = structure_class(char, ids_map)
         code = encode_character(char, roots, ids_map, GRAPHICS)
         if len(code) != 4 or not code.isascii() or not code.isalpha() or not code.isupper():
             raise ValueError(f"Invalid full code {code!r} for {char!r}")
+        root_codes = [ROOT_KEY[root] for root in roots]
+        ids_sequence = clean_ids_sequence(ids_map.get(char, ""))
+        code_rule, code_explanation = describe_code(
+            char, roots, root_codes, strokes, end_stroke, structure
+        )
         table.append({
             "char": char,
-            "ids": clean_ids_sequence(ids_map.get(char, "")) or "?",
+            "ids": ids_sequence or "?",
+            "ids_tree": format_ids_tree(parse_ids(ids_sequence)),
             "roots": " ".join(roots),
+            "root_codes": "".join(root_codes),
+            "root_count": len(roots),
+            "stroke_codes": "".join(strokes),
+            "last_stroke": STROKE_KEYS[end_stroke],
+            "shape": structure,
+            "code_rule": code_rule,
+            "code_explanation": code_explanation,
             "code": code,
         })
         duplicate_codes.setdefault(code, []).append(char)
@@ -396,7 +468,20 @@ def main():
     with code_path.open("w", encoding="utf-8", newline="") as handle:
         writer = csv.DictWriter(
             handle,
-            fieldnames=["char", "ids", "roots", "code"],
+            fieldnames=[
+                "char",
+                "ids",
+                "ids_tree",
+                "roots",
+                "root_codes",
+                "root_count",
+                "stroke_codes",
+                "last_stroke",
+                "shape",
+                "code_rule",
+                "code_explanation",
+                "code",
+            ],
             delimiter="\t",
             lineterminator="\n",
         )
@@ -493,12 +578,20 @@ def main():
     with example_path.open("w", encoding="utf-8") as handle:
         for char in examples:
             roots = extract_roots(char, ids_map)
-            strokes, end_code = stroke_codes(char, GRAPHICS)
+            strokes, end_stroke = stroke_codes(char, GRAPHICS)
+            structure = structure_class(char, ids_map)
+            root_codes = [ROOT_KEY[root] for root in roots]
             code = encode_character(char, roots, ids_map, GRAPHICS)
+            code_rule, code_explanation = describe_code(
+                char, roots, root_codes, strokes, end_stroke, structure
+            )
+            ids_sequence = clean_ids_sequence(ids_map.get(char, ""))
             handle.write(
-                f"{char}\tIDS={clean_ids_sequence(ids_map.get(char, '?')) or '#'}\t"
-                f"roots={' '.join(roots)}\troot_codes={''.join(ROOT_KEY[root] for root in roots)}\t"
-                f"stroke_codes={''.join(strokes)}\tshape={structure_class(char, ids_map)}\tcode={code}\n"
+                f"{char}\tIDS={format_ids_tree(parse_ids(ids_sequence))}\t"
+                f"roots={' '.join(roots)}\troot_codes={''.join(root_codes)}\t"
+                f"root_count={len(roots)}\tstroke_codes={''.join(strokes)}\t"
+                f"last_stroke={STROKE_KEYS[end_stroke]}\tshape={structure}\t"
+                f"rule={code_rule}\twhy={code_explanation}\tcode={code}\n"
             )
 
 

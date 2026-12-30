@@ -42,6 +42,29 @@ class IdsExpansionTests(unittest.TestCase):
     def test_ids_ternary_operator_has_three_children(self):
         tree = generate.parse_ids("⿲一二三")
         self.assertEqual(tree, ("⿲", ("一", "二", "三")))
+        self.assertEqual(generate.format_ids_tree(tree), "⿲(一,二,三)")
+
+    def test_code_explanation_describes_discarded_middle_roots(self):
+        rule, explanation = generate.describe_code(
+            "整",
+            ["十", "口", "人", "攵", "正"],
+            ["E", "T", "Z", "O", "E"],
+            list("DFDDFGHGDGJDFDFD"),
+            "D",
+            "上下",
+        )
+        self.assertEqual(rule, "4根及以上：首三根+末根")
+        self.assertEqual(
+            explanation,
+            "十(E) + 口(T) + 人(Z) + 正(E)；舍去中间根：攵",
+        )
+
+    def test_key_name_root_explanation_calls_out_the_exception(self):
+        rule, explanation = generate.describe_code(
+            "心", ["心"], ["I"], list("FDHH"), "H", "左右"
+        )
+        self.assertEqual(rule, "键名字根：根键重复四次")
+        self.assertEqual(explanation, "I×4（键名字根心）")
 
     def test_root_mapping_has_no_ambiguous_duplicates(self):
         all_roots = [root for roots in generate.ROOTS.values() for root in roots]
