@@ -65,6 +65,23 @@ COMPONENT_ALIASES = {
     "㇀": "D",
 }
 
+ZONE_KEYS = {
+    1: ("Q", "W", "E", "R"),
+    2: ("A", "S", "Z", "X"),
+    3: ("T", "C", "V"),
+    4: ("U", "I", "O"),
+    5: ("K", "L", "M"),
+    6: ("B", "N", "P", "Y"),
+}
+
+STROKE_KEYS = {
+    "D": "横",
+    "F": "竖",
+    "G": "撇",
+    "H": "捺",
+    "J": "折",
+}
+
 ROOT_KEY = {}
 for key, roots in ROOTS.items():
     for root in roots:
@@ -286,14 +303,42 @@ def main():
     root_path = OUTPUT / "terui-root-table.tsv"
     with root_path.open("w", encoding="utf-8", newline="") as handle:
         writer = csv.writer(handle, delimiter="\t", lineterminator="\n")
-        writer.writerow(["key", "roots"])
+        writer.writerow(["key", "zone", "role", "roots"])
         roots_by_key = {key: list(roots) for key, roots in ROOTS.items()}
         for root, key in COMPONENT_ALIASES.items():
             roots_by_key.setdefault(key, []).append(root)
-        key_order = list(ROOTS) + [key for key in "DFGHJ" if key not in ROOTS]
+        zone_by_key = {key: zone for zone, keys in ZONE_KEYS.items() for key in keys}
+        key_order = [key for keys in ZONE_KEYS.values() for key in keys]
+        key_order += list(STROKE_KEYS)
         for key in key_order:
-            if key in roots_by_key:
-                writer.writerow([key, " ".join(roots_by_key[key])])
+            if key in STROKE_KEYS:
+                writer.writerow([
+                    key,
+                    "识别码",
+                    f"末笔{STROKE_KEYS[key]}",
+                    " ".join(roots_by_key.get(key, [])) or "—",
+                ])
+            else:
+                writer.writerow([
+                    key,
+                    f"{zone_by_key[key]}区",
+                    "字根",
+                    " ".join(roots_by_key[key]),
+                ])
+
+    keyboard_path = OUTPUT / "keyboard-layout.txt"
+    with keyboard_path.open("w", encoding="utf-8", newline="") as handle:
+        handle.write("特瑞四角码键盘映射（QWERTY键盘位置）\\n")
+        handle.write("区号标出字根分区；D/F/G/H/J 为末笔识别/补位键，不属字根分区。\\n\\n")
+        handle.write("        Q[1]  W[1]  E[1]  R[1]  T[3]  Y[6]  U[4]  I[4]  O[4]  P[6]\\n")
+        handle.write("          A[2]  S[2]  D[*]  F[*]  G[*]  H[*]  J[*]  K[5]  L[5]\\n")
+        handle.write("            Z[2]  X[2]  C[3]  V[3]  B[6]  N[6]  M[5]\\n\\n")
+        handle.write("分区主题：1横竖基础  2撇捺基础  3口目框类  4手心动类  5山石厂类  6刀力糸言类\\n\\n")
+        for zone, keys in ZONE_KEYS.items():
+            handle.write(f"{zone}区\\t" + "  ".join(f"{key}: {' '.join(roots_by_key[key])}" for key in keys) + "\\n")
+        handle.write("\\n末笔识别/补位键\\n")
+        for key, stroke in STROKE_KEYS.items():
+            handle.write(f"{key}\\t{stroke}\\n")
 
     duplicate_count = sum(1 for chars in duplicate_codes.values() if len(chars) > 1)
     duplicate_items = sum(len(chars) for chars in duplicate_codes.values() if len(chars) > 1)

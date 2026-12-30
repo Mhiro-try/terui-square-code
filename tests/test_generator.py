@@ -45,6 +45,14 @@ class IdsExpansionTests(unittest.TestCase):
         self.assertEqual(len(all_roots), len(set(all_roots)))
         self.assertFalse(set(all_roots) & set(generate.COMPONENT_ALIASES))
 
+    def test_keyboard_assigns_every_letter_once_to_zone_or_stroke_role(self):
+        zone_keys = [key for keys in generate.ZONE_KEYS.values() for key in keys]
+        self.assertEqual(len(zone_keys), 21)
+        self.assertEqual(len(zone_keys), len(set(zone_keys)))
+        self.assertEqual(set(zone_keys), set(generate.ROOTS))
+        self.assertEqual(set(generate.STROKE_KEYS), {"D", "F", "G", "H", "J"})
+        self.assertEqual(set(zone_keys) | set(generate.STROKE_KEYS), set("ABCDEFGHIJKLMNOPQRSTUVWXYZ"))
+
 
 if __name__ == "__main__":
     unittest.main()
