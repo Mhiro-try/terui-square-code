@@ -1,0 +1,21 @@
+last_stroke	shape	recognizer_key
+横	左右	Q
+横	上下	W
+横	杂合	E
+竖	左右	R
+竖	上下	A
+竖	杂合	S
+撇	左右	Z
+撇	上下	X
+撇	杂合	T
+捺	左右	C
+捺	上下	V
+捺	杂合	U
+折	左右	I
+折	上下	O
+折	杂合	K
+
+two_root_shape	key
+左右	D
+上下	F
+杂合	J

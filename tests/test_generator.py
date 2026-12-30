@@ -13,6 +13,9 @@ class IdsExpansionTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.ids = generate.read_primary_ids(BASE / "sources" / "ids_lv1.txt")
+        cls.graphics = generate.load_graphics(
+            BASE / "sources" / "makemeahanzi-graphics.txt"
+        )
 
     def test_expands_unmapped_composite_and_keeps_mapped_roots(self):
         self.assertEqual(
@@ -51,7 +54,78 @@ class IdsExpansionTests(unittest.TestCase):
         self.assertEqual(len(zone_keys), len(set(zone_keys)))
         self.assertEqual(set(zone_keys), set(generate.ROOTS))
         self.assertEqual(set(generate.STROKE_KEYS), {"D", "F", "G", "H", "J"})
+        self.assertFalse(set(generate.ROOT_KEY.values()) & set(generate.STROKE_KEYS))
         self.assertEqual(set(zone_keys) | set(generate.STROKE_KEYS), set("ABCDEFGHIJKLMNOPQRSTUVWXYZ"))
+
+    def test_keyboard_layout_uses_real_line_breaks(self):
+        roots_by_key = {key: list(roots) for key, roots in generate.ROOTS.items()}
+        text = generate.render_keyboard_layout(roots_by_key)
+        self.assertIn("Q[1]  W[1]  E[1]  R[1]", text)
+        self.assertIn("1区\tQ:", text)
+        self.assertIn("三根字时的末笔×字型识别码", text)
+        self.assertNotIn("\\n", text)
+        self.assertTrue(text.endswith("\n"))
+
+    def test_stroke_shapes_match_representative_source_glyphs(self):
+        expected = {
+            "王": ["D", "D", "F", "D"],
+            "十": ["D", "F"],
+            "土": ["D", "F", "D"],
+            "口": ["F", "J", "D"],
+            "人": ["G", "H"],
+            "大": ["D", "G", "H"],
+        }
+        for char, strokes in expected.items():
+            with self.subTest(char=char):
+                self.assertEqual(
+                    generate.stroke_codes(char, self.graphics),
+                    (strokes, strokes[-1]),
+                )
+        self.assertEqual(
+            generate.encode_character("王", ["王"], self.ids, self.graphics),
+            "EDDD",
+        )
+
+    def test_four_code_rules_for_root_counts_one_through_four(self):
+        examples = {
+            "一": "QQQQ",
+            "二": "WWWW",
+            "三": "RRRR",
+            "王": "EDDD",
+            "明": "CIDD",
+            "于": "QWQA",
+            "佛": "ZAWB",
+            "整": "ETZE",
+        }
+        for char, expected in examples.items():
+            with self.subTest(char=char):
+                roots = generate.extract_roots(char, self.ids)
+                self.assertEqual(
+                    generate.encode_character(char, roots, self.ids, self.graphics),
+                    expected,
+                )
+
+    def test_two_root_shape_uses_last_stroke_and_shape_codes(self):
+        self.assertEqual(generate.structure_class("明", self.ids), "左右")
+        self.assertEqual(generate.structure_class("旮", self.ids), "上下")
+        roots = generate.extract_roots("明", self.ids)
+        self.assertEqual(
+            generate.encode_character("明", roots, self.ids, self.graphics),
+            "CIDD",
+        )
+
+    def test_every_trial_character_has_a_four_letter_code(self):
+        characters = (
+            BASE / "sources" / "general-standard-characters.txt"
+        ).read_text(encoding="utf-8").splitlines()[:3500]
+        for char in characters:
+            roots = generate.extract_roots(char, self.ids)
+            code = generate.encode_character(char, roots, self.ids, self.graphics)
+            self.assertRegex(code, r"^[A-Z]{4}$", msg=char)
+
+    def test_missing_stroke_data_is_an_error_not_a_fallback_code(self):
+        with self.assertRaisesRegex(ValueError, "No stroke data"):
+            generate.stroke_codes("?", {})
 
 
 if __name__ == "__main__":

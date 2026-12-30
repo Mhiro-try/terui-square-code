@@ -1,5 +1,7 @@
-整	IDS=⿱敕正	roots=十 口 人 攵 正	root_codes=ETE	stroke_codes=JFJJJGJJDJJJJJFJ	code=ETEJ
-心	IDS=⿲丶⿺乚丶丶	roots=心	root_codes=IFJ	stroke_codes=FJJJ	code=IFJJ
-佛	IDS=⿰亻弗	roots=亻 丿 丨 弓	root_codes=ZAB	stroke_codes=JJJJJFJ	code=ZABJ
-旮	IDS=⿱九日	roots=九 日	root_codes=KCJ	stroke_codes=JJJJJD	code=KCJD
-旯	IDS=⿱日九	roots=日 九	root_codes=CKF	stroke_codes=FJJJJJ	code=CKFJ
+王	IDS=⿱一土	roots=王	root_codes=E	stroke_codes=DDFD	shape=上下	code=EDDD
+整	IDS=⿱敕正	roots=十 口 人 攵 正	root_codes=ETZOE	stroke_codes=DFDDFGHGDGJDFDFD	shape=上下	code=ETZE
+心	IDS=⿲丶⿺乚丶丶	roots=心	root_codes=I	stroke_codes=FDHH	shape=左右	code=IIII
+佛	IDS=⿰亻弗	roots=亻 丿 丨 弓	root_codes=ZAWB	stroke_codes=GFDDJFF	shape=左右	code=ZAWB
+旮	IDS=⿱九日	roots=九 日	root_codes=KC	stroke_codes=GDFJDD	shape=上下	code=KCDF
+旯	IDS=⿱日九	roots=日 九	root_codes=CK	stroke_codes=FJDDGD	shape=上下	code=CKDF
+于	IDS=⿱一𬺰	roots=一 亅 一	root_codes=QWQ	stroke_codes=DDF	shape=上下	code=QWQA
